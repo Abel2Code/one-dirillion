@@ -9,7 +9,7 @@
 
   /* ================= rules and copy ================= */
   const SECS = 30, STREAK_AT = 60, KEY = 'onedirillion.v1';
-  const PLAY_AHEAD = false;   // true lets her play quizzes before their day (next » shows them either way)
+  const PLAY_AHEAD = true;   // false locks quizzes until their day (next » still shows them, with a countdown)
   const TIERS = [
     { pts: 10,  name: 'Heard It at a Wedding', say: ['ok ok,', ''],          emo: '🩶' },
     { pts: 25,  name: 'Radio Listener',        say: ['nice!', '!'],          emo: '💚' },
@@ -25,7 +25,8 @@
     tuning: '~*~ tuning in... ~*~ dont touch the remote!!! ~*~ tuning in... ~*~',
     game: n => `~*~ question ${n + 1} of 5 ~*~ the RARER ur answer the more pts ~*~ no googling!!! ~*~ avg 60+ = STREAK MODE ~*~`,
     streak: '~*~ OMG UR ON FIRE ~*~ STREAK MODE ~*~ keep it rare!! ~*~ ♥♥♥ ~*~ OMG UR ON FIRE ~*~',
-    end: (p, past, nextN) => past ? `~*~ u scored ${p} pts!!! ~*~ now go play 2day's quiz!!! ~*~ 1D 4EVA ~*~`
+    end: (p, past, nextN, ahead) => ahead ? `~*~ u scored ${p} pts!!! ~*~ u played ahead, sneaky!! ~*~ 1D 4EVA ~*~`
+      : past ? `~*~ u scored ${p} pts!!! ~*~ now go play 2day's quiz!!! ~*~ 1D 4EVA ~*~`
       : nextN ? `~*~ u scored ${p} pts!!! ~*~ come back 2morrow 4 quiz #${nextN} ~*~ 1D 4EVA ~*~`
       : `~*~ u scored ${p} pts!!! ~*~ more quizzes coming soon ~*~ 1D 4EVA ~*~`,
   };
@@ -253,7 +254,8 @@
     small.textContent = lock ? (u ? `quiz #${n} drops in ${u}!! no peeking ♥` : `quiz #${n} drops ${b.dow} ${b.mon} ${b.d}!! no peeking ♥`)
       : r && (r.done || r.scores.length >= 5) ? `u got ${sum(r.scores)} pts!! click 2 see ur answers`
       : r && (r.scores.length || r.deadline) ? `click 2 keep going!! (question ${Math.min(r.q, 4) + 1} of 5)`
-      : past ? `click 2 play the ${b.mon} ${b.d} quiz!!` : "click 2 start 2day's quiz!!";
+      : past ? `click 2 play the ${b.mon} ${b.d} quiz!!`
+      : DAY > today() ? `sneak peek!! click 2 play the ${b.mon} ${b.d} quiz early` : "click 2 start 2day's quiz!!";
     $('.h-links .day').textContent = `${b.m}/${b.d}`;
     ['.prev', '.s1'].forEach(q => $('.h-links ' + q).classList.toggle('off', i <= 0));
     ['.next', '.s2'].forEach(q => $('.h-links ' + q).classList.toggle('off', i >= DAYS.length - 1));
@@ -484,7 +486,7 @@
     phase = 'final'; clearTimeout(autoFinish);
     const r = rec(DAY); r.done = true; r.q = 5; r.deadline = 0; save();
     const i = DAYS.indexOf(DAY), nextN = i + 1 < DAYS.length ? i + 2 : 0;
-    setMarquee(MQ.end(sum(r.scores), DAY < today(), nextN));
+    setMarquee(MQ.end(sum(r.scores), DAY < today(), nextN, DAY > today()));
     inp.blur(); setBtn('results »', true);
     if (avg(r.scores) >= STREAK_AT) {
       const since = Date.now() - vivAt;
