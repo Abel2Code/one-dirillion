@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The Official Unofficial One Dirillion Super Fan Game: the flow</title>
+<link rel="stylesheet" href="../lib/rig.css">
+<style>
+/* ================= page chrome ================= */
+:root { --page:#f4f1ea; --ink:#1d1b18; --muted:#6b655c; --line:#dcd5c8; --card:#fffdf8; --accent:#d6336c;
+  /* rank colours, loot-rarity order: grey, green, blue, purple, pink, gold; red = wrong */
+  --t0:#8f92a3; --t1:#17b04a; --t2:#1f7bff; --t3:#9b30ff; --t4:#ff2fb3; --t5:#ffb800; --bad:#e0102f; }
+.t0 { --tc:var(--t0); } .t1 { --tc:var(--t1); } .t2 { --tc:var(--t2); } .t3 { --tc:var(--t3); } .t4 { --tc:var(--t4); } .t5 { --tc:var(--t5); }
+.chip { display:inline-block; padding:2px 10px; border-radius:999px; background:var(--tc); color:#fff; font-weight:600; }
+.chip.t5 { color:#3a2400; } .chip.bad { background:var(--bad); }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--page); color:var(--ink); font:15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+header.page { padding-top:34px; padding-bottom:16px; }
+.kicker { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+header.page h1 { font-size:31px; line-height:1.15; margin:6px 0 10px; letter-spacing:-.01em; }
+.steps { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:14px; }
+.steps span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:3px 12px; }
+.steps i { font-style:normal; color:var(--muted); font-size:13px; }
+.toolbar { position:sticky; top:0; z-index:100; background:rgba(244,241,234,.94); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); border-block:1px solid var(--line); }
+.toolbar .wrap { display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding-top:8px; padding-bottom:8px; }
+.toolbar .lbl { font-size:13px; color:var(--muted); margin:0 2px 0 6px; }
+.toolbar .lbl:first-child { margin-left:0; }
+.toolbar button { font:inherit; font-size:13.5px; padding:4px 11px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; }
+.toolbar button:hover { border-color:var(--ink); }
+.toolbar button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+.toolbar label { margin-left:auto; font-size:13px; color:var(--muted); display:flex; gap:6px; align-items:center; cursor:pointer; }
+section.block { padding:30px 0 4px; }
+section.block > h2 { font-size:21px; margin:0 0 4px; }
+section.block > p.lede { margin:0 0 16px; color:var(--muted); max-width:78ch; }
+.flow { display:grid; grid-template-columns:minmax(0, 1fr) 270px; gap:30px; align-items:center; }
+.board { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:22px; }
+.board figure { margin:0; }
+.board figcaption { font-size:13.5px; color:#3d3a34; margin-top:10px; }
+.board figcaption b { display:block; font-size:14px; color:var(--ink); }
+.board.phones .phone { max-width:240px; }
+.moment { display:grid; grid-template-columns:minmax(0, 1fr) 230px; gap:30px; align-items:center; max-width:920px; }
+.dna { width:100%; border-collapse:collapse; font-size:14px; background:var(--card); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+.dna th, .dna td { text-align:left; padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+.dna th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600; background:#f7f3ec; }
+.dna tr:last-child td { border-bottom:0; }
+.dna td:first-child { font-weight:600; white-space:nowrap; }
+.rules { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+.rules > div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+.rules h3 { font-size:14px; margin:0 0 6px; }
+.rules p { margin:0; font-size:14px; color:#3d3a34; }
+footer.page { padding-top:36px; padding-bottom:60px; color:var(--muted); font-size:13px; }
+@media (max-width:900px) {
+  .flow { grid-template-columns:1fr; }
+  .moment { grid-template-columns:1fr; }
+  .board, .rules { grid-template-columns:1fr; }
+  .board.phones { grid-template-columns:repeat(3, minmax(0, 1fr)); gap:10px; }
+}
+
+/* device frames */
+.browser { border-radius:12px; overflow:hidden; background:#e9e4da; box-shadow:0 1px 0 rgba(0,0,0,.04), 0 16px 36px -14px rgba(0,0,0,.42); }
+.browser .bar { height:32px; display:flex; align-items:center; gap:7px; padding:0 12px; border-bottom:1px solid #d6cfc2; }
+.browser .dot { width:11px; height:11px; border-radius:50%; background:#ff5f57; }
+.browser .dot:nth-child(2) { background:#febc2e; } .browser .dot:nth-child(3) { background:#28c840; }
+.browser .url { margin-left:12px; flex:1; max-width:380px; height:21px; border-radius:6px; background:#fff; font-size:12px; color:#6b655c; display:flex; align-items:center; padding:0 10px; }
+.screen-wrap { position:relative; width:100%; overflow:hidden; }
+.browser .screen-wrap { aspect-ratio:960/600; }
+.phone { position:relative; width:100%; max-width:270px; margin:0 auto; background:#121212; border-radius:46px; padding:10px; box-shadow:0 0 0 2px #2c2c2c, 0 22px 40px -16px rgba(0,0,0,.5); }
+.phone .screen-wrap { aspect-ratio:390/844; border-radius:37px; }
+
+/* ================= the game screen ================= */
+.scr { position:absolute; left:0; top:0; overflow:hidden; transform-origin:0 0; transform:scale(var(--s, 1)); background:#0b0b3b; color:#fff; font-family:"Comic Sans MS", "Chalkboard SE", "Comic Neue", cursive; user-select:none; }
+.scr.desk { width:960px; height:600px; }
+.scr.mob { width:390px; height:844px; }
+.scr.paused, .scr.paused * { animation-play-state:paused !important; }
+.scr.instant, .scr.instant * { transition:none !important; }
+@keyframes blink { 50% { opacity:0; } }
+@keyframes rot { to { transform:rotate(360deg); } }
+@keyframes twinkle { 50% { opacity:.5; } }
+.caret { display:inline-block; width:2px; height:1em; background:currentColor; margin-left:2px; vertical-align:-2px; animation:blink 1s steps(1) infinite; }
+
+/* shrine DNA */
+.wa { display:inline-block; background:linear-gradient(90deg, #ff3b3b, #ff9f1c, #fff200, #3bff6e, #38d9ff, #c56bff, #ff3bd4); -webkit-background-clip:text; background-clip:text; color:transparent; transform:perspective(300px) rotateX(14deg) skew(-10deg); }
+.wa.glow { animation:hue 4s linear infinite; }
+@keyframes hue { from { filter:drop-shadow(3px 3px 0 #fff) hue-rotate(0deg); } to { filter:drop-shadow(3px 3px 0 #fff) hue-rotate(360deg); } }
+.wa.neon { animation:neonhue 5s linear infinite; }
+@keyframes neonhue { from { filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #ff50dc) hue-rotate(0deg); } to { filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 10px #ff50dc) hue-rotate(360deg); } }
+.rb { background:linear-gradient(90deg, #ff3b3b, #ff9f1c, #e6c800, #22c55e, #0ea5e9, #a855f7); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.box { background:#fff0fa; color:#3a0050; border:5px ridge #ff66cc; }
+
+/* z-order: backgrounds 0-5 · ui 8-17 · static 25 · figures 26 · vhs 27-30 · phone chrome 40 */
+.bg-stars { position:absolute; inset:0; z-index:0; background:radial-gradient(circle, #fff 0 1.2px, transparent 1.8px) 0 0 / 26px 26px, radial-gradient(circle, #ff8ad8 0 1.2px, transparent 1.8px) 13px 13px / 26px 26px; animation:twinkle 1.6s steps(2) infinite; }
+
+.bg-stage { position:absolute; inset:0; z-index:1; opacity:0; transition:opacity .5s; background:radial-gradient(ellipse at 50% 30%, rgba(70, 18, 125, .86) 0%, rgba(22, 7, 46, .9) 55%, rgba(7, 2, 15, .94) 100%); }
+.st-game .bg-stage { opacity:1; }
+.beams i { position:absolute; top:-30px; width:190px; height:620px; margin-left:-95px; transform-origin:50% 0; clip-path:polygon(46% 0, 54% 0, 100% 100%, 0 100%); mix-blend-mode:screen; animation:sweep 3.6s ease-in-out infinite alternate; }
+.beams i:nth-child(1) { left:12%; background:linear-gradient(rgba(255, 60, 200, .7), rgba(255, 60, 200, 0) 80%); --bm1:-28deg; --bm2:12deg; }
+.beams i:nth-child(2) { left:38%; background:linear-gradient(rgba(56, 217, 255, .55), rgba(56, 217, 255, 0) 80%); --bm1:18deg; --bm2:-14deg; animation-delay:-1.2s; }
+.beams i:nth-child(3) { left:62%; background:linear-gradient(rgba(255, 230, 60, .5), rgba(255, 230, 60, 0) 80%); --bm1:-16deg; --bm2:20deg; animation-delay:-2.1s; }
+.beams i:nth-child(4) { left:88%; background:linear-gradient(rgba(255, 60, 200, .7), rgba(255, 60, 200, 0) 80%); --bm1:26deg; --bm2:-10deg; animation-delay:-.6s; }
+@keyframes sweep { from { transform:rotate(var(--bm1)); } to { transform:rotate(var(--bm2)); } }
+.wall { position:absolute; left:0; right:0; text-align:center; font-weight:700; font-style:italic; }
+.desk .wall { top:44px; font-size:52px; line-height:.95; }
+.mob .wall { top:108px; font-size:27px; }
+.risers-wrap { position:absolute; inset:0; filter:drop-shadow(0 -2px 0 rgba(255, 80, 220, .9)); }
+.risers { position:absolute; background:linear-gradient(#34195f, #120726); }
+.desk .risers { left:150px; width:660px; top:340px; height:110px; clip-path:polygon(0 100%, 0 9.1%, 21.2% 9.1%, 21.2% 34.5%, 40.9% 34.5%, 40.9% 60%, 59.1% 60%, 59.1% 34.5%, 78.8% 34.5%, 78.8% 9.1%, 100% 9.1%, 100% 100%); }
+.mob .risers { left:20px; width:350px; top:334px; height:70px; clip-path:polygon(0 100%, 0 14.3%, 20% 14.3%, 20% 40%, 40% 40%, 40% 65.7%, 60% 65.7%, 60% 40%, 80% 40%, 80% 14.3%, 100% 14.3%, 100% 100%); }
+
+.bg-sun { position:absolute; z-index:2; width:1700px; height:1700px; left:50%; margin:-850px 0 0 -850px; transform:scale(0) rotate(-120deg); transition:transform .8s cubic-bezier(.2, 1.25, .4, 1); }
+.desk .bg-sun { top:330px; } .mob .bg-sun { top:330px; }
+.bg-sun i { position:absolute; inset:0; border-radius:50%; background:repeating-conic-gradient(#ff3cac 0deg 9deg, #ff8fd0 9deg 18deg); animation:rot 40s linear infinite; }
+.bg-sun::after { content:""; position:absolute; inset:0; border-radius:50%; background:radial-gradient(circle, rgba(255, 242, 0, .6) 0, rgba(255, 242, 0, 0) 22%); }
+.st-streak .bg-sun { transform:scale(1) rotate(0); }
+.floor-wrap { position:absolute; inset:0; z-index:3; transform:translateY(100%); transition:transform .6s cubic-bezier(.2, 1.1, .4, 1) .1s; pointer-events:none; }
+.st-streak .floor-wrap { transform:none; }
+.bg-floor { position:absolute; left:-40%; width:180%; background:repeating-conic-gradient(#151515 0 25%, #fdf6e3 0 50%) 0 0 / 64px 64px; transform:perspective(420px) rotateX(54deg); transform-origin:50% 100%; }
+.desk .bg-floor { bottom:0; height:330px; }
+.mob .bg-floor { bottom:290px; height:250px; background-size:44px 44px; }
+.glitter { position:absolute; inset:0; z-index:4; opacity:0; transition:opacity .6s; pointer-events:none; }
+.glitter::before { content:""; position:absolute; inset:0; background:radial-gradient(circle, #fff 0 1.4px, transparent 2px) 0 0 / 30px 30px, radial-gradient(circle, #fff200 0 1.2px, transparent 1.8px) 15px 15px / 30px 30px; animation:twinkle 1.1s steps(2) infinite; }
+.st-streak .glitter { opacity:.75; }
+.strip { position:absolute; left:0; right:0; bottom:0; z-index:5; height:24px; background:repeating-linear-gradient(90deg, #ff2fb3 0 22px, #fff200 22px 44px, #38d9ff 44px 66px); transition:transform .45s; }
+.mob .strip { height:22px; }
+.scr:not(.st-home) .strip { transform:translateY(100%); }
+
+.marquee { position:absolute; left:0; right:0; top:0; z-index:17; height:28px; background:#ff2fb3; border-bottom:3px double #fff200; overflow:hidden; white-space:nowrap; font-size:15px; line-height:26px; color:#fff200; }
+.mob .marquee { top:47px; height:26px; font-size:13px; line-height:24px; }
+.marquee span { display:inline-block; padding-left:100%; animation:marquee 17s linear infinite; }
+.mob .marquee span { animation-duration:13s; }
+@keyframes marquee { to { transform:translateX(-100%); } }
+
+/* ---------- home: the shrine ---------- */
+.home { position:absolute; inset:0; z-index:8; transition:opacity .4s, transform .4s, visibility 0s .4s; }
+.scr:not(.st-home) .home, .scr.tuning .home { opacity:0; transform:scale(.94); visibility:hidden; }
+.scr.st-home:not(.tuning) .home { transition:opacity .45s .3s, transform .45s .3s, visibility 0s; }
+.h-title { position:absolute; left:0; right:0; text-align:center; font-weight:700; }
+.desk .h-title { top:50px; font-size:60px; line-height:1; }
+.mob .h-title { top:97px; font-size:42px; line-height:1; padding:0 12px; }
+.new { position:absolute; font:italic 900 13px Verdana, sans-serif; background:#f00; color:#fff200; padding:3px 6px; border:2px solid #fff200; transform:rotate(14deg); animation:blink .8s steps(1) infinite; }
+.desk .new { right:190px; top:50px; }
+.mob .new { right:8px; top:96px; }
+.h-sub { position:absolute; left:0; right:0; text-align:center; color:#ff8ad8; }
+.desk .h-sub { top:139px; font-size:15px; }
+.mob .h-sub { top:180px; font-size:14px; }
+.h-kicker { position:absolute; left:0; right:0; text-align:center; font-weight:700; text-transform:uppercase; color:#fff200; text-shadow:1px 1px 0 #ff2fb3, -1px -1px 0 #ff2fb3, 2px 2px 0 #7a005a; }
+.desk .h-kicker { top:35px; font-size:15px; letter-spacing:.2em; }
+.mob .h-kicker { top:83px; font-size:11px; letter-spacing:.16em; }
+.h-ribbon { position:absolute; left:50%; z-index:1; transform:translateX(-50%) rotate(-2deg); white-space:nowrap; font-weight:700; letter-spacing:.06em; color:#fff200; text-shadow:1px 1px 0 #7a005a; background:linear-gradient(#ff7ad1, #ff2fb3); border:3px solid #fff200; padding:0 18px; box-shadow:0 3px 0 rgba(0, 0, 0, .35); }
+.h-ribbon::before, .h-ribbon::after { content:""; position:absolute; top:7px; width:24px; height:100%; background:#b8006f; z-index:-1; }
+.h-ribbon::before { left:-22px; clip-path:polygon(0 0, 100% 0, 100% 100%, 0 100%, 32% 50%); }
+.h-ribbon::after { right:-22px; clip-path:polygon(0 0, 100% 0, 68% 50%, 100% 100%, 0 100%); }
+.desk .h-ribbon { top:105px; font-size:17px; }
+.mob .h-ribbon { top:138px; font-size:14px; }
+.h-how { position:absolute; padding:7px 14px 9px; text-align:center; }
+.desk .h-how { left:220px; width:520px; top:164px; font-size:15px; line-height:1.34; }
+.mob .h-how { left:16px; right:16px; top:280px; font-size:14px; line-height:1.38; }
+.h-how h4 { margin:0 0 2px; color:#ff2fb3; font-size:15px; }
+.h-how b { color:#5a00a0; }
+.h-enter { position:absolute; left:0; right:0; text-align:center; }
+.desk .h-enter { top:300px; }
+.mob .h-enter { top:446px; }
+.enter-btn { display:inline-block; font-weight:700; color:#fff200; background:linear-gradient(#ff7ad1, #ff2fb3 50%, #d1007f); border:5px outset #ff9be0; text-shadow:2px 2px 0 #7a005a, -1px -1px 0 #7a005a; box-shadow:0 0 0 3px #fff200, 0 0 24px #ff2fb3; letter-spacing:.04em; cursor:pointer; animation:enterPulse 1.2s ease-in-out infinite; }
+.desk .enter-btn { font-size:30px; padding:4px 34px; }
+.mob .enter-btn { font-size:28px; padding:4px 30px; }
+.enter-btn .arr { animation:blink .6s steps(1) infinite; }
+.enter-btn.pressed { border-style:inset; transform:scale(.94); animation:none; }
+@keyframes enterPulse { 50% { box-shadow:0 0 0 3px #fff200, 0 0 40px #ff2fb3, 0 0 70px rgba(255, 47, 179, .5); } }
+.h-enter small { display:block; margin-top:9px; font-size:13px; color:#9cf; }
+.h-side { position:absolute; text-align:center; font-size:12px; display:flex; flex-direction:column; gap:10px; }
+.desk .h-side { left:16px; top:164px; width:186px; }
+.mob .h-side { display:none; }
+.uc { background:repeating-linear-gradient(45deg, #fff200 0 10px, #111 10px 20px); padding:7px 4px; border:2px solid #fff200; }
+.uc span { background:#fff200; color:#111; font-weight:700; padding:1px 4px; }
+.best { color:#aab; font:10px Verdana, sans-serif; }
+.h-ranks { position:absolute; padding:6px 10px 7px; font-size:12px; background:rgba(255, 47, 179, .14); border:2px dashed #ff8ad8; }
+.desk .h-ranks { right:20px; top:164px; width:184px; }
+.mob .h-ranks { left:16px; right:16px; top:546px; }
+.h-ranks h4 { margin:0 0 3px; text-align:center; color:#fff200; font-size:13px; }
+.h-ranks ul { list-style:none; margin:0; padding:0; }
+.h-ranks li { display:flex; justify-content:space-between; gap:6px; line-height:1.32; white-space:nowrap; }
+.h-ranks li i { font-style:normal; color:#ff8ad8; display:inline-block; width:15px; }
+.h-ranks li b { color:#fff200; }
+.h-ranks li:nth-child(-n+3) span { color:#fff; font-weight:700; }
+.h-ranks li.you { margin:2px -4px 0; padding:0 4px; background:#ff2fb3; color:#fff; }
+.h-ranks li.you i { color:#fff200; }
+.h-ranks li.you b { animation:blink .8s steps(1) infinite; }
+.mob .h-ranks ul { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:repeat(4, auto); grid-auto-flow:column; column-gap:14px; }
+.mob .h-ranks li.you { margin:2px 0 0; }
+.h-links { position:absolute; font-size:15px; font-weight:700; text-align:center; color:#ccd; line-height:1.6; }
+.h-links a { color:#38d9ff; text-decoration:underline; cursor:pointer; }
+.h-links a:hover { color:#fff200; }
+.h-links .day { color:#fff200; }
+.h-links .off { visibility:hidden; }
+.desk .h-links { right:20px; top:336px; width:184px; }
+.mob .h-links { left:0; right:0; top:660px; }
+.badges { display:grid; grid-template-columns:repeat(2, 88px); gap:4px; justify-content:center; }
+.mbadges { display:none; }
+.mob .mbadges { position:absolute; left:0; right:0; top:224px; display:flex; justify-content:center; gap:4px; }
+.b88 { width:88px; height:31px; display:flex; border:1px solid #000; font:700 9px/1.05 Verdana, Geneva, sans-serif; text-transform:uppercase; overflow:hidden; box-shadow:inset 1px 1px 0 rgba(255, 255, 255, .55), inset -1px -1px 0 rgba(0, 0, 0, .4); }
+.b88 i { font-style:normal; width:26px; flex:none; display:flex; align-items:center; justify-content:center; font-size:14px; }
+.b88 > span { flex:1; display:flex; align-items:center; justify-content:center; text-align:center; padding:0 2px; }
+.b1 { background:#ff2fb3; color:#fff; } .b1 i { background:#fff200; color:#ff2fb3; } .b1 > span { font-size:12px; }
+.b2 { background:#3bff6e; color:#063; } .b2 i { background:#063; color:#3bff6e; }
+.b2 > span { flex-direction:column; line-height:1; }
+.b2 small { font-size:7.5px; text-transform:none; font-weight:400; font-style:italic; margin-top:1px; }
+.b3 { background:#fff; color:#000; } .b3 > span { font:700 11px/1.05 "Comic Sans MS", cursive; text-transform:none; }
+.b5 { background:#000080; color:#fff200; } .b5 i { background:#fff200; color:#000080; }
+
+/* LED counter: players today on the shrine, your score in the game */
+.counter { position:absolute; z-index:11; background:#000; border:3px ridge #c0c0c0; text-align:center; padding:3px 4px; transition:opacity .35s, transform .45s cubic-bezier(.2, 1.5, .4, 1); }
+.counter small { display:block; color:#9cf; font-size:11px; line-height:1.2; }
+.counter b { display:block; font:700 20px "Courier New", monospace; color:#3bff3b; letter-spacing:2px; text-shadow:0 0 5px #3bff3b; }
+.desk .counter { left:20px; top:66px; width:150px; }
+.mob .counter { left:128px; top:79px; width:134px; padding:1px 4px; display:flex; align-items:center; justify-content:center; gap:6px; }
+.mob .counter b { font-size:16px; }
+.mob .counter small { white-space:nowrap; font-size:10px; }
+.scr.st-home .counter, .scr.tuning .counter { opacity:0; transform:scale(.6); }
+
+/* ---------- game: the countdown ---------- */
+.osd { position:absolute; inset:0; z-index:11; pointer-events:none; font:700 18px "Courier New", monospace; letter-spacing:.08em; color:#fff; text-shadow:2px 2px 0 #000, 0 0 6px rgba(255, 255, 255, .6); opacity:0; transition:opacity .3s; }
+.st-game .osd, .st-streak .osd { opacity:1; }
+.osd > span { position:absolute; }
+.desk .osd .play { left:22px; top:38px; } .desk .osd .time { right:22px; top:38px; } .desk .osd .date { right:22px; top:62px; font-size:14px; color:#ffb347; }
+.mob .osd { font-size:14px; } .mob .osd .play { left:14px; top:83px; } .mob .osd .time { right:14px; top:83px; } .mob .osd .date { display:none; }
+
+.panel { position:absolute; z-index:10; text-align:center; transition:transform .5s cubic-bezier(.2, 1.2, .4, 1), opacity .3s; }
+.desk .panel { left:130px; right:130px; bottom:16px; padding:19px 18px 8px; }
+.mob .panel { left:10px; right:10px; top:402px; padding:15px 10px 5px; }
+.scr.st-home .panel, .scr.tuning .panel { transform:translateY(170%); opacity:0; }
+.tab { position:absolute; left:14px; top:-16px; background:linear-gradient(90deg, #ff2fa0, #ff8a00); color:#fff; padding:2px 12px; font-weight:700; font-size:14px; transform:skew(-12deg); box-shadow:3px 3px 0 rgba(0, 0, 0, .35); white-space:nowrap; }
+.mob .tab { font-size:12.5px; left:10px; }
+.tab .hearts { display:inline-block; background:#2a0030; padding:0 6px; margin-right:6px; border-radius:9px; letter-spacing:2px; }
+.tab .hearts i { font-style:normal; color:var(--tc, #fff); }
+.tab .hearts i.todo { color:#fff; opacity:.6; } .tab .hearts i.miss { color:var(--bad); }
+.prompt { font-weight:700; color:#5a00a0; display:flex; align-items:center; justify-content:center; }
+.desk .prompt { font-size:23px; line-height:1.15; height:28px; }
+.mob .prompt { font-size:18px; line-height:1.12; height:40px; }
+.prompt.credit { color:#d1007f; }
+.desk .prompt.credit { font-size:20px; }
+.mob .prompt.credit { font-size:16px; }
+.arow { display:flex; gap:8px; justify-content:center; margin-top:8px; }
+.inp { height:36px; background:#fff; border:2px inset #999; text-align:left; padding:5px 8px; font:19px "Times New Roman", serif; color:#000; white-space:nowrap; overflow:hidden; }
+.desk .inp { width:340px; }
+.mob .inp { flex:1; height:34px; font-size:18px; }
+.btn98 { font:14px Tahoma, Verdana, sans-serif; background:#d4d0c8; border:2px outset #fff; padding:0 14px; display:flex; align-items:center; color:#000; }
+.btn98.pressed { border-style:inset; }
+.result { font-weight:700; color:#5a00a0; margin-top:6px; min-height:22px; white-space:nowrap; }
+.desk .result { font-size:17px; }
+.mob .result { font-size:14px; margin-top:5px; min-height:18px; }
+.result.on { animation:blink .4s steps(1) 5; }
+.result.bad { color:var(--bad); }
+.tn { color:var(--tc); }
+.tn.t5 { background:linear-gradient(90deg, #ff3b3b, #ff9f1c, #e6c800, #22c55e, #0ea5e9, #a855f7, #ff3b3b); background-size:200% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:rbSlide 1.2s linear infinite; }
+@keyframes rbSlide { to { background-position:200% 0; } }
+.meter { display:flex; align-items:center; justify-content:center; gap:8px; font:11px Verdana, sans-serif; color:#7a3a8a; margin-top:4px; }
+.mob .meter { font-size:10px; margin-top:3px; }
+.meter .bar { position:relative; height:10px; border:1px solid #7a3a8a; background:#fff; }
+.desk .meter .bar { width:240px; }
+.mob .meter .bar { width:150px; }
+.meter .fill { position:absolute; left:0; top:0; bottom:0; width:0; background:repeating-linear-gradient(90deg, var(--tc, #ff2fb3) 0 6px, color-mix(in srgb, var(--tc, #ff2fb3) 40%, #fff) 6px 9px); transition:width .6s; }
+.meter.hot > span:last-child { color:#ff2fb3; font-weight:700; }
+.meter .mark { position:absolute; left:60%; top:-4px; bottom:-4px; width:2px; background:#ff2fb3; }
+
+.chart { position:absolute; z-index:12; border-radius:50%; background:radial-gradient(circle at 35% 30%, #fff36b, #ffb800 60%, #e07a00); color:#2a0a40; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; box-shadow:0 0 0 4px #fff, 0 0 26px #ffb800; transform:scale(0); pointer-events:none; }
+.desk .chart { right:64px; bottom:118px; width:120px; height:120px; }
+.mob .chart { left:50%; top:152px; width:96px; height:96px; margin-left:-48px; }
+.chart.show { animation:chartIn 3s cubic-bezier(.2, 1.5, .4, 1) forwards; }
+.chart.stay { transform:scale(1) rotate(-6deg); }
+@keyframes chartIn { 0% { transform:scale(0) rotate(-30deg); } 15% { transform:scale(1) rotate(-8deg); } 88% { transform:scale(1) rotate(-4deg); opacity:1; } 100% { transform:scale(1.08); opacity:0; } }
+.chart.bad { background:radial-gradient(circle at 35% 30%, #ff9a9a, #e0102f 60%, #8a0018); color:#fff; box-shadow:0 0 0 4px #fff; }
+.chart.c0 { background:radial-gradient(circle at 35% 30%, #fff, #c9cbd6 60%, #8d90a0); box-shadow:0 0 0 4px #fff; }
+.chart.c1 { background:radial-gradient(circle at 35% 30%, #c8ffd6, #34d464 60%, #12893a); box-shadow:0 0 0 4px #fff, 0 0 14px #34d464; }
+.chart.c2 { background:radial-gradient(circle at 35% 30%, #cfe6ff, #3d8fff 60%, #1450c0); color:#fff; box-shadow:0 0 0 4px #fff, 0 0 18px #3d8fff; }
+.chart.c3 { background:radial-gradient(circle at 35% 30%, #ecd2ff, #a94dff 60%, #6410c0); color:#fff; box-shadow:0 0 0 4px #fff, 0 0 22px #a94dff; }
+.chart.c4 { background:radial-gradient(circle at 35% 30%, #ffd0ef, #ff3dbb 60%, #c0007c); color:#fff; box-shadow:0 0 0 4px #fff, 0 0 28px #ff3dbb; }
+.chart.c5 { box-shadow:0 0 0 4px #fff, 0 0 40px 8px #ffb800; }
+.chart.c5::before { content:""; position:absolute; inset:-11px; border-radius:50%; background:conic-gradient(#ff3b3b, #ff9f1c, #e6c800, #22c55e, #0ea5e9, #a855f7, #ff3b3b); -webkit-mask:radial-gradient(closest-side, transparent 90%, #000 91%); mask:radial-gradient(closest-side, transparent 90%, #000 91%); animation:ringSpin 1.6s linear infinite; }
+@keyframes ringSpin { to { transform:rotate(360deg); } }
+.chart.c2 b, .chart.c3 b, .chart.c4 b, .chart.bad b { text-shadow:2px 2px 0 rgba(0, 0, 0, .3); }
+.chart small { font-weight:700; font-size:11px; line-height:1.1; }
+.chart b { font:italic 900 44px/1 "Arial Black", sans-serif; }
+.mob .chart b { font-size:34px; }
+.chart span { font-weight:700; font-size:13px; }
+.mob .chart small, .mob .chart span { font-size:10px; }
+.chart.retry span { line-height:1.05; } .chart.retry.show { animation-duration:1.5s; }
+
+/* ---------- streak mode ---------- */
+.streak-title { position:absolute; left:0; right:0; text-align:center; z-index:13; font-weight:700; opacity:0; transform:translateY(-30px) scale(.6); transition:opacity .4s, transform .5s cubic-bezier(.2, 1.5, .4, 1); pointer-events:none; }
+.st-streak .streak-title { opacity:1; transform:none; }
+.desk .streak-title { top:38px; font-size:54px; }
+.mob .streak-title { top:100px; font-size:33px; }
+.streak-title .wa { filter:drop-shadow(2px 0 0 #3a0050) drop-shadow(-2px 0 0 #3a0050) drop-shadow(0 2px 0 #3a0050) drop-shadow(0 -2px 0 #3a0050) drop-shadow(4px 5px 0 #3a0050); }
+.streak-badge { position:absolute; z-index:14; transform:scale(0) rotate(-40deg); transition:transform .55s cubic-bezier(.2, 1.6, .4, 1) .15s; filter:drop-shadow(4px 5px 0 rgba(0, 0, 0, .3)); pointer-events:none; }
+.st-streak .streak-badge { transform:scale(1) rotate(-8deg); }
+.desk .streak-badge { right:36px; top:84px; width:150px; height:150px; }
+.mob .streak-badge { right:6px; top:150px; width:104px; height:104px; }
+.streak-badge::before { content:""; position:absolute; inset:0; background:#3a0050; clip-path:var(--star); }
+.sb-in { position:absolute; inset:7px; background:#fff200; clip-path:var(--star); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; animation:wig 1.3s ease-in-out infinite; }
+@keyframes wig { 50% { transform:rotate(10deg) scale(1.06); } }
+.sb-in b { font-size:19px; line-height:1; color:#ff2fb3; text-shadow:1px 1px 0 #3a0050; }
+.sb-in span { font-size:13px; font-weight:700; color:#3a0050; }
+.mob .sb-in b { font-size:13px; } .mob .sb-in span { font-size:10px; }
+.lost { position:absolute; left:50%; top:44%; z-index:28; transform:translate(-50%, -50%) scale(0); font-weight:700; white-space:nowrap; padding:5px 16px; pointer-events:none; }
+.desk .lost { font-size:20px; } .mob .lost { font-size:15px; top:32%; }
+.lost.show { animation:lostPop 1.9s ease forwards; }
+/* wrong guess: the box shakes, the guess gets struck out, she keeps going */
+.panel.shake { animation:shake .45s; }
+@keyframes shake { 10%, 90% { transform:translateX(-2px); } 20%, 80% { transform:translateX(4px); } 30%, 50%, 70% { transform:translateX(-8px); } 40%, 60% { transform:translateX(8px); } }
+.typed.nope { color:var(--bad); text-decoration:line-through; text-decoration-thickness:2px; }
+.typed.fix { color:#9b30ff; }
+.osd .time.low { color:#ff3b3b; animation:blink .5s steps(1) infinite; }
+.timesup { position:absolute; left:50%; top:44%; z-index:28; transform:translate(-50%, -50%) scale(0); font-weight:700; white-space:nowrap; padding:5px 16px; pointer-events:none; color:var(--bad); }
+.desk .timesup { font-size:24px; } .mob .timesup { font-size:18px; top:32%; }
+.timesup.show { animation:lostPop 1.6s ease forwards; }
+@keyframes lostPop { 0% { transform:translate(-50%, -50%) scale(0); } 15%, 80% { transform:translate(-50%, -50%) scale(1); opacity:1; } 100% { transform:translate(-50%, -60%) scale(1); opacity:0; } }
+
+/* "that's what makes you VIVIAN" */
+.vivian { position:absolute; left:50%; top:250px; z-index:31; text-align:center; font-weight:700; transform:translate(-50%, -50%) scale(0); pointer-events:none; white-space:nowrap; }
+.vivian small { display:block; color:#fff200; text-shadow:2px 0 0 #3a0050, -2px 0 0 #3a0050, 0 2px 0 #3a0050, 0 -2px 0 #3a0050, 3px 4px 0 #3a0050; }
+.desk .vivian small { font-size:30px; } .mob .vivian small { font-size:19px; }
+.vivian b { display:block; line-height:1.05; }
+.desk .vivian b { font-size:124px; } .mob .vivian b { font-size:78px; }
+.vivian b .wa { animation:vivHue 3s linear infinite; }
+@keyframes vivHue { from { filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(5px 6px 0 #3a0050) hue-rotate(0deg); } to { filter:drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(5px 6px 0 #3a0050) hue-rotate(360deg); } }
+.vivian.show { animation:vivIn 2.5s cubic-bezier(.2, 1.3, .4, 1) forwards; }
+.vivian.show b { animation:vivBlink .32s steps(1) 4 .55s; }
+.vivian.stay { transform:translate(-50%, -50%) scale(1) rotate(-3deg); }
+@keyframes vivIn { 0% { transform:translate(-50%, -50%) scale(0) rotate(-14deg); } 14% { transform:translate(-50%, -50%) scale(1.12) rotate(3deg); } 22% { transform:translate(-50%, -50%) scale(1) rotate(-3deg); } 82% { transform:translate(-50%, -50%) scale(1.05) rotate(-3deg); opacity:1; } 100% { transform:translate(-50%, -50%) scale(1.25) rotate(-3deg); opacity:0; } }
+@keyframes vivBlink { 50% { opacity:.2; } }
+.scr.viv-on .streak-title { opacity:0; transform:translateY(-30px) scale(.6); }
+.mob.viv-on .chart, .mob.viv-on .streak-badge { visibility:hidden; }
+
+/* figures across states */
+.scr .fig { z-index:26; transition:left .85s cubic-bezier(.5, 0, .3, 1), bottom .85s cubic-bezier(.5, 0, .3, 1), transform .85s, --ink .6s; }
+.st-home .fig { --ink:#fff; --hand:#ff6ad5; --sw:4px; --beat:.5s; }
+.st-game .fig { --ink:#fff; --hand:#fff; --sw:5px; --beat:.55s; }
+.st-game .fig .rig { filter:drop-shadow(0 0 5px rgba(56, 217, 255, .9)); }
+.st-streak .fig { --ink:#111; --hand:#fff; --sw:5px; --beat:.42s; }
+.st-streak .fig .fore::after { box-shadow:0 0 0 2px #111; }
+
+/* ---------- mobile keyboard (it is up for the whole game) ---------- */
+.kbd { position:absolute; left:0; right:0; bottom:0; height:290px; z-index:28; background:#d1d4db; padding:9px 3px 0; display:flex; flex-direction:column; gap:11px; transform:translateY(100%); transition:transform .45s cubic-bezier(.2, .9, .3, 1); font-family:-apple-system, Helvetica, Arial, sans-serif; }
+.st-game .kbd, .st-streak .kbd { transform:none; }
+.scr.tuning .kbd { transform:translateY(100%); }
+.krow { display:flex; justify-content:center; gap:6px; }
+.krow i { font-style:normal; width:33px; height:43px; background:#fff; border-radius:5px; box-shadow:0 1px 0 #898a8d; color:#111; display:flex; align-items:center; justify-content:center; font-size:22px; transition:transform .08s, background .08s; }
+.krow i.mod { width:44px; background:#abb0ba; font-size:18px; }
+.krow i.mod2 { width:88px; background:#abb0ba; font-size:15px; }
+.krow i.space { flex:1; max-width:190px; font-size:15px; }
+.krow i.go { background:#ff2fb3; color:#fff; }
+.krow i.hit { background:#c4c7ce; transform:translateY(-5px) scale(1.18); }
+
+/* ---------- the tune-in: tape, static, PLAY ---------- */
+.static { position:absolute; inset:0; z-index:25; background:#111 var(--noise); background-size:220px 220px; opacity:0; pointer-events:none; transition:opacity .25s; }
+.static.on { opacity:1; animation:noise .24s steps(1) infinite; }
+@keyframes noise { 0% { background-position:0 0; } 20% { background-position:-60px 40px; } 40% { background-position:80px -30px; } 60% { background-position:-30px -70px; } 80% { background-position:50px 60px; } }
+.scan { position:absolute; inset:0; z-index:27; pointer-events:none; background:repeating-linear-gradient(to bottom, rgba(0, 0, 0, .22) 0 1px, transparent 1px 3px); opacity:0; transition:opacity .4s; }
+.track { position:absolute; left:0; right:0; height:26px; top:-30px; z-index:27; pointer-events:none; background:repeating-linear-gradient(90deg, rgba(255, 255, 255, .2) 0 3px, rgba(255, 255, 255, .04) 3px 9px, rgba(255, 255, 255, .13) 9px 11px); filter:blur(.6px); opacity:0; transition:opacity .4s; animation:track 7s linear infinite; }
+@keyframes track { 0% { top:-30px; } 30%, 100% { top:900px; } }
+.st-game .scan, .st-game .track, .tuning .scan { opacity:1; }
+.bigplay { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); z-index:28; font:700 46px "Courier New", monospace; color:#fff; text-shadow:3px 3px 0 #000; letter-spacing:.06em; opacity:0; pointer-events:none; white-space:nowrap; }
+.mob .bigplay { font-size:32px; top:40%; }
+.bigplay.on { opacity:1; animation:blink .5s steps(1) infinite; }
+.flash { position:absolute; inset:0; z-index:29; background:#fff; opacity:0; pointer-events:none; }
+.flash.go { animation:flash .45s ease-out; }
+@keyframes flash { 0% { opacity:.85; } 100% { opacity:0; } }
+.tape { position:absolute; left:50%; top:50%; z-index:30; width:300px; height:176px; margin:-88px 0 0 -150px; background:linear-gradient(#2c2c2c, #121212); border-radius:12px; box-shadow:0 12px 30px rgba(0, 0, 0, .6), inset 0 0 0 3px #3a3a3a; opacity:0; pointer-events:none; }
+.mob .tape { width:250px; height:146px; margin:-73px 0 0 -125px; top:42%; }
+.tape .label { position:absolute; left:18px; right:18px; top:13px; height:72px; background:#fffbe8; border-radius:4px; color:#2b2b9a; font:700 21px/1.1 "Marker Felt", "Comic Sans MS", cursive; text-align:center; padding-top:9px; transform:rotate(-1.5deg); }
+.tape .label small { display:block; margin-top:3px; font-size:13px; line-height:1.1; color:#e0115f; }
+.mob .tape .label { height:60px; top:11px; font-size:17px; padding-top:7px; }
+.mob .tape .label small { font-size:11px; }
+.tape .win { position:absolute; left:50%; bottom:20px; width:150px; height:46px; margin-left:-75px; background:#3a3a3a; border-radius:23px; display:flex; justify-content:space-between; align-items:center; padding:0 10px; }
+.mob .tape .win { width:124px; height:38px; margin-left:-62px; bottom:16px; }
+.tape .win i { width:28px; height:28px; border-radius:50%; background:repeating-conic-gradient(#ddd 0 20deg, #888 20deg 40deg); animation:rot 1s linear infinite; }
+.tape.drop { animation:tapeDrop .8s cubic-bezier(.2, 1.4, .4, 1) forwards; }
+@keyframes tapeDrop { from { transform:translateY(-170%) rotate(-14deg); opacity:1; } to { transform:translateY(0) rotate(-3deg); opacity:1; } }
+.tape.insert { animation:tapeIn .35s ease-in forwards; }
+@keyframes tapeIn { from { transform:translateY(0) rotate(-3deg); opacity:1; } to { transform:translateY(200%) scale(.9); opacity:1; } }
+
+/* sparkles (shrine cursor trail and celebrations) */
+.spark { position:absolute; z-index:35; pointer-events:none; font-size:15px; transform:translate(-50%, -50%); animation:sparkfall .9s ease-out forwards; }
+@keyframes sparkfall { to { transform:translate(-50%, 20px) scale(.2) rotate(120deg); opacity:0; } }
+
+/* phone chrome drawn inside the mobile screen */
+.sbar { position:absolute; top:0; left:0; right:0; height:47px; z-index:40; display:flex; justify-content:space-between; align-items:center; padding:5px 30px 0 36px; font:600 16px -apple-system, Helvetica, Arial, sans-serif; color:#fff; pointer-events:none; }
+.sb-r { display:flex; align-items:center; gap:7px; }
+.sig { display:flex; align-items:flex-end; gap:2px; height:12px; }
+.sig i { width:3px; background:#fff; border-radius:1px; }
+.sig i:nth-child(1) { height:4px; } .sig i:nth-child(2) { height:6px; } .sig i:nth-child(3) { height:9px; } .sig i:nth-child(4) { height:12px; }
+.bat { width:25px; height:12px; border:1.5px solid rgba(255, 255, 255, .8); border-radius:4px; position:relative; }
+.bat::after { content:""; position:absolute; inset:1.5px; right:5px; background:#fff; border-radius:1.5px; }
+.island { position:absolute; top:11px; left:50%; width:122px; height:35px; margin-left:-61px; background:#000; border-radius:20px; z-index:41; }
+.hind { position:absolute; bottom:8px; left:50%; width:134px; height:5px; margin-left:-67px; border-radius:3px; background:#fff; z-index:42; mix-blend-mode:difference; pointer-events:none; }
+</style>
+</head>
+<body>
+
+<header class="page wrap">
+  <div class="kicker">Design · the flow · draft · Dec 8, 2026</div>
+  <h1>The Official Unofficial One Dirillion Super Fan Game: shrine home → countdown game → streak mode</h1>
+  <div class="steps"><span>Fan Shrine home</span><i>press ENTER: tape, static, PLAY ▶</i><span>Countdown game</span><i>average 60+ after 2 answers</i><span>Streak mode</span><i>drop below 60</i><span>back to Countdown</span></div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="lbl">Jump to:</span>
+    <button data-jump="home">① Shrine home</button>
+    <button data-jump="game">② Press ENTER</button>
+    <button data-jump="streak">③ Streak mode</button>
+    <span class="lbl">Heads:</span>
+    <button data-gag="spin">🌀 Spin</button>
+    <button data-gag="swap">🔀 Swap faces</button>
+    <button data-gag="cutout">🎭 New cut-out</button>
+    <button data-gag="big">🎈 Big head</button>
+    <span class="lbl">Pretend today is:</span>
+    <button data-today="0">Dec 9</button>
+    <button data-today="1">Dec 10</button>
+    <button data-today="2">Dec 11</button>
+    <label><input type="checkbox" id="chaos" checked> Random chaos</label>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="block">
+    <h2>Watch one full game</h2>
+    <p class="lede">Desktop and phone play the same day in sync, then loop. Hit ENTER on either screen to start it yourself. Under the leaderboard, « prev | 12/9 | next » switches days: prev hides on the first quiz, and next only shows for days that have already come out (use "Pretend today is" to try it). The questions are real; the rarity numbers are made up.</p>
+    <div class="flow">
+      <div class="browser"><div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="url">☆ the official unofficial one dirillion super fan game ☆</span></div><div class="screen-wrap" id="flowDesk"></div></div>
+      <div class="phone"><div class="screen-wrap" id="flowMob"></div></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Desktop, screen by screen</h2>
+    <p class="lede">The same three states, frozen at a typical moment.</p>
+    <div class="board">
+      <figure><div class="browser"><div class="screen-wrap" data-still="desk:home"></div></div>
+        <figcaption><b>Shrine home</b>Splash page with the ENTER button, how to play, a leaderboard, an under-construction sign and a stack of 88×31 badges. The five do the Macarena on the glitter strip.</figcaption></figure>
+      <figure><div class="browser"><div class="screen-wrap" data-still="desk:game"></div></div>
+        <figcaption><b>Countdown game</b>The tape is playing: dark stage, light beams, the five on risers with today's host front and centre. Answers go in the shrine's pink box, and an LED counter pops in for your score.</figcaption></figure>
+      <figure><div class="browser"><div class="screen-wrap" data-still="desk:streak"></div></div>
+        <figcaption><b>Streak mode</b>Pink sunburst, checkerboard floor and glitter on top. The boys switch to black ink and white gloves and dance harder; a starburst shows your average.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Phone, screen by screen</h2>
+    <p class="lede">On a phone the keyboard is up for the whole game, so the game screens are laid out around it: stage on top, answer box sitting right on the keys.</p>
+    <div class="board phones">
+      <figure><div class="phone"><div class="screen-wrap" data-still="mob:home"></div></div>
+        <figcaption><b>Shrine home</b>Same pieces stacked: title, a row of badges, how to play, ENTER, the leaderboard, then the dancers.</figcaption></figure>
+      <figure><div class="phone"><div class="screen-wrap" data-still="mob:game"></div></div>
+        <figcaption><b>Countdown game</b>VCR timer and score on one line, the five on small risers, prompt and Submit!! right above the keys.</figcaption></figure>
+      <figure><div class="phone"><div class="screen-wrap" data-still="mob:streak"></div></div>
+        <figcaption><b>Streak mode</b>The rays burst out behind everything; the dancers line up on top of the answer box.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Ranks and colours</h2>
+    <p class="lede">Every rank has a colour, in the grey → green → blue → purple → pink → gold order games use for loot rarity, so she can tell how she did at a glance. The colour shows on the rank name in the result line, the chart badge, her hearts along the top of the answer box and the rare-o-meter. Wrong guesses and a time-out are red. The top rank gets gold, a rainbow name and a spinning rainbow ring.</p>
+    <table class="dna" id="rankTable">
+      <thead><tr><th>Rank</th><th>Points</th><th>Rarity</th><th>Chart badge</th><th>Result line</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="block">
+    <h2>The Vivian moment</h2>
+    <p class="lede">When she does well, the screen flashes "that's what makes you VIVIAN": every time streak mode kicks in, and on the final screen if she finishes with an average of 60+. Try "③ Streak mode" in the toolbar to see it play.</p>
+    <div class="moment">
+      <div class="browser"><div class="screen-wrap" data-still="desk:vivian"></div></div>
+      <div class="phone"><div class="screen-wrap" data-still="mob:vivian"></div></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>What stays shrine in every state</h2>
+    <p class="lede">The background, the dance and the boys' outfits change. These pieces never leave, so it always reads as one fan site.</p>
+    <table class="dna">
+      <tr><th>Shrine piece</th><th>Home</th><th>Countdown game</th><th>Streak mode</th></tr>
+      <tr><td>Pink marquee</td><td>Welcome message</td><td>Question ticker</td><td>"OMG UR ON FIRE"</td></tr>
+      <tr><td>Rainbow WordArt</td><td>Site title</td><td>"The Daily Countdown" in neon</td><td>"~*streak mode*~"</td></tr>
+      <tr><td>Star tile background</td><td>Full strength</td><td>Twinkles through the dark stage</td><td>Glitter over the rays</td></tr>
+      <tr><td>Pink ridge box</td><td>How to play</td><td>Answer box</td><td>Same answer box</td></tr>
+      <tr><td>88×31 badges</td><td>Under the construction sign</td><td>–</td><td>–</td></tr>
+      <tr><td>LED counter</td><td>–</td><td>Your score</td><td>Your score</td></tr>
+      <tr><td>Win98 input + Submit!!</td><td>–</td><td>✓</td><td>✓</td></tr>
+      <tr><td>Glitter result text</td><td>–</td><td>"~*OMG!! Real Directioner!!*~", coloured by rank</td><td>✓</td></tr>
+      <tr><td>Comic Sans, sparkle trail</td><td>✓</td><td>✓</td><td>✓</td></tr>
+      <tr><td>The five</td><td>White ink, pink hands, Macarena</td><td>Neon outline, boyband sync</td><td>Black ink, white gloves, raise the roof</td></tr>
+    </table>
+  </section>
+
+  <section class="block">
+    <h2>Rules behind the transitions</h2>
+    <div class="rules">
+      <div><h3>Tune-in (about 2.5 s)</h3><p>ENTER squishes and sparkles, the shrine fades, a hand-labelled VHS tape drops in and gets pushed into the slot. Static and a blinking PLAY ▶ fill the screen while the boys hop onto the risers, then the answer box slides up. At the end of the game, ⏏ EJECT plays the same thing backwards to the shrine.</p></div>
+      <div><h3>Streak mode</h3><p>After at least 2 answers, an average of 60+ (Real Directioner or better) turns it on: white flash, the rays spin open from the centre, the floor slides up, "that's what makes you VIVIAN" flashes and everyone jumps. Fall below 60 and the rays shrink back with "~*streak lost :(*~". The rare-o-meter in the answer box shows how close you are.</p></div>
+      <div><h3>Hosts</h3><p>Each question has a host, who hops to the front centre spot as the question comes up, so the five reshuffle every question. A wrong guess makes the host fall flat, and she just guesses again until the clock runs out; a right one makes everyone jump.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="page wrap">Fan project prototype · placeholder heads drawn in code (drop PNG cut-outs into <code>public/heads/</code>) · demo answers: Through the Dark and Happily (Midnight Memories, 2013), 18 and Steal My Girl (Four, 2014), Summer Love (Take Me Home, 2012).</footer>
+
+<script src="../lib/rig.js"></script>
+<script>
+/* ================= data ================= */
+const { MEMBERS, M } = Rig;
+const TIERS = [
+  { pts:10,  name:'Heard It at a Wedding', rarity:'common',     say:['ok ok,', ''] },
+  { pts:25,  name:'Radio Listener',        rarity:'uncommon',   say:['nice!', '!'] },
+  { pts:40,  name:'Has the Poster',        rarity:'rare',       say:['ooh!', '!!'] },
+  { pts:60,  name:'Real Directioner',      rarity:'very rare',  say:['OMG!!', '!!'] },
+  { pts:80,  name:'Day-One Directioner',   rarity:'ultra rare', say:['OMG OMG!!', '!!!'] },
+  { pts:100, name:'Was at Bootcamp',       rarity:'legendary',  say:['LEGENDARY!!', '!!!'] },
+];
+const tierOf = pts => TIERS.reduce((k, t, i) => pts >= t.pts ? i : k, 0);
+const resultLine = k => { const T = TIERS[k]; return `~*${T.say[0]} <span class="tn t${k}">${T.name}</span>${T.say[1]}*~ +${T.pts}`; };
+const QUIZ = [
+  { host:'harry', prompt:'name a 1D song that was NEVER a single', a:'through the dark', title:'Through the Dark', album:'Midnight Memories', year:2013, tier:3 },
+  { host:'niall', prompt:'name a 1D song with a number in the title', a:'18', title:'18', album:'Four', year:2014, tier:4 },
+  { host:'louis', prompt:'name a 1D song with a body part in the title', tries:[{ a:'steal my girl', why:'um... no body parts in that one' }], a:'heart attack', title:'Heart Attack', album:'Take Me Home', year:2012, tier:1 },
+  { host:'liam', prompt:'name a song from Take Me Home', a:'sumer love', title:'Summer Love', album:'Take Me Home', year:2012, tier:5, timeUp:true },
+  { host:'zayn', prompt:'name a song from Midnight Memories', a:'happily', title:'Happily', album:'Midnight Memories', year:2013, tier:3 },
+];
+const STREAK_AT = 60, SECS = 30;
+const MQ = {
+  home: '~*~ WeLcOmE 2 tHe OfFiCiAl UnOfFiCiAl OnE DiRiLlIoN sUpEr FaN gAmE!!! ~*~ new quiz EVERY day ~*~ 1D 4EVA ~*~ follow us on myspace!! ~*~',
+  tuning: '~*~ tuning in... ~*~ dont touch the remote!!! ~*~ tuning in... ~*~',
+  game: n => `~*~ question ${n + 1} of 5 ~*~ the RARER ur answer the more pts ~*~ no googling!!! ~*~ avg 60+ = STREAK MODE ~*~`,
+  streak: '~*~ OMG UR ON FIRE ~*~ STREAK MODE ~*~ keep it rare!! ~*~ ♥♥♥ ~*~ OMG UR ON FIRE ~*~',
+  end: (p, past, n) => past ? `~*~ u scored ${p} pts!!! ~*~ now go play 2day's quiz!!! ~*~ 1D 4EVA ~*~` : `~*~ u scored ${p} pts!!! ~*~ come back 2morrow 4 quiz #${n + 1} ~*~ 1D 4EVA ~*~`,
+};
+/* figure slots: centre x, bottom y, scale (slot 2 = front centre = host) */
+const SLOTS = {
+  desk: {
+    home:   { c:[150, 315, 480, 645, 810], b:[34, 34, 34, 34, 34], s:[1, 1, 1, 1, 1] },
+    game:   { c:[230, 355, 480, 605, 730], b:[250, 222, 194, 222, 250], s:[.78, .88, 1, .88, .78] },
+    streak: { c:[220, 350, 480, 610, 740], b:[176, 176, 176, 176, 176], s:[.92, .92, 1.15, .92, .92] },
+  },
+  mob: {
+    home:   { c:[47, 121, 195, 269, 343], b:[27, 27, 27, 27, 27], s:[.6, .6, .6, .6, .6] },
+    game:   { c:[55, 125, 195, 265, 335], b:[500, 482, 464, 482, 500], s:[.5, .56, .62, .56, .5] },
+    streak: { c:[47, 121, 195, 269, 343], b:[446, 446, 446, 446, 446], s:[.56, .56, .68, .56, .56] },
+  },
+};
+
+/* star polygon + TV-static noise, shared by every screen */
+(() => {
+  const n = 14, pts = [];
+  for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n - Math.PI / 2, r = i % 2 ? 37 : 50; pts.push(`${(50 + r * Math.cos(a)).toFixed(1)}% ${(50 + r * Math.sin(a)).toFixed(1)}%`); }
+  document.documentElement.style.setProperty('--star', `polygon(${pts.join(',')})`);
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>`;
+  document.documentElement.style.setProperty('--noise', `url("data:image/svg+xml,${encodeURIComponent(svg)}")`);
+})();
+
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const pad7 = n => String(n).padStart(7, '0');
+
+/* ================= one game screen (desktop or phone) ================= */
+function kbdHTML() {
+  const row = s => [...s].map(c => `<i data-k="${c}">${c}</i>`).join('');
+  return `<div class="kbd"><div class="krow">${row('qwertyuiop')}</div><div class="krow">${row('asdfghjkl')}</div>
+    <div class="krow"><i class="mod">⇧</i>${row('zxcvbnm')}<i class="mod">⌫</i></div>
+    <div class="krow"><i class="mod2">123</i><i class="space" data-k="space">space</i><i class="mod2 go" data-k="return">return</i></div></div>`;
+}
+/* the quiz days. In the real game "today" comes from the clock; here the toolbar sets it. */
+const DAYS = [{ dow:'wed', d:9 }, { dow:'thu', d:10 }, { dow:'fri', d:11 }];
+let TODAY = 2, DAY = 2;
+const BOARD = [
+  ['Ao3FanficWriter', 490],
+  ['FutureMrsStyles', 465],
+  ['KevinThePigeon', 430],
+  ['xXNandosNiallXx', 395],
+  ['vas_happenin', 360],
+  ['Louis T. (real??)', 150],
+  ['Niall Horan ✓', 40],
+];
+const board = () => [...BOARD.map(([n, p], i) => `<li><span><i>${i + 1}.</i>${n}</span><b>${p}</b></li>`),
+  `<li class="you"><span><i>${BOARD.length + 1}.</i>vivian (u!!)</span><b>???</b></li>`].join('');
+const BADGES = [
+  ['b1', '♥', '1D<br>4EVA'],
+  ['b2', '✓', 'vivian<br>approved<small>(i hope)</small>'],
+  ['b3', '', 'i ♥<br>comic sans'],
+  ['b5', '', '★ 100% ★<br>directioner'],
+];
+const badges = n => BADGES.slice(0, n).map(([c, i, t]) => `<span class="b88 ${c}">${i ? `<i>${i}</i>` : ''}<span>${t}</span></span>`).join('');
+function screenHTML(mob) {
+  return `
+  <div class="bg-stars"></div>
+  <div class="bg-stage"><div class="beams"><i></i><i></i><i></i><i></i></div>
+    <div class="wall"><span class="wa neon">The Daily${mob ? ' ' : '<br>'}Countdown</span></div>
+    <div class="risers-wrap"><div class="risers"></div></div></div>
+  <div class="bg-sun"><i></i></div>
+  <div class="floor-wrap"><div class="bg-floor"></div></div>
+  <div class="glitter"></div>
+  <div class="strip"></div>
+  <div class="home">
+    <div class="h-kicker">★ the official unofficial ★</div><div class="h-title"><span class="wa glow">One Dirillion</span></div><div class="h-ribbon">★ SUPER FAN GAME ★</div><em class="new">NEW!</em>
+    <div class="h-sub">~ made 4 vivian ~ daily quiz #1 ~ wed dec 9 ~</div>
+    <div class="h-how box"><h4>♥ how 2 play ♥</h4>5 questions a day, 1 hosted by each boy<br>30 secs each ~ guess as many times as u want<br>the <b>RARER</b> ur answer the more pts!!<br>avg <b class="tn t3">Real Directioner</b> or better = <span class="rb"><b style="color:inherit">✨STREAK MODE✨</b></span></div>
+    <div class="h-enter"><span class="enter-btn"><span class="arr">»»</span> ENTER <span class="arr">««</span></span><small>click 2 start 2day's quiz!!</small></div>
+    <div class="h-side"><div class="uc"><span>under construction</span></div><div class="badges">${badges(4)}</div><div class="best">best viewed in 800×600<br>with Internet Explorer 6, haha jk</div></div>
+    <div class="mbadges">${badges(4)}</div>
+    <div class="h-ranks"><h4>♥ leaderboard ♥</h4><ul>${board()}</ul></div>
+    <div class="h-links"><a class="prev">« prev</a><span class="sep s1"> | </span><span class="day"></span><span class="sep s2"> | </span><a class="next">next »</a></div>
+  </div>
+  <div class="counter"><small>ur score</small><b>0000000</b></div>
+  <div class="osd"><span class="play">PLAY ▶</span><span class="time">0:00:30</span><span class="date">DEC. 9 2026</span></div>
+  <div class="panel box"><div class="tab"></div><div class="prompt"></div>
+    <div class="arow"><div class="inp"><span class="typed"></span><span class="caret"></span></div><div class="btn98">Submit!!</div></div>
+    <div class="result">&nbsp;</div>
+    <div class="meter"><span>rare-o-meter</span><span class="bar"><i class="fill"></i><i class="mark"></i></span><span>${mob ? '60+ ★' : '60+ = streak!'}</span></div></div>
+  <div class="chart"><small></small><b></b><span></span></div>
+  <div class="streak-title"><span class="wa">~*streak mode*~</span></div>
+  <div class="streak-badge"><div class="sb-in"><b>ON FIRE!!</b><span>avg 70</span></div></div>
+  <div class="lost box">~*streak lost :(*~</div>
+  <div class="timesup box">⏰ TIME'S UP!! ⏰</div>
+  <div class="vivian"><small>~*that's what makes you*~</small><b><span class="wa">VIVIAN</span></b></div>
+  ${mob ? kbdHTML() : ''}
+  <div class="marquee"><span></span></div>
+  <div class="static"></div><div class="scan"></div><div class="track"></div>
+  <div class="bigplay">PLAY ▶</div><div class="flash"></div>
+  <div class="tape"><div class="label">♥ ONE DIRILLION ♥<small>super fan game · dec 9<br>vivian's ~ DONT tape over!!</small></div><div class="win"><i></i><i></i></div></div>
+  ${mob ? '<div class="sbar"><span>12:09</span><span class="sb-r"><b class="sig"><i></i><i></i><i></i><i></i></b><b class="bat"></b></span></div><div class="island"></div><div class="hind"></div>' : ''}`;
+}
+
+const SCREENS = [];
+class Screen {
+  constructor(mount, layout) {
+    this.mount = mount; this.layout = layout; this.base = layout === 'desk' ? 960 : 390;
+    const root = this.root = document.createElement('div');
+    root.className = `scr ${layout} st-home`;
+    root.innerHTML = screenHTML(layout === 'mob');
+    mount.appendChild(root);
+    this.figs = MEMBERS.map(m => { const f = document.createElement('div'); root.appendChild(f); return Rig.buildFig(f, m.id); });
+    this.$ = q => root.querySelector(q);
+    this.state = 'home'; this.q = 0; this.scores = []; this.total = 0; this.streak = false; this.shown = 0;
+    new ResizeObserver(es => es.forEach(e => root.style.setProperty('--s', e.contentRect.width / this.base))).observe(mount);
+    mount.addEventListener('mousemove', ev => this.trail(ev));
+    this.$('.enter-btn').addEventListener('click', () => this.onEnter && this.onEnter());
+    this.$('.h-links .prev').addEventListener('click', () => this.onDay && this.onDay(this.day - 1));
+    this.$('.h-links .next').addEventListener('click', () => this.onDay && this.onDay(this.day + 1));
+    this.setDay(DAY);
+    this.hardReset();
+    SCREENS.push(this);
+  }
+  /* ---- helpers ---- */
+  scale() { return this.mount.clientWidth / this.base; }
+  posOf(el) { const s = this.scale(), a = this.root.getBoundingClientRect(), b = el.getBoundingClientRect(); return { x:(b.left - a.left + b.width / 2) / s, y:(b.top - a.top + b.height / 2) / s }; }
+  sparkle(x, y, n = 6, sx = 50, sy = 36) {
+    const cols = ['#fff200', '#ff6ad5', '#38d9ff', '#fff', '#3bff6e'];
+    for (let i = 0; i < n; i++) {
+      const d = document.createElement('div'); d.className = 'spark'; d.textContent = Rig.pick(['✦', '✧', '★', '♥']);
+      d.style.left = (x + (Math.random() - .5) * sx) + 'px'; d.style.top = (y + (Math.random() - .5) * sy) + 'px';
+      d.style.color = Rig.pick(cols); d.style.animationDelay = (i * 40) + 'ms';
+      this.root.appendChild(d); setTimeout(() => d.remove(), 1000 + i * 40);
+    }
+  }
+  sparkleAt(el, n) { const p = this.posOf(el); this.sparkle(p.x, p.y, n); }
+  trail(ev) {
+    const now = performance.now(); if (now - (this._lt || 0) < 45) return; this._lt = now;
+    const s = this.scale(), r = this.root.getBoundingClientRect();
+    this.sparkle((ev.clientX - r.left) / s, (ev.clientY - r.top) / s, 1);
+  }
+  setMarquee(t) { const sp = this.$('.marquee span'); if (sp.textContent === t) return; sp.textContent = t; sp.style.animation = 'none'; void sp.offsetWidth; sp.style.animation = ''; }
+  setCounter(label, n) { this.$('.counter small').textContent = label; this.$('.counter b').textContent = pad7(n); this.shown = n; }
+  countTo(n) {
+    const from = this.shown, t0 = performance.now(), b = this.$('.counter b');
+    const step = t => { const k = Math.min(1, (t - t0) / 600); b.textContent = pad7(Math.round(from + (n - from) * k)); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); this.shown = n;
+  }
+  avg() { return this.scores.length ? this.scores.reduce((a, b) => a + b, 0) / this.scores.length : 0; }
+  hearts() { return QUIZ.map((_, j) => j >= this.scores.length ? '<i class="todo">♡</i>' : this.scores[j] > 0 ? `<i class="t${tierOf(this.scores[j])}">♥</i>` : '<i class="miss">✕</i>').join(''); }
+  setMeter() { const a = this.avg(); this.$('.meter .fill').style.width = Math.min(100, a) + '%'; this.$('.meter').className = `meter t${tierOf(a)}` + (a >= STREAK_AT ? ' hot' : ''); this.$('.sb-in span').textContent = 'avg ' + Math.round(a); }
+  hostFig() { return this.figs.find(f => f.dataset.m === QUIZ[this.q].host); }
+
+  /* ---- state ---- */
+  setState(st, o = {}) {
+    if (o.instant) this.root.classList.add('instant');
+    this.root.classList.remove('st-home', 'st-game', 'st-streak'); this.root.classList.add('st-' + st); this.state = st;
+    this.applyMoves(); this.placeFigs(!o.instant);
+    this.setMarquee(st === 'home' ? MQ.home : st === 'game' ? MQ.game(this.q) : MQ.streak);
+    if (o.instant) { void this.root.offsetWidth; this.root.classList.remove('instant'); }
+  }
+  applyMoves() {
+    const host = QUIZ[this.q].host;
+    this.figs.forEach((f, i) => {
+      f.classList.remove('mv-mac', 'mv-sync', 'mv-roof', 'mv-disco');
+      const mv = this.state === 'home' ? 'mac' : this.state === 'game' ? 'sync' : (f.dataset.m === host ? 'disco' : 'roof');
+      f.classList.add('mv-' + mv);
+      f.style.setProperty('--delay', this.state === 'home' ? (-.12 * i) + 's' : this.state === 'game' ? '0s' : (-.08 * i) + 's');
+    });
+  }
+  placeFigs(hop) {
+    const L = SLOTS[this.layout][this.state];
+    let order = MEMBERS.map(m => m.id);
+    if (this.state !== 'home') { const h = QUIZ[this.q].host, rest = order.filter(id => id !== h); order = [rest[0], rest[1], h, rest[2], rest[3]]; }
+    order.forEach((id, slot) => {
+      const f = this.figs.find(x => x.dataset.m === id);
+      const left = (L.c[slot] - 30) + 'px', bottom = L.b[slot] + 'px';
+      const moved = f.style.left !== left || f.style.bottom !== bottom;
+      f.style.left = left; f.style.bottom = bottom; f.style.setProperty('--sc', L.s[slot]);
+      if (hop && moved) { f.classList.add('hopping'); clearTimeout(f._hop); f._hop = setTimeout(() => f.classList.remove('hopping'), 900); }
+    });
+  }
+  setDay(i) {
+    this.day = i; const D = DAYS[i], past = i < TODAY, prev = i > 0, next = i < TODAY;
+    this.$('.h-sub').textContent = `~ made 4 vivian ~ daily quiz #${i + 1} ~ ${D.dow} dec ${D.d} ~`;
+    this.$('.h-enter small').textContent = past ? `click 2 play the dec ${D.d} quiz!!` : "click 2 start 2day's quiz!!";
+    this.$('.osd .date').textContent = `DEC. ${D.d} 2026`;
+    this.$('.tape .label small').innerHTML = `super fan game · dec ${D.d}<br>vivian's ~ DONT tape over!!`;
+    this.$('.h-links .day').textContent = `12/${D.d}`;
+    ['.prev', '.s1'].forEach(q => this.$('.h-links ' + q).classList.toggle('off', !prev));
+    ['.next', '.s2'].forEach(q => this.$('.h-links ' + q).classList.toggle('off', !next));
+  }
+  hardReset() {
+    this.root.classList.remove('tuning');
+    ['.static', '.bigplay'].forEach(q => this.$(q).classList.remove('on'));
+    this.$('.tape').className = 'tape';
+    this.$('.enter-btn').classList.remove('pressed');
+    this.$('.chart').className = 'chart';
+    this.$('.vivian').className = 'vivian'; this.root.classList.remove('viv-on');
+    this.scores = []; this.total = 0; this.streak = false; this.q = 0;
+    this.setQuestion(0, { instant:true });
+    this.setMeter();
+    this.setCounter('ur score', 0);
+    this.setState('home', { instant:true });
+  }
+  setQuestion(i, o = {}) {
+    this.q = i; const Q = QUIZ[i];
+    this.$('.tab').innerHTML = `<span class="hearts">${this.hearts()}</span> Q${i + 1}/5 · hosted by ${M[Q.host].name}`;
+    const p = this.$('.prompt'); p.classList.remove('credit'); p.textContent = Q.prompt;
+    this.$('.typed').textContent = ''; this.$('.result').innerHTML = '&nbsp;'; this.$('.result').classList.remove('on', 'bad');
+    this.$('.chart').className = 'chart';
+    this.timer(false); this.$('.osd .time').textContent = '0:00:' + SECS; this.$('.osd .time').classList.remove('low'); this.$('.osd .play').textContent = 'PLAY ▶';
+    this.$('.typed').className = 'typed';
+    if (this.state !== 'home') { this.applyMoves(); this.placeFigs(!o.instant); this.setMarquee(this.state === 'game' ? MQ.game(i) : MQ.streak); }
+  }
+
+  /* ---- moments ---- */
+  async tuneIn(w) {
+    const btn = this.$('.enter-btn');
+    btn.classList.add('pressed'); this.sparkleAt(btn, 12);
+    await w(260); btn.classList.remove('pressed');
+    this.root.classList.add('tuning'); this.setMarquee(MQ.tuning);
+    const tape = this.$('.tape'); tape.className = 'tape drop';
+    await w(950);
+    tape.className = 'tape insert';
+    await w(320);
+    this.$('.static').classList.add('on'); this.$('.bigplay').textContent = 'PLAY ▶'; this.$('.bigplay').classList.add('on');
+    this.scores = []; this.total = 0; this.streak = false; this.setMeter();
+    this.setCounter('ur score', 0);
+    this.setQuestion(0, { instant:true });
+    this.setState('game');
+    await w(1000);
+    this.$('.static').classList.remove('on'); this.$('.bigplay').classList.remove('on'); tape.className = 'tape';
+    this.root.classList.remove('tuning');
+  }
+  async tuneOut(w) {
+    this.$('.static').classList.add('on'); this.$('.bigplay').textContent = '⏏ EJECT'; this.$('.bigplay').classList.add('on');
+    await w(450);
+    this.streak = false; this.setState('home');
+    await w(700);
+    this.$('.static').classList.remove('on'); this.$('.bigplay').classList.remove('on');
+    this.scores = []; this.total = 0; this.setQuestion(0, { instant:true }); this.setMeter();
+  }
+  /* the VCR clock: SECS per question; o.speed > 1 fast-forwards (demo only), o.from resumes */
+  timer(on, o = {}) {
+    const el = this.$('.osd .time'), id = (this._tid = (this._tid || 0) + 1);
+    if (!on) return;
+    const from = o.from ?? (this.left ?? SECS), speed = o.speed || 1, t0 = performance.now();
+    this.$('.osd .play').textContent = speed > 1 ? '▶▶ FF' : 'PLAY ▶';
+    const tick = () => {
+      if (id !== this._tid) return;
+      this.left = Math.max(0, from - (performance.now() - t0) / 1000 * speed);
+      el.textContent = '0:00:' + String(Math.ceil(this.left)).padStart(2, '0'); el.classList.toggle('low', this.left <= 5);
+      if (this.left > 0) requestAnimationFrame(tick);
+    };
+    tick();
+  }
+  key(ch) { const k = this.root.querySelector(`.kbd [data-k="${ch}"]`); if (k) Rig.retrigger(k, 'hit', 140); }
+  async type(text, w, o = {}) {
+    const el = this.$('.typed'); el.textContent = ''; el.className = 'typed';
+    await w(o.lead ?? 650);
+    for (const ch of text) { el.textContent += ch; this.key(ch === ' ' ? 'space' : ch); await w((o.slow || 1) * (60 + Math.random() * 80)); }
+    if (o.submit === false) return;
+    await w(320);
+    const b = this.$('.btn98'); b.classList.add('pressed'); this.key('return');
+    await w(170); b.classList.remove('pressed');
+  }
+  /* a wrong guess costs nothing but time: shake, strike it out, joke line, clear the box */
+  async reject(why, w) {
+    const el = this.$('.typed'), res = this.$('.result');
+    el.classList.add('nope'); Rig.retrigger(this.$('.panel'), 'shake', 500);
+    res.innerHTML = `~*${why}*~ keep guessing!!`; res.classList.add('bad'); Rig.retrigger(res, 'on', 2100);
+    Rig.retrigger(this.hostFig(), 'flop', 1550);
+    const ch = this.$('.chart'); ch.className = 'chart bad retry';
+    ch.querySelector('small').textContent = 'nope!'; ch.querySelector('b').textContent = '✕'; ch.querySelector('span').innerHTML = 'keep<br>guessing!!';
+    void ch.offsetWidth; ch.classList.add('show');
+    await w(1300);
+    el.textContent = ''; el.className = 'typed';
+  }
+  /* the clock hit zero: whatever is in the box is submitted; a close typo still counts */
+  async timesUp(w) {
+    this.timer(false); this.$('.osd .time').textContent = '0:00:00';
+    Rig.retrigger(this.$('.timesup'), 'show', 1700);
+    await w(700);
+  }
+  async morph(to, w) {
+    const el = this.$('.typed'), abc = 'abcdefghijklmnopqrstuvwxyz'; el.classList.add('fix');
+    for (let i = 0; i <= to.length; i++) { el.textContent = to.slice(0, i) + [...to.slice(i)].map(c => c === ' ' ? ' ' : abc[Math.random() * 26 | 0]).join(''); await w(38); }
+    el.textContent = to; const p = this.posOf(el); this.sparkle(p.x, p.y, 8, 90, 14);
+    await w(250);
+  }
+  reveal(o = {}) {
+    const Q = QUIZ[this.q], ok = Q.ok !== false, pts = ok ? TIERS[Q.tier].pts : 0;
+    this.timer(false); this.$('.osd .time').classList.remove('low');
+    this.scores.push(pts); this.total += pts;
+    const res = this.$('.result');
+    res.innerHTML = ok ? resultLine(Q.tier) : `~*time's up!!*~ :(`; res.classList.toggle('bad', !ok);
+    if (!o.still) Rig.retrigger(res, 'on', 2100);
+    const p = this.$('.prompt'); p.classList.add('credit'); p.textContent = `♪ “${Q.title}” · ${Q.album} (${Q.year})`;
+    const ch = this.$('.chart');
+    ch.className = 'chart ' + (ok ? 'c' + Q.tier : 'bad');
+    ch.querySelector('small').textContent = ok ? 'debuts at' : 'did not chart';
+    ch.querySelector('b').textContent = ok ? '#' + (6 - Q.tier) : '✕';
+    ch.querySelector('span').textContent = '+' + pts;
+    void ch.offsetWidth; ch.classList.add(o.still ? 'stay' : 'show');
+    this.$('.tab .hearts').innerHTML = this.hearts();
+    if (o.still) this.setCounter('ur score', this.total); else this.countTo(this.total);
+    this.setMeter();
+    if (!o.still) {
+      if (ok) { this.figs.forEach((f, i) => setTimeout(() => Rig.retrigger(f, 'jump', 700), i * 60)); this.sparkleAt(res, 10); }
+      else Rig.retrigger(this.hostFig(), 'flop', 1550);
+    }
+    return this.scores.length >= 2 && this.avg() >= STREAK_AT;
+  }
+  setStreak(on) {
+    if (on === this.streak) return; this.streak = on;
+    if (on) {
+      Rig.retrigger(this.$('.flash'), 'go', 500); this.setState('streak'); this.vivian();
+      setTimeout(() => this.figs.forEach((f, i) => setTimeout(() => Rig.retrigger(f, 'jump', 700), i * 70)), 500);
+    } else { this.setState('game'); Rig.retrigger(this.$('.lost'), 'show', 2000); }
+  }
+  vivian(o = {}) {
+    const v = this.$('.vivian'); this.root.classList.add('viv-on');
+    if (o.still) { v.className = 'vivian stay'; return; }
+    Rig.retrigger(v, 'show', 2600);
+    const wide = this.layout === 'desk' ? [520, 220] : [300, 170];
+    [150, 400, 700, 1000].forEach(d => setTimeout(() => this.sparkle(this.base / 2, 250, 10, ...wide), d));
+    clearTimeout(this._viv); this._viv = setTimeout(() => this.root.classList.remove('viv-on'), 2300);
+  }
+  showFinal() {
+    const great = this.avg() >= STREAK_AT;
+    this.$('.result').innerHTML = great
+      ? `~*${this.total} pts!! that's what makes you <span class="rb">vivian</span>*~`
+      : `~*final score: <span class="tn t${tierOf(this.avg())}">${this.total} pts</span>!! ${this.day < TODAY ? "now try 2day's" : 'come back 2morrow'}*~`;
+    this.$('.result').classList.remove('bad');
+    if (great) this.vivian();
+    this.$('.chart').className = 'chart';
+    this.setMarquee(MQ.end(this.total, this.day < TODAY, this.day + 1));
+  }
+
+  /* ---- frozen compositions for the screen-by-screen boards ---- */
+  still(scene) {
+    this.hardReset();
+    if (scene === 'home') return;
+    this.setCounter('ur score', 0);
+    if (scene === 'game') {
+      this.setQuestion(0, { instant:true }); this.setState('game', { instant:true });
+      this.$('.typed').textContent = 'through the d'; this.$('.osd .time').textContent = '0:00:21';
+      return;
+    }
+    this.scores = [60, 80, 25]; this.total = 165;
+    this.setQuestion(3, { instant:true });
+    this.$('.typed').textContent = 'summer love';
+    this.reveal({ still:true });
+    this.streak = true; this.setState('streak', { instant:true });
+    if (scene === 'vivian') this.vivian({ still:true });
+  }
+}
+
+/* ================= build the page ================= */
+document.querySelector('#rankTable tbody').innerHTML = TIERS.map((T, k) =>
+  `<tr><td><span class="chip t${k}">${T.name}</span></td><td>${T.pts}</td><td>${T.rarity}</td><td>debuts at #${6 - k}</td><td>~*${T.say[0]} ${T.name}${T.say[1]}*~ +${T.pts}</td></tr>`).join('')
+  + `<tr><td><span class="chip bad">wrong guess</span></td><td>–</td><td>–</td><td>nope! ✕ keep guessing!!</td><td>~*a joke line for that question*~ keep guessing!!</td></tr>`
+  + `<tr><td><span class="chip bad">time ran out</span></td><td>0</td><td>–</td><td>did not chart ✕</td><td>~*time's up!!*~ :(</td></tr>`;
+const flowScreens = [new Screen(document.getElementById('flowDesk'), 'desk'), new Screen(document.getElementById('flowMob'), 'mob')];
+document.querySelectorAll('[data-still]').forEach(el => { const [layout, scene] = el.dataset.still.split(':'); new Screen(el, layout).still(scene); });
+Rig.loadPhotos('../public/heads/');
+
+/* pause animations for screens that are off screen */
+const io = new IntersectionObserver(es => es.forEach(e => { const s = SCREENS.find(x => x.mount === e.target); if (s) s.root.classList.toggle('paused', !e.isIntersecting); }));
+SCREENS.forEach(s => io.observe(s.mount));
+
+/* ================= the scripted game (desktop + phone in sync) ================= */
+let RUN = 0; const CANCEL = Symbol('cancel');
+async function play(from = 'home') {
+  const id = ++RUN;
+  const w = ms => new Promise((res, rej) => setTimeout(() => id === RUN ? res() : rej(CANCEL), ms));
+  const all = fn => Promise.all(flowScreens.map(fn));
+  document.querySelectorAll('[data-jump]').forEach(b => b.classList.toggle('on', b.dataset.jump === from));
+  try {
+    for (;;) {
+      let start = 0;
+      if (from === 'streak') {
+        flowScreens.forEach(s => {
+          s.hardReset(); s.setCounter('ur score', 0);
+          s.scores = [60]; s.total = 60; s.setQuestion(1, { instant:true }); s.setState('game', { instant:true });
+          s.$('.typed').textContent = '18'; s.reveal({ still:true });
+        });
+        await w(500);
+        flowScreens.forEach(s => s.setStreak(true));
+        await w(2900); start = 2;
+      } else {
+        flowScreens.forEach(s => s.hardReset());
+        if (from === 'home') await w(3600);
+        await all(s => s.tuneIn(w));
+      }
+      from = 'home';
+      for (let i = start; i < QUIZ.length; i++) {
+        flowScreens.forEach(s => s.setQuestion(i));
+        await w(900);
+        const Q = QUIZ[i];
+        flowScreens.forEach(s => s.timer(true, { from:SECS }));
+        for (const t of Q.tries || []) { await all(s => s.type(t.a, w)); await all(s => s.reject(t.why, w)); }
+        if (Q.timeUp) {
+          flowScreens.forEach(s => s.timer(true, { from:SECS, speed:14 }));   // she thinks for a while...
+          await w(1800);
+          flowScreens.forEach(s => s.timer(true, { from:4 }));
+          await all(s => s.type(Q.a, w, { submit:false, lead:300, slow:2.3 }));
+          await w(Math.max(0, flowScreens[0].left * 1000 - 80));
+          await all(s => s.timesUp(w));
+          await all(s => s.morph(Q.title, w));
+        } else await all(s => s.type(Q.a, w));
+        let streakNow = false; flowScreens.forEach(s => { streakNow = s.reveal(); });
+        await w(1150);
+        flowScreens.forEach(s => s.setStreak(streakNow));
+        await w(2300);
+      }
+      flowScreens.forEach(s => s.showFinal());
+      await w(2600);
+      await all(s => s.tuneOut(w));
+      document.querySelectorAll('[data-jump]').forEach(b => b.classList.remove('on'));
+    }
+  } catch (e) { if (e !== CANCEL) throw e; }
+}
+flowScreens.forEach(s => s.onEnter = () => { if (s.state === 'home' && !s.root.classList.contains('tuning')) play('game'); });
+function goDay(i) {
+  DAY = Math.max(0, Math.min(TODAY, i));
+  flowScreens.forEach(s => { s.setDay(DAY); const p = s.posOf(s.$('.h-sub')); s.sparkle(p.x, p.y, 10, 260, 20); });
+  document.querySelectorAll('[data-today]').forEach(b => b.classList.toggle('on', +b.dataset.today === TODAY));
+  play('home');
+}
+flowScreens.forEach(s => s.onDay = i => { if (s.state === 'home' && !s.root.classList.contains('tuning')) goDay(i); });
+document.querySelectorAll('[data-today]').forEach(b => b.addEventListener('click', () => { TODAY = +b.dataset.today; goDay(TODAY); }));
+document.querySelectorAll('[data-today]').forEach(b => b.classList.toggle('on', +b.dataset.today === TODAY));
+document.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => play(b.dataset.jump)));
+play('home');
+
+/* ================= head gags ================= */
+const visible = () => SCREENS.filter(s => !s.root.classList.contains('paused'));
+document.querySelectorAll('[data-gag]').forEach(b => b.addEventListener('click', () => visible().forEach(s => Rig.gags[b.dataset.gag](s.root))));
+const chaos = document.getElementById('chaos');
+setInterval(() => {
+  const v = visible(); if (!chaos.checked || document.hidden || !v.length) return;
+  Rig.pick([Rig.gags.spin, Rig.gags.spin, Rig.gags.swap, Rig.gags.cutout, Rig.gags.big])(Rig.pick(v).root);
+}, 2400);
+</script>
+</body>
+</html>

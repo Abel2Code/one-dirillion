@@ -1,0 +1,1409 @@
+{
+ "quiz": 3,
+ "date": "2026-12-11",
+ "questions": [
+  {
+   "host": "louis",
+   "prompt": "name an award show where 1D won something",
+   "pool": "own",
+   "dict": "awards",
+   "why": "no 1D win there :(",
+   "nope": {
+    "Grammy Awards": "never even nominated for a Grammy :(",
+    "Grammys": "never even nominated for a Grammy :(",
+    "iHeartRadio Music Awards": "only nominated there :(",
+    "JUNO Awards": "only nominated there :(",
+    "Kerrang! Awards": "only nominated there :(",
+    "MTV Video Music Awards Japan": "only nominated there :(",
+    "Young Hollywood Awards": "only nominated there :(",
+    "UK Music Video Awards": "only nominated there :(",
+    "O Music Awards": "only nominated there :(",
+    "Do Something Awards": "only nominated there :(",
+    "Golden Trailer Awards": "only nominated there :(",
+    "Canadian Radio Music Awards": "only nominated there :(",
+    "International Dance Music Awards": "only nominated there :(",
+    "Premios Oye!": "only nominated there :(",
+    "Neox Fan Awards": "only nominated there :(",
+    "Pollstar Awards": "only nominated there :("
+   },
+   "answers": [
+    {
+     "a": "Brit Awards",
+     "pts": 10,
+     "aka": [
+      "brits",
+      "brit",
+      "the brits",
+      "brit award"
+     ],
+     "credit": "won 2012–2016 (5 years running!)"
+    },
+    {
+     "a": "Teen Choice Awards",
+     "pts": 25,
+     "aka": [
+      "teen choice",
+      "tcas",
+      "tca"
+     ],
+     "credit": "won 2012, 2015, 2016"
+    },
+    {
+     "a": "MTV Video Music Awards",
+     "pts": 25,
+     "aka": [
+      "vmas",
+      "vma",
+      "mtv vmas",
+      "video music awards"
+     ],
+     "credit": "won 2012"
+    },
+    {
+     "a": "American Music Awards",
+     "pts": 25,
+     "aka": [
+      "amas",
+      "ama"
+     ],
+     "credit": "won 2013"
+    },
+    {
+     "a": "Nickelodeon Kids' Choice Awards",
+     "pts": 25,
+     "aka": [
+      "kids choice awards",
+      "kids choice",
+      "kcas",
+      "kca"
+     ],
+     "credit": "won 2013 (USA)"
+    },
+    {
+     "a": "Billboard Music Awards",
+     "pts": 40,
+     "aka": [
+      "bbmas",
+      "billboard",
+      "billboard awards"
+     ],
+     "credit": "won 2013, 2015"
+    },
+    {
+     "a": "MTV Europe Music Awards",
+     "pts": 40,
+     "aka": [
+      "emas",
+      "ema",
+      "mtv emas",
+      "europe music awards"
+     ],
+     "credit": "won 2012, 2014"
+    },
+    {
+     "a": "People's Choice Awards",
+     "pts": 40,
+     "aka": [
+      "peoples choice",
+      "pcas"
+     ],
+     "credit": "won 2013"
+    },
+    {
+     "a": "Radio Disney Music Awards",
+     "pts": 40,
+     "aka": [
+      "rdmas",
+      "radio disney"
+     ],
+     "credit": "won 2013, 2014, 2016"
+    },
+    {
+     "a": "BBC Radio 1 Teen Awards",
+     "pts": 60,
+     "aka": [
+      "radio 1 teen awards",
+      "teen awards"
+     ],
+     "credit": "won 2012, 2015"
+    },
+    {
+     "a": "NME Awards",
+     "pts": 60,
+     "aka": [
+      "nme"
+     ],
+     "credit": "won 2012"
+    },
+    {
+     "a": "World Music Awards",
+     "pts": 60,
+     "credit": "won 2014"
+    },
+    {
+     "a": "Nickelodeon UK Kids' Choice Awards",
+     "pts": 60,
+     "aka": [
+      "kids choice awards uk"
+     ],
+     "credit": "won 2012"
+    },
+    {
+     "a": "ARIA Music Awards",
+     "pts": 60,
+     "aka": [
+      "arias",
+      "aria"
+     ],
+     "credit": "won 2012 (Australia)"
+    },
+    {
+     "a": "MuchMusic Video Awards",
+     "pts": 60,
+     "aka": [
+      "muchmusic",
+      "mmvas"
+     ],
+     "credit": "won 2015 (Canada)"
+    },
+    {
+     "a": "YouTube Music Awards",
+     "pts": 60,
+     "aka": [
+      "youtube awards"
+     ],
+     "credit": "won 2015"
+    },
+    {
+     "a": "Billboard Touring Awards",
+     "pts": 60,
+     "credit": "won 2013"
+    },
+    {
+     "a": "Shorty Awards",
+     "pts": 60,
+     "aka": [
+      "shortys"
+     ],
+     "credit": "won 2013"
+    },
+    {
+     "a": "Bambi Awards",
+     "pts": 80,
+     "aka": [
+      "bambi",
+      "bambis"
+     ],
+     "credit": "won 2012 (Germany)"
+    },
+    {
+     "a": "Bravo Otto",
+     "pts": 80,
+     "credit": "won 2012 (Germany)"
+    },
+    {
+     "a": "Japan Gold Disc Awards",
+     "pts": 80,
+     "aka": [
+      "japan gold disc"
+     ],
+     "credit": "won 2013"
+    },
+    {
+     "a": "NRJ Music Awards",
+     "pts": 80,
+     "aka": [
+      "nrj"
+     ],
+     "credit": "won 2012 (France)"
+    },
+    {
+     "a": "MTV Video Music Awards Brazil",
+     "pts": 80,
+     "aka": [
+      "vma brazil",
+      "vmb"
+     ],
+     "credit": "won 2012"
+    },
+    {
+     "a": "MTV Music Awards Italy",
+     "pts": 80,
+     "aka": [
+      "mtv italy"
+     ],
+     "credit": "won 2013, 2016"
+    },
+    {
+     "a": "Nickelodeon Mexico Kids' Choice Awards",
+     "pts": 80,
+     "aka": [
+      "kids choice awards mexico"
+     ],
+     "credit": "won 2012, 2014, 2015"
+    },
+    {
+     "a": "Nickelodeon Australian Kids' Choice Awards",
+     "pts": 80,
+     "aka": [
+      "kids choice awards australia"
+     ],
+     "credit": "won 2013"
+    },
+    {
+     "a": "Los Premios 40 Principales España",
+     "pts": 80,
+     "aka": [
+      "40 principales",
+      "premios 40 principales"
+     ],
+     "credit": "won 2012, 2014 (Spain)"
+    },
+    {
+     "a": "Music Video Honours",
+     "pts": 80,
+     "aka": [
+      "4music video honours"
+     ],
+     "credit": "won 2011 (4Music, UK)"
+    },
+    {
+     "a": "IFPI Global Recording Artist Award",
+     "pts": 80,
+     "aka": [
+      "ifpi"
+     ],
+     "credit": "won 2014"
+    },
+    {
+     "a": "JIM Awards",
+     "pts": 100,
+     "aka": [
+      "jim"
+     ],
+     "credit": "won 2012, 2015 (Belgium)"
+    },
+    {
+     "a": "Telehit Awards",
+     "pts": 100,
+     "aka": [
+      "telehit"
+     ],
+     "credit": "won 2012 (Mexico)"
+    },
+    {
+     "a": "Myx Music Awards",
+     "pts": 100,
+     "aka": [
+      "myx"
+     ],
+     "credit": "won 2013 (Philippines)"
+    },
+    {
+     "a": "Meus Prêmios Nick",
+     "pts": 100,
+     "credit": "won 2012, 2015 (Brazil)"
+    },
+    {
+     "a": "Nickelodeon Kids' Choice Awards Argentina",
+     "pts": 100,
+     "credit": "won 2012"
+    },
+    {
+     "a": "Nickelodeon Kids' Choice Awards Colombia",
+     "pts": 100,
+     "credit": "won 2014"
+    },
+    {
+     "a": "Los Premios 40 Principales América",
+     "pts": 100,
+     "credit": "won 2012"
+    },
+    {
+     "a": "NewNowNext Awards",
+     "pts": 100,
+     "credit": "won 2013"
+    },
+    {
+     "a": "Pure Beauty Awards",
+     "pts": 100,
+     "credit": "won 2013, 2014"
+    },
+    {
+     "a": "United By Pop Awards",
+     "pts": 100,
+     "credit": "won 2018"
+    },
+    {
+     "a": "Youth Rock Awards",
+     "pts": 100,
+     "credit": "won 2011"
+    },
+    {
+     "a": "FiFi Awards",
+     "pts": 100,
+     "aka": [
+      "fifis"
+     ],
+     "credit": "won 2014 (for their perfume!)"
+    },
+    {
+     "a": "Rockbjörnen",
+     "pts": 100,
+     "credit": "won (Sweden)"
+    }
+   ],
+   "decoys": [
+    "Grammy Awards",
+    "Grammys",
+    "Golden Globes",
+    "Oscars",
+    "Emmys",
+    "BET Awards",
+    "CMT Music Awards",
+    "Latin Grammys",
+    "iHeartRadio Music Awards",
+    "JUNO Awards",
+    "Kerrang! Awards",
+    "MTV Video Music Awards Japan",
+    "Young Hollywood Awards",
+    "UK Music Video Awards",
+    "O Music Awards",
+    "Do Something Awards",
+    "Golden Trailer Awards",
+    "Canadian Radio Music Awards",
+    "International Dance Music Awards",
+    "Premios Oye!",
+    "Neox Fan Awards",
+    "Pollstar Awards"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name an act that toured with 1D (opened for them, or they opened for)",
+   "pool": "own",
+   "dict": "people",
+   "why": "never toured with 1D!!",
+   "nope": {
+    "Matt Cardle": "the X Factor Live tour doesn't count, openers only!!",
+    "Rebecca Ferguson": "the X Factor Live tour doesn't count, openers only!!",
+    "Cher Lloyd": "the X Factor Live tour doesn't count, openers only!!",
+    "Mary Byrne": "the X Factor Live tour doesn't count, openers only!!",
+    "Wagner": "the X Factor Live tour doesn't count, openers only!!",
+    "Katie Waissel": "the X Factor Live tour doesn't count, openers only!!",
+    "Aiden Grimshaw": "the X Factor Live tour doesn't count, openers only!!",
+    "Paije Richardson": "the X Factor Live tour doesn't count, openers only!!",
+    "Treyc Cohen": "the X Factor Live tour doesn't count, openers only!!"
+   },
+   "answers": [
+    {
+     "a": "5 Seconds of Summer",
+     "pts": 10,
+     "aka": [
+      "5sos",
+      "five seconds of summer",
+      "5 sos"
+     ],
+     "credit": "opened Take Me Home (2013) and Where We Are (2014)"
+    },
+    {
+     "a": "Big Time Rush",
+     "pts": 25,
+     "aka": [
+      "btr"
+     ],
+     "credit": "THEY opened for Big Time Rush in 2012 (Better with U Tour)"
+    },
+    {
+     "a": "Olly Murs",
+     "pts": 25,
+     "credit": "opened Up All Night in North America (2012) and Japan (2013)"
+    },
+    {
+     "a": "Icona Pop",
+     "pts": 40,
+     "credit": "opened On the Road Again (2015)"
+    },
+    {
+     "a": "McBusted",
+     "pts": 40,
+     "aka": [
+      "mcfly",
+      "busted"
+     ],
+     "credit": "opened Where We Are (2014) and On the Road Again (2015)"
+    },
+    {
+     "a": "Camryn",
+     "pts": 40,
+     "credit": "opened Up All Night and Take Me Home"
+    },
+    {
+     "a": "Jamie Lawson",
+     "pts": 60,
+     "credit": "opened On the Road Again in London (2015)"
+    },
+    {
+     "a": "Augustana",
+     "pts": 60,
+     "credit": "opened On the Road Again (2015)"
+    },
+    {
+     "a": "Samantha Jade",
+     "pts": 60,
+     "credit": "opened On the Road Again in Australia (2015)"
+    },
+    {
+     "a": "Abraham Mateo",
+     "pts": 60,
+     "credit": "opened Where We Are in Lima and Barcelona (2014)"
+    },
+    {
+     "a": "Boyce Avenue",
+     "pts": 60,
+     "credit": "opened Up All Night in the UK and Ireland (2011–12)"
+    },
+    {
+     "a": "Jamie Scott",
+     "pts": 60,
+     "credit": "opened Where We Are (2014)... and co-wrote loads of their songs!!"
+    },
+    {
+     "a": "Justice Crew",
+     "pts": 80,
+     "credit": "opened Up All Night in Australia (2012)"
+    },
+    {
+     "a": "Johnny Ruffo",
+     "pts": 80,
+     "credit": "opened Up All Night in Australia (2012)"
+    },
+    {
+     "a": "Annah Mac",
+     "pts": 80,
+     "credit": "opened Up All Night in New Zealand (2012)"
+    },
+    {
+     "a": "Manika",
+     "pts": 80,
+     "credit": "opened Up All Night in North America (2012)"
+    },
+    {
+     "a": "Matt Lonsdale",
+     "pts": 80,
+     "credit": "opened Up All Night in the UK and Ireland (2011–12)"
+    },
+    {
+     "a": "JetLag",
+     "pts": 100,
+     "credit": "opened Take Me Home in Mexico City (2013)"
+    },
+    {
+     "a": "El Freaky",
+     "pts": 100,
+     "credit": "opened Where We Are in Bogotá (2014)"
+    },
+    {
+     "a": "Sonus",
+     "pts": 100,
+     "credit": "opened Where We Are in Buenos Aires (2014)"
+    },
+    {
+     "a": "P9",
+     "pts": 100,
+     "credit": "opened Where We Are in Rio (2014)"
+    },
+    {
+     "a": "D.A.M.A",
+     "pts": 100,
+     "aka": [
+      "dama"
+     ],
+     "credit": "opened Where We Are in Porto (2014)"
+    },
+    {
+     "a": "DJ Lincey",
+     "pts": 100,
+     "credit": "opened On the Road Again in Singapore (2015)"
+    },
+    {
+     "a": "DJ Ono",
+     "pts": 100,
+     "credit": "opened On the Road Again in Bangkok (2015)"
+    },
+    {
+     "a": "DJ Yin",
+     "pts": 100,
+     "credit": "opened On the Road Again in Hong Kong (2015)"
+    },
+    {
+     "a": "DJ Nivram",
+     "pts": 100,
+     "credit": "opened On the Road Again in Manila (2015)"
+    },
+    {
+     "a": "CDLC",
+     "pts": 100,
+     "credit": "opened On the Road Again in Jakarta (2015)"
+    },
+    {
+     "a": "Johnny Apple",
+     "pts": 100,
+     "credit": "opened On the Road Again in Johannesburg (2015)"
+    }
+   ],
+   "decoys": [
+    "Ed Sheeran",
+    "Taylor Swift",
+    "Justin Bieber",
+    "The Wanted",
+    "JLS",
+    "Matt Cardle",
+    "Rebecca Ferguson",
+    "Cher Lloyd",
+    "Mary Byrne",
+    "Wagner",
+    "Katie Waissel",
+    "Aiden Grimshaw",
+    "Paije Richardson",
+    "Treyc Cohen"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a US state where 1D played a concert",
+   "pool": "own",
+   "why": "they never played there :(",
+   "nope": {
+    "Kansas": "Kansas City is actually in MISSOURI!!",
+    "Washington, D.C.": "DC isn't a state (yet)!!"
+   },
+   "answers": [
+    {
+     "a": "California",
+     "pts": 10,
+     "credit": "Los Angeles, Pasadena, San Diego +5 more"
+    },
+    {
+     "a": "New York",
+     "pts": 10,
+     "credit": "New York City, Wantagh, Orchard Park"
+    },
+    {
+     "a": "Florida",
+     "pts": 25,
+     "credit": "Tampa, Sunrise, Orlando +2 more"
+    },
+    {
+     "a": "Texas",
+     "pts": 25,
+     "credit": "Dallas, Houston, The Woodlands +3 more"
+    },
+    {
+     "a": "New Jersey",
+     "pts": 25,
+     "credit": "East Rutherford, Camden"
+    },
+    {
+     "a": "Illinois",
+     "pts": 40,
+     "credit": "Chicago, Tinley Park, Rosemont"
+    },
+    {
+     "a": "Pennsylvania",
+     "pts": 40,
+     "credit": "Philadelphia, Hershey, Pittsburgh"
+    },
+    {
+     "a": "Massachusetts",
+     "pts": 40,
+     "credit": "Foxborough, Mansfield"
+    },
+    {
+     "a": "Georgia",
+     "pts": 40,
+     "credit": "Atlanta, Duluth"
+    },
+    {
+     "a": "Nevada",
+     "pts": 40,
+     "credit": "Las Vegas"
+    },
+    {
+     "a": "Michigan",
+     "pts": 40,
+     "credit": "Detroit, Auburn Hills"
+    },
+    {
+     "a": "Washington",
+     "pts": 40,
+     "aka": [
+      "washington state"
+     ],
+     "credit": "Seattle"
+    },
+    {
+     "a": "Ohio",
+     "pts": 60,
+     "credit": "Columbus, Cleveland"
+    },
+    {
+     "a": "Tennessee",
+     "pts": 60,
+     "credit": "Nashville"
+    },
+    {
+     "a": "North Carolina",
+     "pts": 60,
+     "credit": "Charlotte, Raleigh"
+    },
+    {
+     "a": "Arizona",
+     "pts": 60,
+     "credit": "Phoenix, Glendale"
+    },
+    {
+     "a": "Minnesota",
+     "pts": 60,
+     "credit": "Minneapolis"
+    },
+    {
+     "a": "Missouri",
+     "pts": 60,
+     "credit": "Kansas City, St. Louis"
+    },
+    {
+     "a": "Colorado",
+     "pts": 60,
+     "credit": "Denver"
+    },
+    {
+     "a": "Virginia",
+     "pts": 60,
+     "credit": "Fairfax"
+    },
+    {
+     "a": "Maryland",
+     "pts": 60,
+     "credit": "Baltimore"
+    },
+    {
+     "a": "Connecticut",
+     "pts": 80,
+     "credit": "Uncasville"
+    },
+    {
+     "a": "Kentucky",
+     "pts": 80,
+     "credit": "Louisville"
+    },
+    {
+     "a": "Utah",
+     "pts": 80,
+     "credit": "West Valley City"
+    },
+    {
+     "a": "Indiana",
+     "pts": 80,
+     "credit": "Indianapolis"
+    },
+    {
+     "a": "Wisconsin",
+     "pts": 80,
+     "credit": "Milwaukee"
+    },
+    {
+     "a": "Louisiana",
+     "pts": 80,
+     "credit": "New Orleans"
+    },
+    {
+     "a": "Oklahoma",
+     "pts": 100,
+     "credit": "Tulsa"
+    }
+   ],
+   "decoys": [
+    "Alabama",
+    "Alaska",
+    "Arkansas",
+    "Delaware",
+    "Hawaii",
+    "Idaho",
+    "Iowa",
+    "Kansas",
+    "Maine",
+    "Mississippi",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Mexico",
+    "North Dakota",
+    "Oregon",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Vermont",
+    "West Virginia",
+    "Wyoming",
+    "Washington, D.C.",
+    "Puerto Rico"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a 1D song one of the boys helped write",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "none of the boys have a writing credit on that one!!",
+   "nope": {
+    "Moments": "Ed Sheeran wrote that one!!",
+    "Little Things": "Ed Sheeran wrote that one!!",
+    "18": "Ed Sheeran wrote that one!!",
+    "Over Again": "Ed Sheeran wrote that one!!",
+    "I Want to Write You a Song": "that was Ammar Malik... NOT Zayn Malik!!"
+   },
+   "answers": [
+    {
+     "a": "Story of My Life",
+     "pts": 10,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Diana",
+     "pts": 40,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "History",
+     "pts": 40,
+     "credit": "written with Liam and Louis"
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 40,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Olivia",
+     "pts": 40,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "Perfect",
+     "pts": 40,
+     "credit": "written with Harry and Louis"
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 40,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Back for You",
+     "pts": 60,
+     "credit": "written with Harry, Niall, Liam and Louis"
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Clouds",
+     "pts": 60,
+     "credit": "written with Louis, Liam and Zayn"
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60,
+     "credit": "written with Niall (with McFly)"
+    },
+    {
+     "a": "End of the Day",
+     "pts": 60,
+     "credit": "written with Liam and Louis"
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Fireproof",
+     "pts": 60,
+     "credit": "written with Liam and Louis"
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 60,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Happily",
+     "pts": 60,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 60,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60,
+     "credit": "written with Liam, Louis and Zayn"
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60,
+     "credit": "written with Liam and Louis"
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60,
+     "credit": "written with Louis"
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60,
+     "credit": "written with Niall"
+    },
+    {
+     "a": "No Control",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Right Now",
+     "pts": 60,
+     "credit": "written with Louis, Liam and Harry"
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 60,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Something Great",
+     "pts": 60,
+     "credit": "written with Harry (with Gary Lightbody)"
+    },
+    {
+     "a": "Spaces",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 60,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "Strong",
+     "pts": 60,
+     "credit": "written with Louis"
+    },
+    {
+     "a": "Summer Love",
+     "pts": 60,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Taken",
+     "pts": 60,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "What a Feeling",
+     "pts": 60,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 60,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "A.M.",
+     "pts": 80,
+     "credit": "written with Harry, Niall, Liam and Louis"
+    },
+    {
+     "a": "Alive",
+     "pts": 80,
+     "credit": "written with Louis"
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 80,
+     "credit": "written with all five"
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Illusion",
+     "pts": 80,
+     "credit": "written with Liam"
+    },
+    {
+     "a": "Still the One",
+     "pts": 80,
+     "credit": "written with Liam, Louis and Harry"
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80,
+     "credit": "written with Niall"
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80,
+     "credit": "written with Harry"
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80,
+     "credit": "written with Louis"
+    },
+    {
+     "a": "Wolves",
+     "pts": 80,
+     "credit": "written with Niall and Liam"
+    },
+    {
+     "a": "Home",
+     "pts": 100,
+     "credit": "written with Louis and Liam"
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100,
+     "credit": "written with all five"
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a song from one of the boys' FIRST solo albums",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's not on a first solo album!!",
+   "answers": [
+    {
+     "a": "Sign of the Times",
+     "pts": 10,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Pillowtalk",
+     "pts": 25,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Slow Hands",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Strip That Down",
+     "pts": 25,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "This Town",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Get Low",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Kill My Mind",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Like I Would",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016, deluxe)"
+    },
+    {
+     "a": "Sweet Creature",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Too Much to Ask",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Two of Us",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Walls",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Wrong",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "All I Want (For Christmas)",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Always You",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Bedroom Floor",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Befour",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Borderz",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Both Ways",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Carolina",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Defenceless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Don't Let It Break Your Heart",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Drunk",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Ever Since New York",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Familiar",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Fearless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Fire Away",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Flicker",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Fool for You",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "For You",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "From the Dining Table",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Habit",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Heart Meet Break",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Hips Don't Lie",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "It's You",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Live Forever",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Lucozade",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Meet Me in the Hallway",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "On the Loose",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Only Angel",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Only the Brave",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Paper Houses",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Perfect Now",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Polaroid",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Rear View",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Remember",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Rude Hours",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Say It All",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Seeing Blind",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "She",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Since We're Alone",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Stack It Up",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Tell Your Friends",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "TiO",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Too Young",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Truth",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Two Ghosts",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "We Made It",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Weekend",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Woman",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "You and Me",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Blue",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016, deluxe)"
+    },
+    {
+     "a": "Bright",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016, deluxe)"
+    },
+    {
+     "a": "Mirrors",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017, deluxe)"
+    },
+    {
+     "a": "On My Own",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017, deluxe)"
+    },
+    {
+     "a": "She Don't Love Me",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016, deluxe)"
+    },
+    {
+     "a": "The Tide",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017, deluxe)"
+    },
+    {
+     "a": "Before It Ends",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019, Target edition)"
+    },
+    {
+     "a": "Do Something Good",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016, Target edition)"
+    },
+    {
+     "a": "Down",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019, Japanese edition)"
+    },
+    {
+     "a": "Golden",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016, Target edition)"
+    },
+    {
+     "a": "Hurting Me",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019, Target edition)"
+    },
+    {
+     "a": "Just Hold On",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2020, Japanese edition)"
+    },
+    {
+     "a": "Miss You",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2020, Japanese edition)"
+    },
+    {
+     "a": "Nobody Else",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019, Japanese edition)"
+    },
+    {
+     "a": "Trouble",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019, Japanese edition)"
+    }
+   ]
+  }
+ ]
+}

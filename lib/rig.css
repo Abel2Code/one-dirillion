@@ -1,0 +1,81 @@
+/* Stick-figure rig: shared by the design prototypes (and later the game). */
+@property --ink { syntax: '<color>'; inherits: true; initial-value: #111; }
+
+.fig { position:absolute; width:60px; height:170px; --sw:5px; --beat:.5s; transform-origin:50% 100%; transform:scale(var(--sc, 1)); cursor:pointer; }
+.fig .hop { position:absolute; inset:0; }
+.fig.hopping .hop { animation:hopArc .85s cubic-bezier(.3, .6, .4, 1); }
+@keyframes hopArc { 0%, 100% { transform:translateY(0); } 45% { transform:translateY(-90px) rotate(-8deg); } }
+.fig .rig { position:absolute; inset:0; transform-origin:50% 100%; animation:bob var(--beat) ease-in-out infinite alternate; animation-delay:var(--delay, 0s); }
+@keyframes bob { from { transform:translateY(0) rotate(var(--r1, 0deg)); } to { transform:translateY(var(--ty, -6px)) rotate(var(--r2, 0deg)); } }
+
+.head-wrap { position:absolute; left:50%; top:0; width:58px; height:64px; margin-left:-29px; z-index:2; transform-origin:50% 100%; animation:bobble calc(var(--beat) * 2) ease-in-out infinite; animation-delay:var(--delay, 0s); }
+@keyframes bobble { 0%, 100% { transform:rotate(-9deg); } 50% { transform:rotate(9deg); } }
+.head { position:absolute; inset:0; transform-origin:50% 58%; transition:transform .17s ease-in-out; }
+.head.flip { transform:scaleX(0); }
+.face { width:100%; height:100%; }
+.face svg, .face img { display:block; width:100%; height:100%; object-fit:contain;
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 3px 0 rgba(0,0,0,.35)); }
+
+.torso { position:absolute; left:50%; top:60px; width:var(--sw); height:48px; margin-left:calc(var(--sw) / -2); background:var(--ink); border-radius:var(--sw); }
+.limb { position:absolute; left:0; width:var(--sw); background:var(--ink); border-radius:var(--sw); transform-origin:50% 2px;
+  --a:0deg; --b:0deg; --p1:0deg; --p2:0deg; --p3:0deg; --p4:0deg;
+  transform:rotate(var(--a)); animation:swing var(--beat) ease-in-out infinite alternate; animation-delay:var(--delay, 0s); }
+@keyframes swing { from { transform:rotate(var(--a)); } to { transform:rotate(var(--b)); } }
+@keyframes pose { 0%, 21% { transform:rotate(var(--p1)); } 25%, 46% { transform:rotate(var(--p2)); } 50%, 71% { transform:rotate(var(--p3)); } 75%, 96% { transform:rotate(var(--p4)); } 100% { transform:rotate(var(--p1)); } }
+.arm  { top:4px; height:33px; }
+.fore { top:calc(100% - 4px); height:29px; }
+.leg  { top:calc(100% - 4px); height:32px; }
+.shin { top:calc(100% - 4px); height:32px; }
+.fore::after { content:""; position:absolute; left:50%; bottom:-5px; width:calc(var(--sw) * 2.2); height:calc(var(--sw) * 2.2); transform:translateX(-50%); border-radius:50%; background:var(--hand, var(--ink)); }
+.shin::after { content:""; position:absolute; bottom:-2px; width:14px; height:var(--sw); border-radius:var(--sw); background:var(--ink); }
+.leg.l .shin::after { right:0; }
+.leg.r .shin::after { left:0; }
+.tag { position:absolute; left:50%; top:100%; margin-top:6px; transform:translateX(-50%); white-space:nowrap; }
+
+/* moves that swing between --a and --b */
+.mv-roof { --ty:-9px; }
+.mv-roof .arm.l { --a:85deg; --b:112deg; }   .mv-roof .arm.l .fore { --a:72deg; --b:48deg; }
+.mv-roof .arm.r { --a:-85deg; --b:-112deg; } .mv-roof .arm.r .fore { --a:-72deg; --b:-48deg; }
+.mv-roof .leg.l { --a:8deg; --b:22deg; }     .mv-roof .leg.l .shin { --a:-4deg; --b:-24deg; }
+.mv-roof .leg.r { --a:-8deg; --b:-22deg; }   .mv-roof .leg.r .shin { --a:4deg; --b:24deg; }
+
+.mv-disco { --r1:-5deg; --r2:5deg; --ty:-4px; }
+.mv-disco .arm.r { --a:-150deg; --b:-30deg; } .mv-disco .arm.r .fore { --a:-15deg; --b:30deg; }
+.mv-disco .arm.l { --a:35deg; --b:45deg; }    .mv-disco .arm.l .fore { --a:-110deg; --b:-100deg; }
+.mv-disco .leg.l { --a:18deg; --b:6deg; }     .mv-disco .leg.l .shin { --a:0deg; --b:-10deg; }
+.mv-disco .leg.r { --a:-6deg; --b:-26deg; }   .mv-disco .leg.r .shin { --a:0deg; --b:30deg; }
+
+.mv-noodle { --r1:-8deg; --r2:8deg; --ty:-3px; }
+.mv-noodle .arm.l { --a:50deg; --b:110deg; }   .mv-noodle .arm.l .fore { --a:60deg; --b:-60deg; }
+.mv-noodle .arm.r { --a:-110deg; --b:-50deg; } .mv-noodle .arm.r .fore { --a:60deg; --b:-60deg; }
+.mv-noodle .leg.l { --a:20deg; --b:-5deg; }    .mv-noodle .leg.l .shin { --a:-30deg; --b:10deg; }
+.mv-noodle .leg.r { --a:5deg; --b:-20deg; }    .mv-noodle .leg.r .shin { --a:-10deg; --b:30deg; }
+.mv-noodle .fore, .mv-noodle .shin { animation-delay:calc(var(--delay, 0s) - var(--beat) * .5); }
+
+/* moves that step through four poses */
+.mv-mac .limb, .mv-sync .limb { animation-name:pose; animation-duration:calc(var(--beat) * 8); animation-direction:normal; animation-timing-function:cubic-bezier(.3, 1.4, .5, 1); }
+.mv-mac .arm.l { --p1:90deg; --p2:140deg; --p3:35deg; --p4:165deg; }    .mv-mac .arm.l .fore { --p1:0deg; --p2:105deg; --p3:-110deg; --p4:0deg; }
+.mv-mac .arm.r { --p1:-90deg; --p2:-140deg; --p3:-35deg; --p4:-165deg; } .mv-mac .arm.r .fore { --p1:0deg; --p2:-105deg; --p3:110deg; --p4:0deg; }
+.mv-mac .leg.l { --p1:8deg; --p2:14deg; --p3:8deg; --p4:22deg; }        .mv-mac .leg.l .shin { --p1:0deg; --p2:-12deg; --p3:0deg; --p4:-24deg; }
+.mv-mac .leg.r { --p1:-8deg; --p2:-14deg; --p3:-8deg; --p4:-22deg; }    .mv-mac .leg.r .shin { --p1:0deg; --p2:12deg; --p3:0deg; --p4:24deg; }
+
+.mv-sync .arm.r { --p1:-95deg; --p2:-20deg; --p3:-100deg; --p4:-170deg; } .mv-sync .arm.r .fore { --p1:-10deg; --p2:150deg; --p3:-10deg; --p4:0deg; }
+.mv-sync .arm.l { --p1:35deg; --p2:25deg; --p3:100deg; --p4:35deg; }      .mv-sync .arm.l .fore { --p1:-110deg; --p2:-30deg; --p3:10deg; --p4:-110deg; }
+.mv-sync .leg.l { --p1:10deg; --p2:6deg; --p3:18deg; --p4:4deg; }         .mv-sync .leg.l .shin { --p1:0deg; --p2:0deg; --p3:-4deg; --p4:0deg; }
+.mv-sync .leg.r { --p1:-18deg; --p2:-6deg; --p3:-18deg; --p4:-40deg; }    .mv-sync .leg.r .shin { --p1:4deg; --p2:0deg; --p3:4deg; --p4:60deg; }
+
+/* gags */
+.head.spin { animation:hopspin 1.2s cubic-bezier(.25, .8, .35, 1); }
+@keyframes hopspin {
+  0% { transform:translateY(0) rotate(0); }
+  35% { transform:translateY(-46px) rotate(380deg) scale(1.15); }
+  70% { transform:translateY(-8px) rotate(700deg); }
+  85% { transform:translateY(2px) rotate(725deg) scaleY(.88); }
+  100% { transform:translateY(0) rotate(720deg); }
+}
+.head.big { animation:bighead 1.8s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes bighead { 0% { transform:scale(1); } 25% { transform:scale(1.9); } 35% { transform:scale(1.7); } 75% { transform:scale(1.8) rotate(-6deg); } 100% { transform:scale(1); } }
+.fig.jump { animation:jump .65s cubic-bezier(.3, 1.5, .5, 1); }
+@keyframes jump { 0%, 100% { transform:scale(var(--sc, 1)) translateY(0); } 45% { transform:scale(var(--sc, 1)) translateY(-44px); } }
+.fig.flop { animation:flop 1.5s ease-in-out; }
+@keyframes flop { 0% { transform:scale(var(--sc, 1)) rotate(0); } 22%, 72% { transform:scale(var(--sc, 1)) rotate(88deg); } 100% { transform:scale(var(--sc, 1)) rotate(0); } }

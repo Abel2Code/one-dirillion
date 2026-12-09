@@ -1,0 +1,2146 @@
+{
+ "quiz": 1,
+ "date": "2026-12-09",
+ "questions": [
+  {
+   "host": "harry",
+   "prompt": "name a One Direction song",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "is that a 1D song?? :(",
+   "answers": [
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 10
+    },
+    {
+     "a": "Best Song Ever",
+     "pts": 25
+    },
+    {
+     "a": "Drag Me Down",
+     "pts": 25
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25
+    },
+    {
+     "a": "Story of My Life",
+     "pts": 25
+    },
+    {
+     "a": "Gotta Be You",
+     "pts": 40
+    },
+    {
+     "a": "History",
+     "pts": 40
+    },
+    {
+     "a": "Kiss You",
+     "pts": 40
+    },
+    {
+     "a": "Little Things",
+     "pts": 40
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 40
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 40
+    },
+    {
+     "a": "One Thing",
+     "pts": 40
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40
+    },
+    {
+     "a": "Perfect",
+     "pts": 40
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 40
+    },
+    {
+     "a": "You & I",
+     "pts": 40
+    },
+    {
+     "a": "18",
+     "pts": 60
+    },
+    {
+     "a": "Back for You",
+     "pts": 60
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60
+    },
+    {
+     "a": "C'mon, C'mon",
+     "pts": 60
+    },
+    {
+     "a": "Change My Mind",
+     "pts": 60
+    },
+    {
+     "a": "Clouds",
+     "pts": 60
+    },
+    {
+     "a": "Diana",
+     "pts": 60
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60
+    },
+    {
+     "a": "End of the Day",
+     "pts": 60
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60
+    },
+    {
+     "a": "Fireproof",
+     "pts": 60
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 60
+    },
+    {
+     "a": "Girl Almighty",
+     "pts": 60
+    },
+    {
+     "a": "Happily",
+     "pts": 60
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 60
+    },
+    {
+     "a": "Hey Angel",
+     "pts": 60
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "I Wish",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 60
+    },
+    {
+     "a": "Infinity",
+     "pts": 60
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60
+    },
+    {
+     "a": "More Than This",
+     "pts": 60
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60
+    },
+    {
+     "a": "No Control",
+     "pts": 60
+    },
+    {
+     "a": "Olivia",
+     "pts": 60
+    },
+    {
+     "a": "Over Again",
+     "pts": 60
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60
+    },
+    {
+     "a": "Right Now",
+     "pts": 60
+    },
+    {
+     "a": "Rock Me",
+     "pts": 60
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 60
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 60
+    },
+    {
+     "a": "Something Great",
+     "pts": 60
+    },
+    {
+     "a": "Spaces",
+     "pts": 60
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 60
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60
+    },
+    {
+     "a": "Strong",
+     "pts": 60
+    },
+    {
+     "a": "Summer Love",
+     "pts": 60
+    },
+    {
+     "a": "Taken",
+     "pts": 60
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 60
+    },
+    {
+     "a": "They Don't Know About Us",
+     "pts": 60
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 60
+    },
+    {
+     "a": "Up All Night",
+     "pts": 60
+    },
+    {
+     "a": "What a Feeling",
+     "pts": 60
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 60
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 80
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Moments",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 80
+    },
+    {
+     "a": "Stand Up",
+     "pts": 80
+    },
+    {
+     "a": "Still the One",
+     "pts": 80
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80
+    },
+    {
+     "a": "Wolves",
+     "pts": 80
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "Home",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    },
+    {
+     "a": "Magic",
+     "pts": 100
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    },
+    {
+     "a": "Truly Madly Deeply",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a city where 1D played a concert",
+   "pool": "own",
+   "dict": "cities",
+   "why": "no 1D concert there :(",
+   "nope": {
+    "Asunción": "that show got cancelled :( (2014)",
+    "New Jersey": "that's a state!! (MetLife Stadium is in East Rutherford)",
+    "Leeds": "no Leeds show :( Sheffield was close tho",
+    "Bradford": "Zayn's hometown, but they never played there :(",
+    "Doncaster": "Louis's hometown, but they never played there :(",
+    "Mullingar": "Niall's hometown, but they never played there :(",
+    "Holmes Chapel": "Harry's hometown, but they never played there :("
+   },
+   "answers": [
+    {
+     "a": "Adelaide",
+     "pts": 80,
+     "credit": "Australia · 2013, 2015 · 4 shows"
+    },
+    {
+     "a": "Amsterdam",
+     "pts": 40,
+     "credit": "Netherlands · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Anaheim",
+     "pts": 60,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Antwerp",
+     "pts": 80,
+     "credit": "Belgium · 2013 · 1 show"
+    },
+    {
+     "a": "Arlington",
+     "pts": 100,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Atlanta",
+     "pts": 40,
+     "credit": "United States · 2013, 2014 · 2 shows"
+    },
+    {
+     "a": "Auburn Hills",
+     "pts": 100,
+     "credit": "United States · 2013 · 2 shows"
+    },
+    {
+     "a": "Auckland",
+     "pts": 40,
+     "credit": "New Zealand · 2013 · 2 shows"
+    },
+    {
+     "a": "Badalona",
+     "pts": 100,
+     "credit": "Spain · 2013 · 1 show"
+    },
+    {
+     "a": "Baltimore",
+     "pts": 60,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Bangkok",
+     "pts": 80,
+     "credit": "Thailand · 2015 · 1 show"
+    },
+    {
+     "a": "Barcelona",
+     "pts": 40,
+     "credit": "Spain · 2014 · 1 show"
+    },
+    {
+     "a": "Belfast",
+     "pts": 40,
+     "credit": "Northern Ireland · 2011–12, 2013, 2015 · 9 shows"
+    },
+    {
+     "a": "Berlin",
+     "pts": 40,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Bern",
+     "pts": 80,
+     "credit": "Switzerland · 2014 · 1 show"
+    },
+    {
+     "a": "Birmingham",
+     "pts": 40,
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Blackpool",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Bogotá",
+     "pts": 80,
+     "credit": "Colombia · 2014 · 1 show"
+    },
+    {
+     "a": "Bournemouth",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Brighton",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Brisbane",
+     "pts": 40,
+     "credit": "Australia · 2011–12, 2013, 2015 · 5 shows"
+    },
+    {
+     "a": "Brussels",
+     "pts": 60,
+     "credit": "Belgium · 2015 · 1 show"
+    },
+    {
+     "a": "Buenos Aires",
+     "pts": 40,
+     "credit": "Argentina · 2014 · 2 shows"
+    },
+    {
+     "a": "Bærum",
+     "pts": 100,
+     "aka": [
+      "baerum"
+     ],
+     "credit": "Norway · 2013 · 1 show"
+    },
+    {
+     "a": "Camden",
+     "pts": 100,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Cape Town",
+     "pts": 80,
+     "credit": "South Africa · 2015 · 1 show"
+    },
+    {
+     "a": "Cardiff",
+     "pts": 40,
+     "credit": "Wales · 2011–12, 2013, 2015 · 6 shows"
+    },
+    {
+     "a": "Charlotte",
+     "pts": 60,
+     "credit": "United States · 2011–12, 2014 · 3 shows"
+    },
+    {
+     "a": "Chiba",
+     "pts": 100,
+     "credit": "Japan · 2013 · 2 shows"
+    },
+    {
+     "a": "Chicago",
+     "pts": 40,
+     "credit": "United States · 2014, 2015 · 3 shows"
+    },
+    {
+     "a": "Christchurch",
+     "pts": 80,
+     "credit": "New Zealand · 2013 · 1 show"
+    },
+    {
+     "a": "Chula Vista",
+     "pts": 100,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Cleveland",
+     "pts": 60,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Columbus",
+     "pts": 60,
+     "credit": "United States · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Copenhagen",
+     "pts": 40,
+     "credit": "Denmark · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Dallas",
+     "pts": 40,
+     "credit": "United States · 2011–12, 2013 · 2 shows"
+    },
+    {
+     "a": "Denver",
+     "pts": 60,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Detroit",
+     "pts": 40,
+     "credit": "United States · 2011–12, 2014, 2015 · 4 shows"
+    },
+    {
+     "a": "Dubai",
+     "pts": 80,
+     "credit": "United Arab Emirates · 2015 · 1 show"
+    },
+    {
+     "a": "Dublin",
+     "pts": 25,
+     "credit": "Ireland · 2011–12, 2013, 2014, 2015 · 11 shows"
+    },
+    {
+     "a": "Duluth",
+     "pts": 100,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Düsseldorf",
+     "pts": 80,
+     "aka": [
+      "duesseldorf"
+     ],
+     "credit": "Germany · 2014 · 1 show"
+    },
+    {
+     "a": "East Rutherford",
+     "pts": 100,
+     "credit": "United States · 2011–12, 2013, 2014, 2015 · 6 shows"
+    },
+    {
+     "a": "Edinburgh",
+     "pts": 40,
+     "credit": "Scotland · 2014 · 1 show"
+    },
+    {
+     "a": "Edmonton",
+     "pts": 80,
+     "credit": "Canada · 2015 · 1 show"
+    },
+    {
+     "a": "El Paso",
+     "pts": 80,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Fairfax",
+     "pts": 100,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Foxborough",
+     "pts": 100,
+     "credit": "United States · 2014, 2015 · 4 shows"
+    },
+    {
+     "a": "Glasgow",
+     "pts": 40,
+     "credit": "Scotland · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Glendale",
+     "pts": 100,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Gothenburg",
+     "pts": 80,
+     "credit": "Sweden · 2015 · 1 show"
+    },
+    {
+     "a": "Hamburg",
+     "pts": 80,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Helsinki",
+     "pts": 80,
+     "credit": "Finland · 2015 · 1 show"
+    },
+    {
+     "a": "Henderson",
+     "pts": 100,
+     "credit": "New Zealand · 2011–12 · 1 show"
+    },
+    {
+     "a": "Herning",
+     "pts": 100,
+     "credit": "Denmark · 2013 · 1 show"
+    },
+    {
+     "a": "Hershey",
+     "pts": 100,
+     "credit": "United States · 2013 · 2 shows"
+    },
+    {
+     "a": "Hong Kong",
+     "pts": 80,
+     "aka": [
+      "hk"
+     ],
+     "credit": "Hong Kong · 2015 · 1 show"
+    },
+    {
+     "a": "Horsens",
+     "pts": 100,
+     "credit": "Denmark · 2015 · 1 show"
+    },
+    {
+     "a": "Houston",
+     "pts": 40,
+     "credit": "United States · 2013, 2014 · 2 shows"
+    },
+    {
+     "a": "Indianapolis",
+     "pts": 60,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Jakarta",
+     "pts": 80,
+     "credit": "Indonesia · 2015 · 1 show"
+    },
+    {
+     "a": "Johannesburg",
+     "pts": 80,
+     "credit": "South Africa · 2015 · 2 shows"
+    },
+    {
+     "a": "Kansas City",
+     "pts": 60,
+     "credit": "United States · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Las Vegas",
+     "pts": 40,
+     "aka": [
+      "vegas"
+     ],
+     "credit": "United States · 2011–12, 2013 · 3 shows"
+    },
+    {
+     "a": "Lima",
+     "pts": 80,
+     "credit": "Peru · 2014 · 1 show"
+    },
+    {
+     "a": "Lisbon",
+     "pts": 40,
+     "credit": "Portugal · 2013 · 2 shows"
+    },
+    {
+     "a": "Liverpool",
+     "pts": 40,
+     "credit": "England · 2011–12, 2013 · 3 shows"
+    },
+    {
+     "a": "London",
+     "pts": 10,
+     "credit": "England · 2011–12, 2013, 2014, 2015 · 19 shows"
+    },
+    {
+     "a": "Los Angeles",
+     "pts": 25,
+     "aka": [
+      "la",
+      "l a"
+     ],
+     "credit": "United States · 2011–12, 2013 · 5 shows"
+    },
+    {
+     "a": "Louisville",
+     "pts": 60,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Madrid",
+     "pts": 40,
+     "credit": "Spain · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Manchester",
+     "pts": 25,
+     "credit": "England · 2011–12, 2013, 2014, 2015 · 11 shows"
+    },
+    {
+     "a": "Manila",
+     "pts": 80,
+     "credit": "Philippines · 2015 · 2 shows"
+    },
+    {
+     "a": "Mansfield",
+     "pts": 100,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Melbourne",
+     "pts": 40,
+     "credit": "Australia · 2011–12, 2013, 2015 · 10 shows"
+    },
+    {
+     "a": "Metz",
+     "pts": 100,
+     "credit": "France · 2013 · 1 show"
+    },
+    {
+     "a": "Mexico City",
+     "pts": 40,
+     "aka": [
+      "cdmx",
+      "ciudad de mexico"
+     ],
+     "credit": "Mexico · 2011–12, 2013 · 4 shows"
+    },
+    {
+     "a": "Miami",
+     "pts": 40,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Miami Gardens",
+     "pts": 100,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Milan",
+     "pts": 40,
+     "credit": "Italy · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Milwaukee",
+     "pts": 60,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Minneapolis",
+     "pts": 60,
+     "credit": "United States · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Montevideo",
+     "pts": 80,
+     "credit": "Uruguay · 2014 · 1 show"
+    },
+    {
+     "a": "Montreal",
+     "pts": 40,
+     "credit": "Canada · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Munich",
+     "pts": 40,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Nashville",
+     "pts": 60,
+     "credit": "United States · 2013, 2014 · 2 shows"
+    },
+    {
+     "a": "New Orleans",
+     "pts": 60,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "New York City",
+     "pts": 25,
+     "aka": [
+      "new york",
+      "nyc",
+      "manhattan"
+     ],
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Newcastle",
+     "pts": 60,
+     "aka": [
+      "newcastle upon tyne"
+     ],
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Nottingham",
+     "pts": 60,
+     "credit": "England · 2011–12, 2013 · 3 shows"
+    },
+    {
+     "a": "Oakland",
+     "pts": 60,
+     "credit": "United States · 2011–12, 2013 · 2 shows"
+    },
+    {
+     "a": "Oberhausen",
+     "pts": 100,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Orchard Park",
+     "pts": 100,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Orlando",
+     "pts": 60,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Osaka",
+     "pts": 80,
+     "credit": "Japan · 2015 · 2 shows"
+    },
+    {
+     "a": "Oslo",
+     "pts": 80,
+     "credit": "Norway · 2015 · 1 show"
+    },
+    {
+     "a": "Ottawa",
+     "pts": 80,
+     "credit": "Canada · 2015 · 2 shows"
+    },
+    {
+     "a": "Paris",
+     "pts": 40,
+     "credit": "France · 2013 · 1 show"
+    },
+    {
+     "a": "Pasadena",
+     "pts": 60,
+     "credit": "United States · 2014 · 3 shows"
+    },
+    {
+     "a": "Perth",
+     "pts": 80,
+     "credit": "Australia · 2013, 2015 · 3 shows"
+    },
+    {
+     "a": "Philadelphia",
+     "pts": 40,
+     "aka": [
+      "philly"
+     ],
+     "credit": "United States · 2013, 2014, 2015 · 4 shows"
+    },
+    {
+     "a": "Phoenix",
+     "pts": 60,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Pittsburgh",
+     "pts": 60,
+     "credit": "United States · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Plymouth",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Porto",
+     "pts": 80,
+     "credit": "Portugal · 2014 · 1 show"
+    },
+    {
+     "a": "Raleigh",
+     "pts": 60,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Rio de Janeiro",
+     "pts": 40,
+     "aka": [
+      "rio"
+     ],
+     "credit": "Brazil · 2014 · 1 show"
+    },
+    {
+     "a": "Rosemont",
+     "pts": 100,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Saint-Denis",
+     "pts": 100,
+     "aka": [
+      "st denis"
+     ],
+     "credit": "France · 2014 · 2 shows"
+    },
+    {
+     "a": "Saitama",
+     "pts": 100,
+     "credit": "Japan · 2015 · 4 shows"
+    },
+    {
+     "a": "San Antonio",
+     "pts": 60,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "San Diego",
+     "pts": 60,
+     "credit": "United States · 2011–12, 2015 · 2 shows"
+    },
+    {
+     "a": "San Jose",
+     "pts": 60,
+     "credit": "United States · 2011–12, 2013 · 2 shows"
+    },
+    {
+     "a": "Santa Clara",
+     "pts": 100,
+     "credit": "United States · 2015 · 1 show"
+    },
+    {
+     "a": "Santiago",
+     "pts": 80,
+     "credit": "Chile · 2014 · 2 shows"
+    },
+    {
+     "a": "Seattle",
+     "pts": 40,
+     "credit": "United States · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Sheffield",
+     "pts": 60,
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Singapore",
+     "pts": 80,
+     "credit": "Singapore · 2015 · 1 show"
+    },
+    {
+     "a": "St. Louis",
+     "pts": 60,
+     "aka": [
+      "saint louis"
+     ],
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Stockholm",
+     "pts": 40,
+     "credit": "Sweden · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Sunderland",
+     "pts": 80,
+     "credit": "England · 2014 · 1 show"
+    },
+    {
+     "a": "Sunrise",
+     "pts": 100,
+     "credit": "United States · 2011–12, 2013 · 2 shows"
+    },
+    {
+     "a": "Sydney",
+     "pts": 40,
+     "credit": "Australia · 2011–12, 2013, 2015 · 9 shows"
+    },
+    {
+     "a": "São Paulo",
+     "pts": 40,
+     "credit": "Brazil · 2014 · 2 shows"
+    },
+    {
+     "a": "Tampa",
+     "pts": 60,
+     "credit": "United States · 2011–12, 2014 · 2 shows"
+    },
+    {
+     "a": "The Woodlands",
+     "pts": 100,
+     "aka": [
+      "woodlands"
+     ],
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Tinley Park",
+     "pts": 100,
+     "credit": "United States · 2013 · 2 shows"
+    },
+    {
+     "a": "Toronto",
+     "pts": 40,
+     "credit": "Canada · 2011–12, 2013, 2014, 2015 · 6 shows"
+    },
+    {
+     "a": "Tulsa",
+     "pts": 80,
+     "credit": "United States · 2014 · 1 show"
+    },
+    {
+     "a": "Turin",
+     "pts": 80,
+     "credit": "Italy · 2014 · 1 show"
+    },
+    {
+     "a": "Uncasville",
+     "pts": 100,
+     "credit": "United States · 2011–12 · 1 show"
+    },
+    {
+     "a": "Vancouver",
+     "pts": 40,
+     "credit": "Canada · 2013, 2015 · 2 shows"
+    },
+    {
+     "a": "Verona",
+     "pts": 80,
+     "credit": "Italy · 2013 · 1 show"
+    },
+    {
+     "a": "Vienna",
+     "pts": 80,
+     "credit": "Austria · 2015 · 1 show"
+    },
+    {
+     "a": "Wantagh",
+     "pts": 100,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Washington, D.C.",
+     "pts": 40,
+     "aka": [
+      "washington dc",
+      "dc"
+     ],
+     "credit": "United States · 2013, 2014 · 2 shows"
+    },
+    {
+     "a": "Watford",
+     "pts": 100,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Wellington",
+     "pts": 80,
+     "credit": "New Zealand · 2011–12 · 1 show"
+    },
+    {
+     "a": "West Valley City",
+     "pts": 100,
+     "credit": "United States · 2013 · 1 show"
+    },
+    {
+     "a": "Westcliff-on-Sea",
+     "pts": 100,
+     "aka": [
+      "westcliff",
+      "southend"
+     ],
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Winnipeg",
+     "pts": 80,
+     "credit": "Canada · 2015 · 1 show"
+    },
+    {
+     "a": "Wolverhampton",
+     "pts": 80,
+     "credit": "Liam's hometown!! · 2011 · 1 show"
+    },
+    {
+     "a": "Zürich",
+     "pts": 80,
+     "aka": [
+      "zuerich"
+     ],
+     "credit": "Switzerland · 2013 · 1 show"
+    },
+    {
+     "a": "Boston",
+     "pts": 40,
+     "aka": [
+      "boston"
+     ],
+     "credit": "Foxborough and Mansfield, just outside Boston · 2013, 2014, 2015"
+    },
+    {
+     "a": "Tokyo",
+     "pts": 40,
+     "aka": [
+      "tokyo"
+     ],
+     "credit": "Chiba and Saitama, just outside Tokyo · 2013, 2015"
+    },
+    {
+     "a": "San Francisco",
+     "pts": 60,
+     "aka": [
+      "sf",
+      "bay area"
+     ],
+     "credit": "Oakland, San Jose and Santa Clara, around the Bay · 2012, 2013, 2015"
+    },
+    {
+     "a": "Salt Lake City",
+     "pts": 80,
+     "aka": [
+      "slc"
+     ],
+     "credit": "West Valley City, next to Salt Lake City · 2013"
+    },
+    {
+     "a": "Buffalo",
+     "pts": 80,
+     "credit": "Orchard Park, just outside Buffalo · 2015"
+    },
+    {
+     "a": "Long Island",
+     "pts": 100,
+     "credit": "Jones Beach in Wantagh · 2013"
+    }
+   ],
+   "decoys": [
+    "Leeds",
+    "Rome",
+    "Moscow",
+    "Beijing",
+    "Seoul",
+    "Mumbai",
+    "Cairo",
+    "Athens",
+    "Istanbul",
+    "Prague",
+    "Warsaw",
+    "Budapest",
+    "Asunción",
+    "New Jersey",
+    "Lagos",
+    "Nairobi",
+    "Shanghai",
+    "Kuala Lumpur",
+    "Portland",
+    "Honolulu",
+    "Bradford",
+    "Doncaster",
+    "Mullingar",
+    "Holmes Chapel"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a singer who has a song WITH one of the boys",
+   "pool": "own",
+   "dict": "people",
+   "why": "no song with the boys (yet)!!",
+   "nope": {
+    "Robbie Williams": "they SANG with him on the X Factor final, but never released a song together!!",
+    "Ed Sheeran": "he WROTE songs for them, but never sang on one!!",
+    "Big Time Rush": "they toured together, but no song!!",
+    "Blackpink": "close!! it was Jisoo, solo",
+    "Harry Styles": "that's one of the boys!! who did they sing WITH?",
+    "Niall Horan": "that's one of the boys!! who did they sing WITH?",
+    "Louis Tomlinson": "that's one of the boys!! who did they sing WITH?",
+    "Liam Payne": "that's one of the boys!! who did they sing WITH?",
+    "Zayn Malik": "that's one of the boys!! who did they sing WITH?",
+    "Harry": "that's one of the boys!! who did they sing WITH?",
+    "Niall": "that's one of the boys!! who did they sing WITH?",
+    "Louis": "that's one of the boys!! who did they sing WITH?",
+    "Liam": "that's one of the boys!! who did they sing WITH?",
+    "Zayn": "that's one of the boys!! who did they sing WITH?"
+   },
+   "answers": [
+    {
+     "a": "Taylor Swift",
+     "pts": 10,
+     "credit": "Zayn · “I Don't Wanna Live Forever” (2017)"
+    },
+    {
+     "a": "Sia",
+     "pts": 25,
+     "credit": "Zayn · “Dusk Till Dawn”"
+    },
+    {
+     "a": "Quavo",
+     "pts": 25,
+     "credit": "Liam · “Strip That Down” (2017)"
+    },
+    {
+     "a": "Rita Ora",
+     "pts": 40,
+     "credit": "Liam · “For You” (2018)"
+    },
+    {
+     "a": "Zedd",
+     "pts": 40,
+     "credit": "Liam · “Get Low”"
+    },
+    {
+     "a": "Steve Aoki",
+     "pts": 40,
+     "credit": "Louis · “Just Hold On” (2016)"
+    },
+    {
+     "a": "Bebe Rexha",
+     "pts": 40,
+     "credit": "Louis · “Back to You” (2017)"
+    },
+    {
+     "a": "Anne-Marie",
+     "pts": 40,
+     "credit": "Niall · “Our Song” (2021)"
+    },
+    {
+     "a": "J Balvin",
+     "pts": 40,
+     "credit": "Liam · “Familiar”"
+    },
+    {
+     "a": "Maren Morris",
+     "pts": 40,
+     "credit": "Niall · “Seeing Blind”"
+    },
+    {
+     "a": "Nicki Minaj",
+     "pts": 40,
+     "aka": [
+      "nicki"
+     ],
+     "credit": "Zayn · “No Candle No Light”"
+    },
+    {
+     "a": "Jisoo",
+     "pts": 40,
+     "aka": [
+      "jisoo blackpink"
+     ],
+     "credit": "Zayn · “Eyes Closed” (2025)"
+    },
+    {
+     "a": "Kehlani",
+     "pts": 60,
+     "credit": "Zayn · “Wrong”"
+    },
+    {
+     "a": "PartyNextDoor",
+     "pts": 60,
+     "aka": [
+      "party next door",
+      "pnd"
+     ],
+     "credit": "Zayn · “Still Got Time” (2017)"
+    },
+    {
+     "a": "Julia Michaels",
+     "pts": 60,
+     "credit": "Niall · “What a Time” (2019)"
+    },
+    {
+     "a": "Ashe",
+     "pts": 60,
+     "credit": "Niall · “Moral of the Story” (2020)"
+    },
+    {
+     "a": "Jonas Blue",
+     "pts": 60,
+     "credit": "Liam · “Polaroid”"
+    },
+    {
+     "a": "Lennon Stella",
+     "pts": 60,
+     "credit": "Liam · “Polaroid”"
+    },
+    {
+     "a": "Alesso",
+     "pts": 60,
+     "credit": "Liam · “Midnight” (2020)"
+    },
+    {
+     "a": "Cheat Codes",
+     "pts": 60,
+     "credit": "Liam · “Live Forever”"
+    },
+    {
+     "a": "Timbaland",
+     "pts": 60,
+     "credit": "Zayn · “Too Much”"
+    },
+    {
+     "a": "Lizzy McAlpine",
+     "pts": 60,
+     "credit": "Niall · “You Could Start a Cult”"
+    },
+    {
+     "a": "Chris Brown",
+     "pts": 60,
+     "credit": "Zayn · “Back to Sleep (Remix)” (2016)"
+    },
+    {
+     "a": "Usher",
+     "pts": 60,
+     "credit": "Zayn · “Back to Sleep (Remix)” (2016)"
+    },
+    {
+     "a": "Zhavia Ward",
+     "pts": 60,
+     "aka": [
+      "zhavia"
+     ],
+     "credit": "Zayn · “A Whole New World” (2019)"
+    },
+    {
+     "a": "A Boogie wit da Hoodie",
+     "pts": 60,
+     "aka": [
+      "a boogie"
+     ],
+     "credit": "Liam · “Stack It Up” (2019)"
+    },
+    {
+     "a": "French Montana",
+     "pts": 60,
+     "credit": "Liam · “First Time”"
+    },
+    {
+     "a": "Dixie D'Amelio",
+     "pts": 60,
+     "aka": [
+      "dixie damelio",
+      "dixie"
+     ],
+     "credit": "Liam · “Naughty List” (2020)"
+    },
+    {
+     "a": "Digital Farm Animals",
+     "pts": 60,
+     "credit": "Louis · “Back to You” (2017)"
+    },
+    {
+     "a": "JLS",
+     "pts": 60,
+     "credit": "1D · “Wishing on a Star” (2011)"
+    },
+    {
+     "a": "Snakehips",
+     "pts": 80,
+     "credit": "Zayn · “Cruel” (2016)"
+    },
+    {
+     "a": "M.I.A.",
+     "pts": 80,
+     "credit": "Zayn · “Freedun”"
+    },
+    {
+     "a": "Sabrina Claudio",
+     "pts": 80,
+     "credit": "Zayn · “Rumors” (2019)"
+    },
+    {
+     "a": "Shaed",
+     "pts": 80,
+     "credit": "Zayn · “Trampoline (Remix)” (2019)"
+    },
+    {
+     "a": "R3hab",
+     "pts": 80,
+     "aka": [
+      "rehab"
+     ],
+     "credit": "Zayn · “Flames” (2020)"
+    },
+    {
+     "a": "Ingrid Michaelson",
+     "pts": 80,
+     "credit": "Zayn · “To Begin Again” (2021)"
+    },
+    {
+     "a": "Fletcher",
+     "pts": 80,
+     "credit": "Niall · “Lover”"
+    },
+    {
+     "a": "Myles Smith",
+     "pts": 80,
+     "credit": "Niall · “Drive Safe” (2026)"
+    },
+    {
+     "a": "Ayra Starr",
+     "pts": 80,
+     "credit": "Zayn · “Heaven Baby” (2026)"
+    },
+    {
+     "a": "August Alsina",
+     "pts": 80,
+     "credit": "Zayn · “Don't Matter (Remix)” (2018)"
+    },
+    {
+     "a": "Becky G",
+     "pts": 80,
+     "credit": "Zayn · “Un Mundo Ideal” (2019)"
+    },
+    {
+     "a": "Aitana",
+     "pts": 80,
+     "credit": "Zayn · “Un Mundo Ideal” (2019)"
+    },
+    {
+     "a": "Ella Bright",
+     "pts": 80,
+     "credit": "Niall · “Baby Now That I Found You”"
+    },
+    {
+     "a": "Jimi Hendrix",
+     "pts": 100,
+     "credit": "Zayn · “Angel” (2022) (yes, really!!)"
+    },
+    {
+     "a": "Jungleboi",
+     "pts": 100,
+     "credit": "Zayn · “Flames” (2020)"
+    },
+    {
+     "a": "AUR",
+     "pts": 100,
+     "credit": "Zayn · “Tu Hai Kahan” (2024)"
+    },
+    {
+     "a": "Teddy Pendergrass",
+     "pts": 100,
+     "credit": "Zayn · “You Can't Hide (remix)” (2016)"
+    },
+    {
+     "a": "Grandmaster Flash",
+     "pts": 100,
+     "credit": "Zayn · “You Can't Hide (remix)” (2016)"
+    },
+    {
+     "a": "Yung Bleu",
+     "pts": 100,
+     "credit": "Zayn · “Fire Inside” (2022)"
+    },
+    {
+     "a": "LunchMoney Lewis",
+     "pts": 100,
+     "aka": [
+      "lunch money lewis"
+     ],
+     "credit": "1D · “Drag Me Down (Big Payno remix)” (2015)"
+    }
+   ],
+   "decoys": [
+    "Robbie Williams",
+    "Ed Sheeran",
+    "Big Time Rush",
+    "Little Mix",
+    "Justin Bieber",
+    "Ariana Grande",
+    "Selena Gomez",
+    "Shawn Mendes",
+    "Blackpink",
+    "Harry Styles",
+    "Niall Horan",
+    "Louis Tomlinson",
+    "Liam Payne",
+    "Zayn Malik",
+    "Harry",
+    "Niall",
+    "Louis",
+    "Liam",
+    "Zayn"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a songwriter (NOT in the band) who wrote a 1D song",
+   "pool": "own",
+   "dict": "people",
+   "why": "not credited on a 1D song!!",
+   "nope": {
+    "Simon Cowell": "he signed them, but never wrote one!!",
+    "Taylor Swift": "never wrote a 1D song!!",
+    "Harry Styles": "nice try!! someone NOT in the band",
+    "Niall Horan": "nice try!! someone NOT in the band",
+    "Louis Tomlinson": "nice try!! someone NOT in the band",
+    "Liam Payne": "nice try!! someone NOT in the band",
+    "Zayn Malik": "nice try!! someone NOT in the band",
+    "Harry": "nice try!! someone NOT in the band",
+    "Niall": "nice try!! someone NOT in the band",
+    "Louis": "nice try!! someone NOT in the band",
+    "Liam": "nice try!! someone NOT in the band",
+    "Zayn": "nice try!! someone NOT in the band"
+   },
+   "answers": [
+    {
+     "a": "Ed Sheeran",
+     "pts": 10,
+     "aka": [
+      "ed",
+      "sheeran"
+     ],
+     "credit": "co-wrote “Moments”, “Little Things”, “Over Again” +1 more"
+    },
+    {
+     "a": "McFly",
+     "pts": 25,
+     "aka": [
+      "mcfly"
+     ],
+     "credit": "Tom Fletcher / Danny Jones / Dougie Poynter · co-wrote “I Want”, “I Would”, “Don't Forget Where You Belong” +1 more"
+    },
+    {
+     "a": "Tom Fletcher",
+     "pts": 25,
+     "credit": "co-wrote “I Want”, “I Would”, “Don't Forget Where You Belong” +1 more"
+    },
+    {
+     "a": "Kelly Clarkson",
+     "pts": 25,
+     "credit": "co-wrote “Tell Me a Lie” (yes, THAT Kelly Clarkson)"
+    },
+    {
+     "a": "Julian Bunetta",
+     "pts": 40,
+     "credit": "co-wrote “C'mon, C'mon”, “She's Not Afraid”, “Loved You First” +38 more"
+    },
+    {
+     "a": "John Ryan",
+     "pts": 40,
+     "credit": "co-wrote “C'mon, C'mon”, “She's Not Afraid”, “Loved You First” +36 more"
+    },
+    {
+     "a": "Jamie Scott",
+     "pts": 40,
+     "credit": "co-wrote “More Than This”, “Stole My Heart”, “C'mon, C'mon” +26 more"
+    },
+    {
+     "a": "Savan Kotecha",
+     "pts": 40,
+     "credit": "co-wrote “What Makes You Beautiful”, “One Thing”, “I Wish” +13 more"
+    },
+    {
+     "a": "Ryan Tedder",
+     "pts": 40,
+     "credit": "co-wrote “Right Now”"
+    },
+    {
+     "a": "OneRepublic",
+     "pts": 40,
+     "aka": [
+      "one republic"
+     ],
+     "credit": "Ryan Tedder · co-wrote “Right Now”"
+    },
+    {
+     "a": "Gary Lightbody",
+     "pts": 40,
+     "credit": "co-wrote “Something Great”"
+    },
+    {
+     "a": "Snow Patrol",
+     "pts": 40,
+     "credit": "Gary Lightbody · co-wrote “Something Great”"
+    },
+    {
+     "a": "Rami Yacoub",
+     "pts": 40,
+     "credit": "co-wrote “What Makes You Beautiful”, “One Thing”, “I Wish” +9 more"
+    },
+    {
+     "a": "Carl Falk",
+     "pts": 40,
+     "credit": "co-wrote “What Makes You Beautiful”, “One Thing”, “I Wish” +10 more"
+    },
+    {
+     "a": "Danny Jones",
+     "pts": 40,
+     "credit": "co-wrote “I Would”, “Don't Forget Where You Belong”, “Irresistible”"
+    },
+    {
+     "a": "Dougie Poynter",
+     "pts": 40,
+     "credit": "co-wrote “I Would”, “Don't Forget Where You Belong”, “Irresistible”"
+    },
+    {
+     "a": "Teddy Geiger",
+     "pts": 40,
+     "aka": [
+      "theodore geiger"
+     ],
+     "credit": "co-wrote “Little Black Dress”, “Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Wayne Hector",
+     "pts": 40,
+     "credit": "co-wrote “Everything About You”, “Same Mistakes”, “Summer Love” +8 more"
+    },
+    {
+     "a": "Blondie",
+     "pts": 40,
+     "credit": "Debbie Harry / Nigel Harrison · co-wrote “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Debbie Harry",
+     "pts": 40,
+     "aka": [
+      "deborah harry"
+     ],
+     "credit": "co-wrote “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Ed Drewett",
+     "pts": 60,
+     "credit": "co-wrote “Half a Heart”, “Best Song Ever”, “Little White Lies” +6 more"
+    },
+    {
+     "a": "Shellback",
+     "pts": 60,
+     "credit": "co-wrote “Kiss You”, “Heart Attack”, “Nobody Compares”"
+    },
+    {
+     "a": "Fiona Bevan",
+     "pts": 60,
+     "credit": "co-wrote “Little Things”"
+    },
+    {
+     "a": "Steve Mac",
+     "pts": 60,
+     "credit": "co-wrote “Gotta Be You”"
+    },
+    {
+     "a": "RedOne",
+     "pts": 60,
+     "aka": [
+      "nadir khayat",
+      "red one"
+     ],
+     "credit": "co-wrote “Save You Tonight”, “Another World”"
+    },
+    {
+     "a": "Dr. Luke",
+     "pts": 60,
+     "aka": [
+      "lukasz gottwald"
+     ],
+     "credit": "co-wrote “Rock Me”"
+    },
+    {
+     "a": "Toby Gad",
+     "pts": 60,
+     "credit": "co-wrote “Taken”, “Truly Madly Deeply”"
+    },
+    {
+     "a": "Lindy Robbins",
+     "pts": 60,
+     "credit": "co-wrote “Taken”, “Truly Madly Deeply”, “Summer Love” +1 more"
+    },
+    {
+     "a": "Steve Robson",
+     "pts": 60,
+     "credit": "co-wrote “Everything About You”, “Same Mistakes”, “Summer Love” +3 more"
+    },
+    {
+     "a": "Ali Tamposi",
+     "pts": 60,
+     "credit": "co-wrote “Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Ruth-Anne Cunningham",
+     "pts": 60,
+     "credit": "co-wrote “Where Do Broken Hearts Go”, “No Control”"
+    },
+    {
+     "a": "Jacob Kasher",
+     "pts": 60,
+     "credit": "co-wrote “Perfect”, “End of the Day”, “Love You Goodbye”"
+    },
+    {
+     "a": "Claude Kelly",
+     "pts": 60,
+     "credit": "co-wrote “Why Don't We Go There?”"
+    },
+    {
+     "a": "Cirkut",
+     "pts": 60,
+     "aka": [
+      "henry walter"
+     ],
+     "credit": "co-wrote “Rock Me”"
+    },
+    {
+     "a": "Ammar Malik",
+     "pts": 60,
+     "credit": "co-wrote “I Want to Write You a Song” (no relation to Zayn!!)"
+    },
+    {
+     "a": "MoZella",
+     "pts": 60,
+     "aka": [
+      "maureen mcdonald"
+     ],
+     "credit": "co-wrote “Fool's Gold”, “Perfect”"
+    },
+    {
+     "a": "Johan Carlsson",
+     "pts": 60,
+     "credit": "co-wrote “Stockholm Syndrome”, “If I Could Fly”"
+    },
+    {
+     "a": "Ross Golan",
+     "pts": 60,
+     "credit": "co-wrote “If I Could Fly”"
+    },
+    {
+     "a": "Jesse Shatkin",
+     "pts": 60,
+     "credit": "co-wrote “Perfect”"
+    },
+    {
+     "a": "LunchMoney Lewis",
+     "pts": 60,
+     "aka": [
+      "lunch money lewis",
+      "gamal lewis"
+     ],
+     "credit": "co-wrote “End of the Day”"
+    },
+    {
+     "a": "Scouting for Girls",
+     "pts": 60,
+     "credit": "Roy Stride · co-wrote “Stand Up” (Louis sang their song at his audition!)"
+    },
+    {
+     "a": "Roy Stride",
+     "pts": 60,
+     "credit": "co-wrote “Stand Up” (Scouting for Girls, who also wrote Louis's audition song!)"
+    },
+    {
+     "a": "The Undertones",
+     "pts": 60,
+     "credit": "John O'Neill · co-wrote “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "John O'Neill",
+     "pts": 60,
+     "credit": "co-wrote “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Nigel Harrison",
+     "pts": 60,
+     "credit": "co-wrote “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Jacknife Lee",
+     "pts": 60,
+     "credit": "co-wrote “Something Great”"
+    },
+    {
+     "a": "Tommy Lee James",
+     "pts": 60,
+     "credit": "co-wrote “They Don't Know About Us”, “Loved You First”"
+    },
+    {
+     "a": "Kristian Lundin",
+     "pts": 80,
+     "credit": "co-wrote “Kiss You”, “Heart Attack”"
+    },
+    {
+     "a": "Kristoffer Fogelmark",
+     "pts": 80,
+     "credit": "co-wrote “Kiss You”, “Last First Kiss”, “Back for You”"
+    },
+    {
+     "a": "Albin Nedler",
+     "pts": 80,
+     "credit": "co-wrote “Kiss You”, “Last First Kiss”, “Back for You”"
+    },
+    {
+     "a": "Ina Wroldsen",
+     "pts": 80,
+     "credit": "co-wrote “I Should Have Kissed You”"
+    },
+    {
+     "a": "Tebey",
+     "pts": 80,
+     "aka": [
+      "tebey ottoh"
+     ],
+     "credit": "co-wrote “They Don't Know About Us”, “Loved You First”"
+    },
+    {
+     "a": "Toby Smith",
+     "pts": 80,
+     "credit": "co-wrote “Through the Dark”"
+    },
+    {
+     "a": "Tim Wood",
+     "pts": 80,
+     "credit": "co-wrote “Loved You First”, “She's Not Afraid”"
+    },
+    {
+     "a": "Si Hulbert",
+     "pts": 80,
+     "credit": "co-wrote “Moments”"
+    },
+    {
+     "a": "Oliver Frank",
+     "pts": 80,
+     "credit": "co-wrote “18”"
+    },
+    {
+     "a": "Sam Martin",
+     "pts": 80,
+     "credit": "co-wrote “Change Your Ticket”"
+    },
+    {
+     "a": "August Rigo",
+     "pts": 80,
+     "credit": "co-wrote “Gotta Be You”"
+    },
+    {
+     "a": "Matt Squire",
+     "pts": 80,
+     "credit": "co-wrote “Up All Night”, “Na Na Na”"
+    },
+    {
+     "a": "Teddy Sky",
+     "pts": 80,
+     "credit": "co-wrote “Save You Tonight”, “Another World”"
+    },
+    {
+     "a": "Bilal Hajji",
+     "pts": 80,
+     "credit": "co-wrote “Another World”"
+    },
+    {
+     "a": "Iain James",
+     "pts": 80,
+     "credit": "co-wrote “Na Na Na”"
+    },
+    {
+     "a": "Trevor Dahl",
+     "pts": 80,
+     "credit": "co-wrote “Truly Madly Deeply”"
+    },
+    {
+     "a": "Sam Hollander",
+     "pts": 80,
+     "credit": "co-wrote “Rock Me”"
+    },
+    {
+     "a": "Peter Svensson",
+     "pts": 80,
+     "credit": "co-wrote “Rock Me”"
+    },
+    {
+     "a": "Allan Grigg",
+     "pts": 80,
+     "credit": "co-wrote “Rock Me”"
+    },
+    {
+     "a": "Mike Needle",
+     "pts": 80,
+     "credit": "co-wrote “What a Feeling”"
+    },
+    {
+     "a": "Daniel Bryer",
+     "pts": 80,
+     "credit": "co-wrote “What a Feeling”"
+    },
+    {
+     "a": "Robert Conlon",
+     "pts": 80,
+     "credit": "co-wrote “Over Again”"
+    },
+    {
+     "a": "Alexander Gowers",
+     "pts": 80,
+     "credit": "co-wrote “Over Again”"
+    },
+    {
+     "a": "Tom Meredith",
+     "pts": 80,
+     "credit": "co-wrote “Tell Me a Lie”"
+    },
+    {
+     "a": "Shep Solomon",
+     "pts": 80,
+     "credit": "co-wrote “Tell Me a Lie”"
+    },
+    {
+     "a": "Josh Wilkinson",
+     "pts": 80,
+     "credit": "co-wrote “Stand Up”"
+    },
+    {
+     "a": "Will Champlin",
+     "pts": 80,
+     "credit": "co-wrote “Wolves”"
+    },
+    {
+     "a": "Peter Wallevik",
+     "pts": 80,
+     "credit": "co-wrote “They Don't Know About Us”"
+    },
+    {
+     "a": "Tommy Gregersen",
+     "pts": 80,
+     "credit": "co-wrote “They Don't Know About Us”"
+    },
+    {
+     "a": "BeatGeek",
+     "pts": 100,
+     "credit": "co-wrote “Save You Tonight”"
+    },
+    {
+     "a": "Jimmy Joker",
+     "pts": 100,
+     "credit": "co-wrote “Save You Tonight”"
+    },
+    {
+     "a": "Achraf Jannusi",
+     "pts": 100,
+     "credit": "co-wrote “Save You Tonight”, “Another World”"
+    },
+    {
+     "a": "Alaina Beaton",
+     "pts": 100,
+     "credit": "co-wrote “Save You Tonight”"
+    },
+    {
+     "a": "Eric Sanicola",
+     "pts": 100,
+     "credit": "co-wrote “Another World”"
+    },
+    {
+     "a": "Geo Slam",
+     "pts": 100,
+     "credit": "co-wrote “Another World”"
+    },
+    {
+     "a": "James Murray",
+     "pts": 100,
+     "credit": "co-wrote “Na Na Na”"
+    },
+    {
+     "a": "Mustapha Omer",
+     "pts": 100,
+     "credit": "co-wrote “Na Na Na”"
+    },
+    {
+     "a": "TMS",
+     "pts": 100,
+     "credit": "co-wrote “Temporary Fix”"
+    },
+    {
+     "a": "Andrew Haas",
+     "pts": 100,
+     "credit": "co-wrote “Wolves”"
+    },
+    {
+     "a": "Ian Franzino",
+     "pts": 100,
+     "credit": "co-wrote “Wolves”"
+    }
+   ],
+   "decoys": [
+    "Simon Cowell",
+    "Taylor Swift",
+    "Harry Styles",
+    "Niall Horan",
+    "Louis Tomlinson",
+    "Liam Payne",
+    "Zayn Malik",
+    "Harry",
+    "Niall",
+    "Louis",
+    "Liam",
+    "Zayn"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a 1D song that starts with a letter in V·I·V·I·A·N",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in VIVIAN!!",
+   "answers": [
+    {
+     "a": "Night Changes",
+     "pts": 10
+    },
+    {
+     "a": "Infinity",
+     "pts": 25
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "Never Enough",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "I Wish",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "No Control",
+     "pts": 60
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    }
+   ]
+  }
+ ]
+}

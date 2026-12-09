@@ -1,0 +1,1344 @@
+{
+ "about": "Suggestion dictionaries: names the answer box can suggest and recognise that are NOT answers, so a name showing up in the suggestions doesn't give away that it's right. Each question lists the ones it uses under \"dict\". Anything here that is also an answer (or a spelling of one) is skipped for that question automatically.",
+ "cities": [
+  "Tokyo",
+  "Osaka",
+  "Kyoto",
+  "Yokohama",
+  "Nagoya",
+  "Sapporo",
+  "Fukuoka",
+  "Seoul",
+  "Busan",
+  "Beijing",
+  "Shanghai",
+  "Guangzhou",
+  "Shenzhen",
+  "Chengdu",
+  "Wuhan",
+  "Taipei",
+  "Hong Kong",
+  "Macau",
+  "Manila",
+  "Cebu",
+  "Jakarta",
+  "Bali",
+  "Kuala Lumpur",
+  "Singapore",
+  "Bangkok",
+  "Phuket",
+  "Hanoi",
+  "Ho Chi Minh City",
+  "Mumbai",
+  "Delhi",
+  "New Delhi",
+  "Bangalore",
+  "Chennai",
+  "Kolkata",
+  "Karachi",
+  "Lahore",
+  "Dhaka",
+  "Kathmandu",
+  "Colombo",
+  "Dubai",
+  "Abu Dhabi",
+  "Doha",
+  "Riyadh",
+  "Jeddah",
+  "Muscat",
+  "Kuwait City",
+  "Tel Aviv",
+  "Jerusalem",
+  "Beirut",
+  "Amman",
+  "Tehran",
+  "Baghdad",
+  "Cairo",
+  "Alexandria",
+  "Casablanca",
+  "Marrakech",
+  "Tunis",
+  "Algiers",
+  "Lagos",
+  "Abuja",
+  "Accra",
+  "Nairobi",
+  "Addis Ababa",
+  "Kampala",
+  "Dar es Salaam",
+  "Kinshasa",
+  "Luanda",
+  "Johannesburg",
+  "Cape Town",
+  "Durban",
+  "Pretoria",
+  "Sydney",
+  "Melbourne",
+  "Brisbane",
+  "Perth",
+  "Adelaide",
+  "Gold Coast",
+  "Canberra",
+  "Hobart",
+  "Darwin",
+  "Auckland",
+  "Wellington",
+  "Christchurch",
+  "Queenstown",
+  "London",
+  "Manchester",
+  "Birmingham",
+  "Liverpool",
+  "Leeds",
+  "Sheffield",
+  "Bristol",
+  "Newcastle",
+  "Nottingham",
+  "Leicester",
+  "Coventry",
+  "Bradford",
+  "Sunderland",
+  "Wolverhampton",
+  "Southampton",
+  "Portsmouth",
+  "Brighton",
+  "Plymouth",
+  "Exeter",
+  "Norwich",
+  "Cambridge",
+  "Oxford",
+  "Bath",
+  "York",
+  "Hull",
+  "Stoke-on-Trent",
+  "Derby",
+  "Reading",
+  "Milton Keynes",
+  "Luton",
+  "Blackpool",
+  "Bournemouth",
+  "Swansea",
+  "Cardiff",
+  "Glasgow",
+  "Edinburgh",
+  "Aberdeen",
+  "Dundee",
+  "Inverness",
+  "Belfast",
+  "Derry",
+  "Dublin",
+  "Cork",
+  "Galway",
+  "Limerick",
+  "Waterford",
+  "Kilkenny",
+  "Mullingar",
+  "Doncaster",
+  "Holmes Chapel",
+  "Paris",
+  "Lyon",
+  "Marseille",
+  "Nice",
+  "Toulouse",
+  "Bordeaux",
+  "Lille",
+  "Strasbourg",
+  "Nantes",
+  "Montpellier",
+  "Brussels",
+  "Antwerp",
+  "Ghent",
+  "Bruges",
+  "Amsterdam",
+  "Rotterdam",
+  "The Hague",
+  "Utrecht",
+  "Eindhoven",
+  "Luxembourg",
+  "Berlin",
+  "Munich",
+  "Hamburg",
+  "Frankfurt",
+  "Cologne",
+  "Düsseldorf",
+  "Stuttgart",
+  "Leipzig",
+  "Dresden",
+  "Hanover",
+  "Nuremberg",
+  "Dortmund",
+  "Vienna",
+  "Salzburg",
+  "Innsbruck",
+  "Zürich",
+  "Geneva",
+  "Basel",
+  "Bern",
+  "Lausanne",
+  "Milan",
+  "Rome",
+  "Naples",
+  "Turin",
+  "Florence",
+  "Venice",
+  "Verona",
+  "Bologna",
+  "Genoa",
+  "Palermo",
+  "Madrid",
+  "Barcelona",
+  "Valencia",
+  "Seville",
+  "Bilbao",
+  "Málaga",
+  "Zaragoza",
+  "Palma",
+  "Ibiza",
+  "Lisbon",
+  "Porto",
+  "Faro",
+  "Athens",
+  "Thessaloniki",
+  "Istanbul",
+  "Ankara",
+  "Antalya",
+  "Prague",
+  "Brno",
+  "Warsaw",
+  "Kraków",
+  "Gdańsk",
+  "Wrocław",
+  "Budapest",
+  "Bratislava",
+  "Ljubljana",
+  "Zagreb",
+  "Split",
+  "Belgrade",
+  "Sarajevo",
+  "Bucharest",
+  "Sofia",
+  "Kyiv",
+  "Moscow",
+  "Saint Petersburg",
+  "Minsk",
+  "Tallinn",
+  "Riga",
+  "Vilnius",
+  "Helsinki",
+  "Stockholm",
+  "Gothenburg",
+  "Malmö",
+  "Oslo",
+  "Bergen",
+  "Copenhagen",
+  "Aarhus",
+  "Reykjavík",
+  "New York City",
+  "Los Angeles",
+  "Chicago",
+  "Houston",
+  "Dallas",
+  "Austin",
+  "San Antonio",
+  "Fort Worth",
+  "El Paso",
+  "Phoenix",
+  "Tucson",
+  "Albuquerque",
+  "Denver",
+  "Las Vegas",
+  "Salt Lake City",
+  "Boise",
+  "Seattle",
+  "Portland",
+  "Spokane",
+  "San Francisco",
+  "San Diego",
+  "San Jose",
+  "Sacramento",
+  "Fresno",
+  "Honolulu",
+  "Anchorage",
+  "Minneapolis",
+  "Milwaukee",
+  "Detroit",
+  "Cleveland",
+  "Columbus",
+  "Cincinnati",
+  "Indianapolis",
+  "Louisville",
+  "Nashville",
+  "Memphis",
+  "Atlanta",
+  "Charlotte",
+  "Raleigh",
+  "Richmond",
+  "Virginia Beach",
+  "Baltimore",
+  "Philadelphia",
+  "Pittsburgh",
+  "Boston",
+  "Providence",
+  "Hartford",
+  "Buffalo",
+  "Rochester",
+  "Albany",
+  "Miami",
+  "Orlando",
+  "Tampa",
+  "Jacksonville",
+  "New Orleans",
+  "Birmingham, Alabama",
+  "Oklahoma City",
+  "Tulsa",
+  "Kansas City",
+  "Omaha",
+  "Des Moines",
+  "St. Louis",
+  "Little Rock",
+  "Toronto",
+  "Montreal",
+  "Vancouver",
+  "Calgary",
+  "Edmonton",
+  "Ottawa",
+  "Winnipeg",
+  "Quebec City",
+  "Halifax",
+  "Victoria",
+  "Mexico City",
+  "Guadalajara",
+  "Monterrey",
+  "Cancún",
+  "Tijuana",
+  "Puebla",
+  "Havana",
+  "San Juan",
+  "Kingston",
+  "Panama City",
+  "San José",
+  "Guatemala City",
+  "Bogotá",
+  "Medellín",
+  "Cali",
+  "Cartagena",
+  "Caracas",
+  "Quito",
+  "Guayaquil",
+  "Lima",
+  "La Paz",
+  "Santiago",
+  "Valparaíso",
+  "Buenos Aires",
+  "Córdoba",
+  "Rosario",
+  "Mendoza",
+  "Montevideo",
+  "Asunción",
+  "São Paulo",
+  "Rio de Janeiro",
+  "Brasília",
+  "Salvador",
+  "Belo Horizonte",
+  "Porto Alegre",
+  "Curitiba",
+  "Recife",
+  "Fortaleza"
+ ],
+ "countries": [
+  "Afghanistan",
+  "Albania",
+  "Algeria",
+  "Andorra",
+  "Angola",
+  "Antigua and Barbuda",
+  "Argentina",
+  "Armenia",
+  "Australia",
+  "Austria",
+  "Azerbaijan",
+  "Bahamas",
+  "Bahrain",
+  "Bangladesh",
+  "Barbados",
+  "Belarus",
+  "Belgium",
+  "Belize",
+  "Benin",
+  "Bhutan",
+  "Bolivia",
+  "Bosnia and Herzegovina",
+  "Botswana",
+  "Brazil",
+  "Brunei",
+  "Bulgaria",
+  "Burkina Faso",
+  "Burundi",
+  "Cambodia",
+  "Cameroon",
+  "Canada",
+  "Cape Verde",
+  "Central African Republic",
+  "Chad",
+  "Chile",
+  "China",
+  "Colombia",
+  "Comoros",
+  "Congo",
+  "Costa Rica",
+  "Ivory Coast",
+  "Croatia",
+  "Cuba",
+  "Cyprus",
+  "Czech Republic",
+  "Czechia",
+  "Democratic Republic of the Congo",
+  "Denmark",
+  "Djibouti",
+  "Dominica",
+  "Dominican Republic",
+  "East Timor",
+  "Ecuador",
+  "Egypt",
+  "El Salvador",
+  "Equatorial Guinea",
+  "Eritrea",
+  "Estonia",
+  "Eswatini",
+  "Ethiopia",
+  "Fiji",
+  "Finland",
+  "France",
+  "Gabon",
+  "Gambia",
+  "Georgia",
+  "Germany",
+  "Ghana",
+  "Greece",
+  "Grenada",
+  "Guatemala",
+  "Guinea",
+  "Guinea-Bissau",
+  "Guyana",
+  "Haiti",
+  "Honduras",
+  "Hungary",
+  "Iceland",
+  "India",
+  "Indonesia",
+  "Iran",
+  "Iraq",
+  "Ireland",
+  "Israel",
+  "Italy",
+  "Jamaica",
+  "Japan",
+  "Jordan",
+  "Kazakhstan",
+  "Kenya",
+  "Kiribati",
+  "Kosovo",
+  "Kuwait",
+  "Kyrgyzstan",
+  "Laos",
+  "Latvia",
+  "Lebanon",
+  "Lesotho",
+  "Liberia",
+  "Libya",
+  "Liechtenstein",
+  "Lithuania",
+  "Luxembourg",
+  "Madagascar",
+  "Malawi",
+  "Malaysia",
+  "Maldives",
+  "Mali",
+  "Malta",
+  "Marshall Islands",
+  "Mauritania",
+  "Mauritius",
+  "Mexico",
+  "Micronesia",
+  "Moldova",
+  "Monaco",
+  "Mongolia",
+  "Montenegro",
+  "Morocco",
+  "Mozambique",
+  "Myanmar",
+  "Namibia",
+  "Nauru",
+  "Nepal",
+  "Netherlands",
+  "New Zealand",
+  "Nicaragua",
+  "Niger",
+  "Nigeria",
+  "North Korea",
+  "North Macedonia",
+  "Norway",
+  "Oman",
+  "Pakistan",
+  "Palau",
+  "Palestine",
+  "Panama",
+  "Papua New Guinea",
+  "Paraguay",
+  "Peru",
+  "Philippines",
+  "Poland",
+  "Portugal",
+  "Qatar",
+  "Romania",
+  "Russia",
+  "Rwanda",
+  "Saint Kitts and Nevis",
+  "Saint Lucia",
+  "Saint Vincent and the Grenadines",
+  "Samoa",
+  "San Marino",
+  "Saudi Arabia",
+  "Senegal",
+  "Serbia",
+  "Seychelles",
+  "Sierra Leone",
+  "Singapore",
+  "Slovakia",
+  "Slovenia",
+  "Solomon Islands",
+  "Somalia",
+  "South Africa",
+  "South Korea",
+  "South Sudan",
+  "Spain",
+  "Sri Lanka",
+  "Sudan",
+  "Suriname",
+  "Sweden",
+  "Switzerland",
+  "Syria",
+  "Taiwan",
+  "Tajikistan",
+  "Tanzania",
+  "Thailand",
+  "Togo",
+  "Tonga",
+  "Trinidad and Tobago",
+  "Tunisia",
+  "Turkey",
+  "Turkmenistan",
+  "Tuvalu",
+  "Uganda",
+  "Ukraine",
+  "United Arab Emirates",
+  "United Kingdom",
+  "United States",
+  "Uruguay",
+  "Uzbekistan",
+  "Vanuatu",
+  "Vatican City",
+  "Venezuela",
+  "Vietnam",
+  "Yemen",
+  "Zambia",
+  "Zimbabwe",
+  "England",
+  "Scotland",
+  "Wales",
+  "Northern Ireland",
+  "Hong Kong",
+  "Puerto Rico",
+  "Greenland"
+ ],
+ "people": [
+  "Adele",
+  "Ariana Grande",
+  "Beyoncé",
+  "Billie Eilish",
+  "Bruno Mars",
+  "Camila Cabello",
+  "Cardi B",
+  "Charli XCX",
+  "Demi Lovato",
+  "Doja Cat",
+  "Drake",
+  "Dua Lipa",
+  "Ed Sheeran",
+  "Ellie Goulding",
+  "Eminem",
+  "Halsey",
+  "Jason Derulo",
+  "Jennifer Lopez",
+  "Jessie J",
+  "Justin Bieber",
+  "Justin Timberlake",
+  "Kanye West",
+  "Katy Perry",
+  "Kesha",
+  "Lady Gaga",
+  "Lana Del Rey",
+  "Lewis Capaldi",
+  "Lizzo",
+  "Lorde",
+  "Madonna",
+  "Miley Cyrus",
+  "Olivia Rodrigo",
+  "Pink",
+  "Post Malone",
+  "Rihanna",
+  "Sabrina Carpenter",
+  "Sam Smith",
+  "Selena Gomez",
+  "Shawn Mendes",
+  "Taylor Swift",
+  "The Weeknd",
+  "Troye Sivan",
+  "Mariah Carey",
+  "Britney Spears",
+  "Christina Aguilera",
+  "Alicia Keys",
+  "Avril Lavigne",
+  "Kylie Minogue",
+  "Chappell Roan",
+  "Harry Potter",
+  "Michael Bublé",
+  "Elton John",
+  "Paul McCartney",
+  "Robbie Williams",
+  "Gary Barlow",
+  "Leona Lewis",
+  "Alexandra Burke",
+  "Olly Murs",
+  "James Arthur",
+  "Joe McElderry",
+  "Shayne Ward",
+  "Ella Henderson",
+  "Fleur East",
+  "Stacey Solomon",
+  "Rylan Clark",
+  "Sam Bailey",
+  "Ben Haenow",
+  "Louisa Johnson",
+  "Tulisa",
+  "Sharon Osbourne",
+  "Mel B",
+  "Kelly Rowland",
+  "Paula Abdul",
+  "L.A. Reid",
+  "Little Mix",
+  "Jesy Nelson",
+  "Jade Thirlwall",
+  "Leigh-Anne Pinnock",
+  "The Wanted",
+  "JLS",
+  "McFly",
+  "Busted",
+  "Westlife",
+  "Take That",
+  "Backstreet Boys",
+  "NSYNC",
+  "Spice Girls",
+  "Jonas Brothers",
+  "Joe Jonas",
+  "Nick Jonas",
+  "5 Seconds of Summer",
+  "Coldplay",
+  "Imagine Dragons",
+  "Maroon 5",
+  "Adam Levine",
+  "Kylie Jenner",
+  "Kim Kardashian",
+  "Khloé Kardashian",
+  "Bella Hadid",
+  "Hailey Bieber",
+  "Cara Delevingne",
+  "Kaia Gerber",
+  "Emily Ratajkowski",
+  "Zendaya",
+  "Tom Holland",
+  "Timothée Chalamet",
+  "Florence Pugh",
+  "Emma Watson",
+  "Jennifer Lawrence",
+  "Margot Robbie",
+  "Emma Stone",
+  "Anne Hathaway",
+  "Ryan Gosling",
+  "Ryan Reynolds",
+  "Blake Lively",
+  "Millie Bobby Brown",
+  "Lily-Rose Depp",
+  "Holly Willoughby",
+  "Phillip Schofield",
+  "Graham Norton",
+  "James Corden",
+  "Jimmy Fallon",
+  "Ellen DeGeneres",
+  "Oprah Winfrey",
+  "Ant McPartlin",
+  "Declan Donnelly"
+ ],
+ "awards": [
+  "Academy Awards",
+  "Emmy Awards",
+  "Golden Globe Awards",
+  "Tony Awards",
+  "BAFTA Awards",
+  "Screen Actors Guild Awards",
+  "Critics' Choice Awards",
+  "Mercury Prize",
+  "Ivor Novello Awards",
+  "MOBO Awards",
+  "Soul Train Music Awards",
+  "NAACP Image Awards",
+  "Country Music Association Awards",
+  "Academy of Country Music Awards",
+  "Golden Raspberry Awards",
+  "Pulitzer Prize",
+  "Nobel Prize",
+  "Eurovision Song Contest"
+ ],
+ "songs": [
+  {
+   "t": "Love Story",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "You Belong with Me",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Shake It Off",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Blank Space",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Style",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Bad Blood",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Cruel Summer",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Anti-Hero",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "We Are Never Ever Getting Back Together",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "I Knew You Were Trouble",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Out of the Woods",
+   "by": "Taylor Swift"
+  },
+  {
+   "t": "Shape of You",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Thinking Out Loud",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "The A Team",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Photograph",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Castle on the Hill",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Bad Habits",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Sing",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Lego House",
+   "by": "Ed Sheeran"
+  },
+  {
+   "t": "Baby",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Sorry",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Love Yourself",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "What Do You Mean?",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Peaches",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Boyfriend",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Never Say Never",
+   "by": "Justin Bieber"
+  },
+  {
+   "t": "Wings",
+   "by": "Little Mix"
+  },
+  {
+   "t": "Black Magic",
+   "by": "Little Mix"
+  },
+  {
+   "t": "Shout Out to My Ex",
+   "by": "Little Mix"
+  },
+  {
+   "t": "Touch",
+   "by": "Little Mix"
+  },
+  {
+   "t": "Woman Like Me",
+   "by": "Little Mix"
+  },
+  {
+   "t": "Sweet Melody",
+   "by": "Little Mix"
+  },
+  {
+   "t": "She Looks So Perfect",
+   "by": "5 Seconds of Summer"
+  },
+  {
+   "t": "Youngblood",
+   "by": "5 Seconds of Summer"
+  },
+  {
+   "t": "Teeth",
+   "by": "5 Seconds of Summer"
+  },
+  {
+   "t": "Amnesia",
+   "by": "5 Seconds of Summer"
+  },
+  {
+   "t": "Rolling in the Deep",
+   "by": "Adele"
+  },
+  {
+   "t": "Someone like You",
+   "by": "Adele"
+  },
+  {
+   "t": "Hello",
+   "by": "Adele"
+  },
+  {
+   "t": "Skyfall",
+   "by": "Adele"
+  },
+  {
+   "t": "Easy on Me",
+   "by": "Adele"
+  },
+  {
+   "t": "Set Fire to the Rain",
+   "by": "Adele"
+  },
+  {
+   "t": "Firework",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "Roar",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "Teenage Dream",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "California Gurls",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "Dark Horse",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "Hot n Cold",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "I Kissed a Girl",
+   "by": "Katy Perry"
+  },
+  {
+   "t": "Just the Way You Are",
+   "by": "Bruno Mars"
+  },
+  {
+   "t": "Grenade",
+   "by": "Bruno Mars"
+  },
+  {
+   "t": "Locked Out of Heaven",
+   "by": "Bruno Mars"
+  },
+  {
+   "t": "When I Was Your Man",
+   "by": "Bruno Mars"
+  },
+  {
+   "t": "Uptown Funk",
+   "by": "Mark Ronson and Bruno Mars"
+  },
+  {
+   "t": "Problem",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Thank U, Next",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "7 Rings",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Into You",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Side to Side",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Break Free",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Dangerous Woman",
+   "by": "Ariana Grande"
+  },
+  {
+   "t": "Stitches",
+   "by": "Shawn Mendes"
+  },
+  {
+   "t": "Treat You Better",
+   "by": "Shawn Mendes"
+  },
+  {
+   "t": "There's Nothing Holdin' Me Back",
+   "by": "Shawn Mendes"
+  },
+  {
+   "t": "Señorita",
+   "by": "Shawn Mendes and Camila Cabello"
+  },
+  {
+   "t": "Havana",
+   "by": "Camila Cabello"
+  },
+  {
+   "t": "Come & Get It",
+   "by": "Selena Gomez"
+  },
+  {
+   "t": "Lose You to Love Me",
+   "by": "Selena Gomez"
+  },
+  {
+   "t": "Hands to Myself",
+   "by": "Selena Gomez"
+  },
+  {
+   "t": "Bad Romance",
+   "by": "Lady Gaga"
+  },
+  {
+   "t": "Poker Face",
+   "by": "Lady Gaga"
+  },
+  {
+   "t": "Just Dance",
+   "by": "Lady Gaga"
+  },
+  {
+   "t": "Born This Way",
+   "by": "Lady Gaga"
+  },
+  {
+   "t": "Shallow",
+   "by": "Lady Gaga and Bradley Cooper"
+  },
+  {
+   "t": "Umbrella",
+   "by": "Rihanna"
+  },
+  {
+   "t": "Diamonds",
+   "by": "Rihanna"
+  },
+  {
+   "t": "We Found Love",
+   "by": "Rihanna"
+  },
+  {
+   "t": "Only Girl (In the World)",
+   "by": "Rihanna"
+  },
+  {
+   "t": "Work",
+   "by": "Rihanna"
+  },
+  {
+   "t": "Wrecking Ball",
+   "by": "Miley Cyrus"
+  },
+  {
+   "t": "Party in the U.S.A.",
+   "by": "Miley Cyrus"
+  },
+  {
+   "t": "The Climb",
+   "by": "Miley Cyrus"
+  },
+  {
+   "t": "Flowers",
+   "by": "Miley Cyrus"
+  },
+  {
+   "t": "Sorry Not Sorry",
+   "by": "Demi Lovato"
+  },
+  {
+   "t": "Skyscraper",
+   "by": "Demi Lovato"
+  },
+  {
+   "t": "Cool for the Summer",
+   "by": "Demi Lovato"
+  },
+  {
+   "t": "Troublemaker",
+   "by": "Olly Murs"
+  },
+  {
+   "t": "Heart Skips a Beat",
+   "by": "Olly Murs"
+  },
+  {
+   "t": "Glad You Came",
+   "by": "The Wanted"
+  },
+  {
+   "t": "All Time Low",
+   "by": "The Wanted"
+  },
+  {
+   "t": "Chasing the Sun",
+   "by": "The Wanted"
+  },
+  {
+   "t": "Sucker",
+   "by": "Jonas Brothers"
+  },
+  {
+   "t": "Burnin' Up",
+   "by": "Jonas Brothers"
+  },
+  {
+   "t": "Year 3000",
+   "by": "Busted"
+  },
+  {
+   "t": "All About You",
+   "by": "McFly"
+  },
+  {
+   "t": "Moves like Jagger",
+   "by": "Maroon 5"
+  },
+  {
+   "t": "Payphone",
+   "by": "Maroon 5"
+  },
+  {
+   "t": "Sugar",
+   "by": "Maroon 5"
+  },
+  {
+   "t": "Girls Like You",
+   "by": "Maroon 5"
+  },
+  {
+   "t": "Yellow",
+   "by": "Coldplay"
+  },
+  {
+   "t": "Fix You",
+   "by": "Coldplay"
+  },
+  {
+   "t": "The Scientist",
+   "by": "Coldplay"
+  },
+  {
+   "t": "Paradise",
+   "by": "Coldplay"
+  },
+  {
+   "t": "Viva la Vida",
+   "by": "Coldplay"
+  },
+  {
+   "t": "A Sky Full of Stars",
+   "by": "Coldplay"
+  },
+  {
+   "t": "Bad Guy",
+   "by": "Billie Eilish"
+  },
+  {
+   "t": "Ocean Eyes",
+   "by": "Billie Eilish"
+  },
+  {
+   "t": "Drivers License",
+   "by": "Olivia Rodrigo"
+  },
+  {
+   "t": "Good 4 U",
+   "by": "Olivia Rodrigo"
+  },
+  {
+   "t": "Vampire",
+   "by": "Olivia Rodrigo"
+  },
+  {
+   "t": "New Rules",
+   "by": "Dua Lipa"
+  },
+  {
+   "t": "Levitating",
+   "by": "Dua Lipa"
+  },
+  {
+   "t": "Don't Start Now",
+   "by": "Dua Lipa"
+  },
+  {
+   "t": "Blinding Lights",
+   "by": "The Weeknd"
+  },
+  {
+   "t": "Starboy",
+   "by": "The Weeknd"
+  },
+  {
+   "t": "Can't Feel My Face",
+   "by": "The Weeknd"
+  },
+  {
+   "t": "Stay with Me",
+   "by": "Sam Smith"
+  },
+  {
+   "t": "Too Good at Goodbyes",
+   "by": "Sam Smith"
+  },
+  {
+   "t": "Someone You Loved",
+   "by": "Lewis Capaldi"
+  },
+  {
+   "t": "Before You Go",
+   "by": "Lewis Capaldi"
+  },
+  {
+   "t": "Happy",
+   "by": "Pharrell Williams"
+  },
+  {
+   "t": "Call Me Maybe",
+   "by": "Carly Rae Jepsen"
+  },
+  {
+   "t": "Somebody That I Used to Know",
+   "by": "Gotye"
+  },
+  {
+   "t": "Gangnam Style",
+   "by": "Psy"
+  },
+  {
+   "t": "Royals",
+   "by": "Lorde"
+  },
+  {
+   "t": "Radioactive",
+   "by": "Imagine Dragons"
+  },
+  {
+   "t": "Believer",
+   "by": "Imagine Dragons"
+  },
+  {
+   "t": "Demons",
+   "by": "Imagine Dragons"
+  },
+  {
+   "t": "Espresso",
+   "by": "Sabrina Carpenter"
+  },
+  {
+   "t": "Please Please Please",
+   "by": "Sabrina Carpenter"
+  },
+  {
+   "t": "Good Luck, Babe!",
+   "by": "Chappell Roan"
+  },
+  {
+   "t": "Take Me to Church",
+   "by": "Hozier"
+  },
+  {
+   "t": "Rather Be",
+   "by": "Clean Bandit"
+  },
+  {
+   "t": "Chandelier",
+   "by": "Sia"
+  },
+  {
+   "t": "Cheap Thrills",
+   "by": "Sia"
+  },
+  {
+   "t": "Love Me like You Do",
+   "by": "Ellie Goulding"
+  },
+  {
+   "t": "Burn",
+   "by": "Ellie Goulding"
+  },
+  {
+   "t": "Wake Me Up",
+   "by": "Avicii"
+  },
+  {
+   "t": "Levels",
+   "by": "Avicii"
+  },
+  {
+   "t": "Price Tag",
+   "by": "Jessie J"
+  },
+  {
+   "t": "Want U Back",
+   "by": "Cher Lloyd"
+  },
+  {
+   "t": "Swagger Jagger",
+   "by": "Cher Lloyd"
+  },
+  {
+   "t": "When We Collide",
+   "by": "Matt Cardle"
+  },
+  {
+   "t": "Beat Again",
+   "by": "JLS"
+  },
+  {
+   "t": "Everybody in Love",
+   "by": "JLS"
+  },
+  {
+   "t": "I Want It That Way",
+   "by": "Backstreet Boys"
+  },
+  {
+   "t": "Bye Bye Bye",
+   "by": "NSYNC"
+  },
+  {
+   "t": "Wannabe",
+   "by": "Spice Girls"
+  },
+  {
+   "t": "Flying Without Wings",
+   "by": "Westlife"
+  },
+  {
+   "t": "Back for Good",
+   "by": "Take That"
+  },
+  {
+   "t": "All the Small Things",
+   "by": "Blink-182"
+  },
+  {
+   "t": "Party Rock Anthem",
+   "by": "LMFAO"
+  },
+  {
+   "t": "I Gotta Feeling",
+   "by": "Black Eyed Peas"
+  },
+  {
+   "t": "Tik Tok",
+   "by": "Kesha"
+  },
+  {
+   "t": "Dynamite",
+   "by": "Taio Cruz"
+  },
+  {
+   "t": "Talk Dirty",
+   "by": "Jason Derulo"
+  },
+  {
+   "t": "All About That Bass",
+   "by": "Meghan Trainor"
+  },
+  {
+   "t": "Work from Home",
+   "by": "Fifth Harmony"
+  },
+  {
+   "t": "Attention",
+   "by": "Charlie Puth"
+  },
+  {
+   "t": "Without Me",
+   "by": "Halsey"
+  }
+ ]
+}

@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>1D daily game: design directions</title>
+<style>
+/* ---------- page chrome (kept quiet so the mockups carry the noise) ---------- */
+:root { --page:#f4f1ea; --ink:#1d1b18; --muted:#6b655c; --line:#dcd5c8; --card:#fffdf8; --accent:#d6336c; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--page); color:var(--ink); font:15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.wrap { max-width:1000px; margin:0 auto; padding:0 20px; }
+header.page { padding-top:36px; padding-bottom:20px; }
+header.page .kicker { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+header.page h1 { font-size:32px; line-height:1.15; margin:6px 0 8px; letter-spacing:-.01em; }
+header.page p { margin:0; color:var(--muted); max-width:72ch; }
+.names { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; align-items:center; font-size:13px; color:var(--muted); }
+.names span { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:2px 10px; color:var(--ink); }
+.names span.top { border-color:var(--accent); color:var(--accent); font-weight:600; }
+
+.toolbar { position:sticky; top:0; z-index:100; background:rgba(244,241,234,.93); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); border-block:1px solid var(--line); }
+.toolbar .wrap { display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding-top:9px; padding-bottom:9px; }
+.toolbar .lbl { font-size:13px; color:var(--muted); margin-right:2px; }
+.toolbar button { font:inherit; font-size:14px; padding:5px 12px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; }
+.toolbar button:hover { border-color:var(--ink); }
+.toolbar label { margin-left:auto; font-size:13px; color:var(--muted); display:flex; gap:6px; align-items:center; cursor:pointer; }
+
+section.block { padding:34px 0 6px; }
+section.block > h2 { font-size:21px; margin:0 0 12px; }
+.shape { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }
+.shape > div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+.shape h3 { font-size:14px; margin:0 0 6px; }
+.shape p { margin:0; font-size:14px; color:#3d3a34; }
+.ladder { list-style:none; margin:0; padding:0; font-size:14px; }
+.ladder li { display:flex; justify-content:space-between; gap:8px; padding:3px 0; border-bottom:1px dashed var(--line); }
+.ladder li:last-child { border-bottom:0; }
+.ladder b { font-variant-numeric:tabular-nums; }
+.pick { margin-top:14px; background:#fff; border-left:4px solid var(--accent); border-radius:6px; padding:10px 14px; font-size:14px; }
+
+.dir { padding:40px 0 8px; }
+.dir-head { display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; margin-bottom:12px; }
+.dir-head .letter { font-weight:700; color:#fff; background:var(--ink); border-radius:6px; padding:0 8px; font-size:15px; }
+.dir-head h2 { margin:0; font-size:23px; letter-spacing:-.01em; }
+.dir-head p { margin:0; color:var(--muted); flex-basis:100%; }
+.notes { display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; margin-top:14px; }
+.notes h3 { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:0 0 4px; }
+.notes p { margin:0; font-size:14px; }
+
+.lab-row { display:grid; grid-template-columns:repeat(5, 1fr); gap:12px; margin-top:14px; }
+.lab-card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 8px 10px; text-align:center; cursor:pointer; user-select:none; }
+.lab-card:hover { border-color:var(--ink); }
+.lab-card .holder { width:84px; height:92px; margin:0 auto 8px; position:relative; --beat:.6s; }
+.lab-card .head-wrap { left:0; top:0; width:100%; height:100%; margin:0; }
+.lab-card b { display:block; font-size:14px; }
+.lab-card small { color:var(--muted); font-size:12px; }
+code { font:13px ui-monospace, Menlo, monospace; background:#ebe5d9; padding:1px 5px; border-radius:4px; }
+footer.page { padding-top:40px; padding-bottom:60px; color:var(--muted); font-size:13px; }
+
+@media (max-width:760px) {
+  .shape, .notes { grid-template-columns:1fr 1fr; }
+  .lab-row { grid-template-columns:repeat(3, 1fr); }
+}
+
+/* ---------- stage scaling: every mockup is a fixed 760×475 screen, scaled to fit ---------- */
+.stage-wrap { position:relative; width:100%; aspect-ratio:760/475; border-radius:12px; overflow:hidden; box-shadow:0 1px 0 rgba(0,0,0,.04), 0 14px 34px -14px rgba(0,0,0,.4); }
+.screen { position:absolute; left:0; top:0; width:760px; height:475px; overflow:hidden; transform-origin:0 0; transform:scale(var(--s, 1)); }
+.timer-fill { display:block; height:100%; transform-origin:0 50%; }
+.caret { display:inline-block; width:2px; height:1em; background:currentColor; margin-left:2px; vertical-align:-2px; animation:blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity:0; } }
+@keyframes rot { to { transform:rotate(360deg); } }
+
+/* ---------- the stick-figure rig ---------- */
+.fig { position:absolute; width:60px; height:170px; --ink:#111; --sw:5px; --beat:.5s; transform-origin:50% 100%; transform:scale(var(--sc, 1)); cursor:pointer; }
+.fig .rig { position:absolute; inset:0; transform-origin:50% 100%; animation:bob var(--beat) ease-in-out infinite alternate; animation-delay:var(--delay, 0s); }
+@keyframes bob { from { transform:translateY(0) rotate(var(--r1, 0deg)); } to { transform:translateY(var(--ty, -6px)) rotate(var(--r2, 0deg)); } }
+
+.head-wrap { position:absolute; left:50%; top:0; width:58px; height:64px; margin-left:-29px; z-index:2; transform-origin:50% 100%; animation:bobble calc(var(--beat) * 2) ease-in-out infinite; animation-delay:var(--delay, 0s); }
+@keyframes bobble { 0%, 100% { transform:rotate(-9deg); } 50% { transform:rotate(9deg); } }
+.head { position:absolute; inset:0; transform-origin:50% 58%; transition:transform .17s ease-in-out; }
+.head.flip { transform:scaleX(0); }
+.face { width:100%; height:100%; }
+.face svg, .face img { display:block; width:100%; height:100%; object-fit:contain;
+  filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(2px 3px 0 rgba(0,0,0,.35)); }
+
+.torso { position:absolute; left:50%; top:60px; width:var(--sw); height:48px; margin-left:calc(var(--sw) / -2); background:var(--ink); border-radius:var(--sw); }
+.limb { position:absolute; left:0; width:var(--sw); background:var(--ink); border-radius:var(--sw); transform-origin:50% 2px;
+  --a:0deg; --b:0deg; --p1:0deg; --p2:0deg; --p3:0deg; --p4:0deg;
+  transform:rotate(var(--a)); animation:swing var(--beat) ease-in-out infinite alternate; animation-delay:var(--delay, 0s); }
+@keyframes swing { from { transform:rotate(var(--a)); } to { transform:rotate(var(--b)); } }
+@keyframes pose { 0%, 21% { transform:rotate(var(--p1)); } 25%, 46% { transform:rotate(var(--p2)); } 50%, 71% { transform:rotate(var(--p3)); } 75%, 96% { transform:rotate(var(--p4)); } 100% { transform:rotate(var(--p1)); } }
+.arm  { top:4px; height:33px; }
+.fore { top:calc(100% - 4px); height:29px; }
+.leg  { top:calc(100% - 4px); height:32px; }
+.shin { top:calc(100% - 4px); height:32px; }
+.fore::after { content:""; position:absolute; left:50%; bottom:-5px; width:calc(var(--sw) * 2.2); height:calc(var(--sw) * 2.2); transform:translateX(-50%); border-radius:50%; background:var(--hand, var(--ink)); }
+.shin::after { content:""; position:absolute; bottom:-2px; width:14px; height:var(--sw); border-radius:var(--sw); background:var(--ink); }
+.leg.l .shin::after { right:0; }
+.leg.r .shin::after { left:0; }
+.tag { position:absolute; left:50%; top:100%; margin-top:6px; transform:translateX(-50%); white-space:nowrap; }
+
+/* moves: swing between --a and --b … */
+.mv-roof { --ty:-9px; }
+.mv-roof .arm.l { --a:85deg; --b:112deg; }   .mv-roof .arm.l .fore { --a:72deg; --b:48deg; }
+.mv-roof .arm.r { --a:-85deg; --b:-112deg; } .mv-roof .arm.r .fore { --a:-72deg; --b:-48deg; }
+.mv-roof .leg.l { --a:8deg; --b:22deg; }     .mv-roof .leg.l .shin { --a:-4deg; --b:-24deg; }
+.mv-roof .leg.r { --a:-8deg; --b:-22deg; }   .mv-roof .leg.r .shin { --a:4deg; --b:24deg; }
+
+.mv-disco { --r1:-5deg; --r2:5deg; --ty:-4px; }
+.mv-disco .arm.r { --a:-150deg; --b:-30deg; } .mv-disco .arm.r .fore { --a:-15deg; --b:30deg; }
+.mv-disco .arm.l { --a:35deg; --b:45deg; }    .mv-disco .arm.l .fore { --a:-110deg; --b:-100deg; }
+.mv-disco .leg.l { --a:18deg; --b:6deg; }     .mv-disco .leg.l .shin { --a:0deg; --b:-10deg; }
+.mv-disco .leg.r { --a:-6deg; --b:-26deg; }   .mv-disco .leg.r .shin { --a:0deg; --b:30deg; }
+
+.mv-noodle { --r1:-8deg; --r2:8deg; --ty:-3px; }
+.mv-noodle .arm.l { --a:50deg; --b:110deg; }   .mv-noodle .arm.l .fore { --a:60deg; --b:-60deg; }
+.mv-noodle .arm.r { --a:-110deg; --b:-50deg; } .mv-noodle .arm.r .fore { --a:60deg; --b:-60deg; }
+.mv-noodle .leg.l { --a:20deg; --b:-5deg; }    .mv-noodle .leg.l .shin { --a:-30deg; --b:10deg; }
+.mv-noodle .leg.r { --a:5deg; --b:-20deg; }    .mv-noodle .leg.r .shin { --a:-10deg; --b:30deg; }
+.mv-noodle .fore, .mv-noodle .shin { animation-delay:calc(var(--delay, 0s) - var(--beat) * .5); }
+
+/* … or step through four poses */
+.mv-mac .limb, .mv-sync .limb { animation-name:pose; animation-duration:calc(var(--beat) * 8); animation-direction:normal; animation-timing-function:cubic-bezier(.3, 1.4, .5, 1); }
+.mv-mac .arm.l { --p1:90deg; --p2:140deg; --p3:35deg; --p4:165deg; }    .mv-mac .arm.l .fore { --p1:0deg; --p2:105deg; --p3:-110deg; --p4:0deg; }
+.mv-mac .arm.r { --p1:-90deg; --p2:-140deg; --p3:-35deg; --p4:-165deg; } .mv-mac .arm.r .fore { --p1:0deg; --p2:-105deg; --p3:110deg; --p4:0deg; }
+.mv-mac .leg.l { --p1:8deg; --p2:14deg; --p3:8deg; --p4:22deg; }        .mv-mac .leg.l .shin { --p1:0deg; --p2:-12deg; --p3:0deg; --p4:-24deg; }
+.mv-mac .leg.r { --p1:-8deg; --p2:-14deg; --p3:-8deg; --p4:-22deg; }    .mv-mac .leg.r .shin { --p1:0deg; --p2:12deg; --p3:0deg; --p4:24deg; }
+
+.mv-sync .arm.r { --p1:-95deg; --p2:-20deg; --p3:-100deg; --p4:-170deg; } .mv-sync .arm.r .fore { --p1:-10deg; --p2:150deg; --p3:-10deg; --p4:0deg; }
+.mv-sync .arm.l { --p1:35deg; --p2:25deg; --p3:100deg; --p4:35deg; }      .mv-sync .arm.l .fore { --p1:-110deg; --p2:-30deg; --p3:10deg; --p4:-110deg; }
+.mv-sync .leg.l { --p1:10deg; --p2:6deg; --p3:18deg; --p4:4deg; }         .mv-sync .leg.l .shin { --p1:0deg; --p2:0deg; --p3:-4deg; --p4:0deg; }
+.mv-sync .leg.r { --p1:-18deg; --p2:-6deg; --p3:-18deg; --p4:-40deg; }    .mv-sync .leg.r .shin { --p1:4deg; --p2:0deg; --p3:4deg; --p4:60deg; }
+
+/* gags */
+.head.spin { animation:hopspin 1.2s cubic-bezier(.25, .8, .35, 1); }
+@keyframes hopspin {
+  0% { transform:translateY(0) rotate(0); }
+  35% { transform:translateY(-46px) rotate(380deg) scale(1.15); }
+  70% { transform:translateY(-8px) rotate(700deg); }
+  85% { transform:translateY(2px) rotate(725deg) scaleY(.88); }
+  100% { transform:translateY(0) rotate(720deg); }
+}
+.head.big { animation:bighead 1.8s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes bighead { 0% { transform:scale(1); } 25% { transform:scale(1.9); } 35% { transform:scale(1.7); } 75% { transform:scale(1.8) rotate(-6deg); } 100% { transform:scale(1); } }
+.fig.jump { animation:jump .65s cubic-bezier(.3, 1.5, .5, 1); }
+@keyframes jump { 0%, 100% { transform:scale(var(--sc, 1)) translateY(0); } 45% { transform:scale(var(--sc, 1)) translateY(-44px); } }
+.fig.flop { animation:flop 1.5s ease-in-out; }
+@keyframes flop { 0% { transform:scale(var(--sc, 1)) rotate(0); } 22%, 72% { transform:scale(var(--sc, 1)) rotate(88deg); } 100% { transform:scale(var(--sc, 1)) rotate(0); } }
+
+body.frozen .rig, body.frozen .limb, body.frozen .head-wrap, body.frozen .fl-sun, body.frozen .tv-beams i { animation-play-state:paused !important; }
+
+/* =========================================================
+   A. FLASH PORTAL ’04
+   ========================================================= */
+.s-flash { background:#ffc533; font-family:"Arial Black", Impact, sans-serif; color:#111; }
+.s-flash .fig { --ink:#111; --hand:#fff; --beat:.42s; }
+.s-flash .fore::after { box-shadow:0 0 0 2px #111; }
+.fl-sun { position:absolute; left:50%; top:52%; width:1500px; height:1500px; margin:-750px 0 0 -750px; background:repeating-conic-gradient(#ffd84a 0deg 9deg, #ffae1a 9deg 18deg); animation:rot 50s linear infinite; }
+.fl-floor { position:absolute; left:-40%; width:180%; bottom:0; height:330px; background:repeating-conic-gradient(#151515 0 25%, #fdf6e3 0 50%) 0 0 / 64px 64px; transform:perspective(420px) rotateX(54deg); transform-origin:50% 100%; outline:6px solid #151515; }
+.fl-title { position:absolute; left:22px; top:12px; transform:rotate(-4deg); font-family:Impact, "Arial Black", sans-serif; line-height:.92; color:#fff; z-index:3;
+  text-shadow:3px 3px 0 #111, -3px 3px 0 #111, 3px -3px 0 #111, -3px -3px 0 #111, 0 3px 0 #111, 3px 0 0 #111, -3px 0 0 #111, 0 -3px 0 #111, 6px 8px 0 #111; }
+.fl-title span { display:block; font-size:22px; letter-spacing:.05em; color:#ff4fa3; }
+.fl-title b { display:block; font-size:56px; font-weight:400; letter-spacing:.02em; animation:wob 2.2s ease-in-out infinite; transform-origin:30% 60%; }
+@keyframes wob { 0%, 100% { transform:rotate(0) scale(1); } 50% { transform:rotate(2deg) scale(1.04); } }
+.fl-hud { position:absolute; right:18px; top:16px; display:flex; align-items:center; gap:12px; z-index:3; }
+.fl-q { width:64px; height:64px; border-radius:50%; background:#39d3ff; border:4px solid #111; box-shadow:3px 4px 0 #111; display:flex; align-items:center; justify-content:center; font-size:22px; color:#fff; text-shadow:2px 2px 0 #111; transform:rotate(8deg); }
+.fl-q small { font-size:13px; }
+.fl-timer { width:160px; height:26px; border:4px solid #111; border-radius:14px; background:#fff; overflow:hidden; box-shadow:3px 4px 0 #111; }
+.fl-timer .timer-fill { background:repeating-linear-gradient(90deg, #ff3d8b 0 14px, #ff7ab3 14px 18px); }
+.fl-score { background:#111; color:#fff; padding:3px 12px 5px; border-radius:10px; text-align:center; transform:rotate(-3deg); min-width:70px; }
+.fl-score small { display:block; font-size:10px; letter-spacing:.15em; color:#ffd84a; }
+.fl-score b { font-size:24px; font-weight:400; font-family:Impact, sans-serif; }
+.fl-bubble { position:absolute; left:226px; top:94px; width:308px; padding:9px 16px 12px; background:#fff; border:4px solid #111; border-radius:24px; box-shadow:5px 6px 0 #111; text-align:center; font-size:18px; line-height:1.12; text-transform:uppercase; z-index:4; }
+.fl-bubble small { display:block; font:700 11px/1 Verdana, sans-serif; letter-spacing:.12em; color:#ff3d8b; margin-bottom:5px; }
+.fl-bubble u { text-decoration-thickness:3px; text-decoration-color:#ff3d8b; }
+.fl-bubble::after { content:""; position:absolute; left:calc(50% - 11px); bottom:-14px; width:20px; height:20px; background:#fff; border-right:4px solid #111; border-bottom:4px solid #111; transform:rotate(45deg); }
+.fl-inputrow { position:absolute; left:50%; bottom:14px; transform:translateX(-50%); display:flex; gap:10px; z-index:6; }
+.fl-input { width:330px; height:50px; background:#fff; border:4px solid #111; border-radius:12px; box-shadow:inset 0 4px 0 #e2e2e2, 4px 5px 0 #111; padding:0 14px; display:flex; align-items:center; font:700 21px "Comic Sans MS", "Chalkboard SE", cursive; }
+.fl-go { height:50px; padding:0 20px; border:4px solid #111; border-radius:12px; background:linear-gradient(#ffc08a, #ff7a14 48%, #e85400 52%, #ff8a2a); color:#fff; font:26px Impact, sans-serif; letter-spacing:.06em; text-shadow:2px 2px 0 #111; box-shadow:4px 5px 0 #111; }
+.fl-burst { position:absolute; left:50%; top:44%; width:290px; height:290px; margin:-145px 0 0 -145px; z-index:8; pointer-events:none; transform:scale(0); filter:drop-shadow(6px 7px 0 rgba(0,0,0,.3)); }
+.fl-burst::before { content:""; position:absolute; inset:0; background:#111; clip-path:var(--star); }
+.fl-burst-in { position:absolute; inset:9px; background:#fff200; clip-path:var(--star); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:0 60px; }
+.fl-burst.bad .fl-burst-in { background:#ff4d6d; }
+.fl-burst .t { font:26px/.95 Impact, sans-serif; color:#fff; text-transform:uppercase; text-shadow:2px 2px 0 #111, -2px 2px 0 #111, 2px -2px 0 #111, -2px -2px 0 #111, 3px 4px 0 #111; }
+.fl-burst .p { font:40px Impact, sans-serif; margin-top:4px; }
+.fl-burst.bad .p { font:15px/1.1 "Arial Black", sans-serif; text-transform:uppercase; color:#fff; }
+.fl-burst.show { animation:burstIn 3s cubic-bezier(.2, 1.6, .4, 1) forwards; }
+@keyframes burstIn { 0% { transform:scale(0) rotate(-40deg); } 16% { transform:scale(1) rotate(-6deg); } 85% { transform:scale(1) rotate(-3deg); opacity:1; } 100% { transform:scale(1.1) rotate(0); opacity:0; } }
+.s-flash .tag { font:13px Impact, sans-serif; letter-spacing:.06em; background:#111; color:#fff; padding:1px 8px; border-radius:4px; }
+.fx-boing { position:absolute; z-index:9; pointer-events:none; font:24px Impact, sans-serif; color:#fff; letter-spacing:.04em; transform:translate(-50%, -50%);
+  text-shadow:2px 2px 0 #111, -2px 2px 0 #111, 2px -2px 0 #111, -2px -2px 0 #111, 3px 4px 0 #ff3d8b; animation:boing .9s ease-out forwards; }
+@keyframes boing { 0% { transform:translate(-50%, -20%) scale(0) rotate(-20deg); } 30% { transform:translate(-50%, -90%) scale(1.25) rotate(8deg); } 100% { transform:translate(-50%, -160%) scale(1) rotate(0); opacity:0; } }
+
+/* =========================================================
+   B. FAN SHRINE
+   ========================================================= */
+.s-shrine { background:#0b0b3b; font-family:"Comic Sans MS", "Chalkboard SE", cursive; color:#fff; }
+.s-shrine .fig { --ink:#fff; --hand:#ff6ad5; --sw:4px; --beat:.5s; }
+.sh-stars { position:absolute; inset:0; background:radial-gradient(circle, #fff 0 1.2px, transparent 1.8px) 0 0 / 26px 26px, radial-gradient(circle, #ff8ad8 0 1.2px, transparent 1.8px) 13px 13px / 26px 26px; animation:twinkle 1.6s steps(2) infinite; }
+@keyframes twinkle { 50% { opacity:.5; } }
+.sh-marquee { position:absolute; left:0; right:0; top:0; height:27px; background:#ff2fb3; border-bottom:3px double #fff200; overflow:hidden; white-space:nowrap; font-size:15px; line-height:25px; color:#fff200; z-index:3; }
+.sh-marquee span { display:inline-block; padding-left:100%; animation:marquee 18s linear infinite; }
+@keyframes marquee { to { transform:translateX(-100%); } }
+.sh-title { position:absolute; left:0; right:0; top:36px; text-align:center; font-size:40px; font-weight:700; z-index:2; }
+.sh-title .wa { display:inline-block; background:linear-gradient(90deg, #ff3b3b, #ff9f1c, #fff200, #3bff6e, #38d9ff, #c56bff, #ff3bd4); -webkit-background-clip:text; background-clip:text; color:transparent;
+  transform:perspective(300px) rotateX(16deg) skew(-10deg); animation:hue 4s linear infinite; }
+@keyframes hue { from { filter:drop-shadow(3px 3px 0 #fff) hue-rotate(0deg); } to { filter:drop-shadow(3px 3px 0 #fff) hue-rotate(360deg); } }
+.sh-new { display:inline-block; vertical-align:top; margin:4px 0 0 6px; font:italic 900 13px Verdana, sans-serif; background:#f00; color:#fff200; padding:3px 6px; border:2px solid #fff200; transform:rotate(14deg); animation:blink .8s steps(1) infinite; }
+.sh-side, .sh-links { position:absolute; top:104px; width:138px; font-size:12px; z-index:2; }
+.sh-side { left:14px; display:flex; flex-direction:column; gap:10px; text-align:center; }
+.sh-counter { background:#000; border:3px ridge #c0c0c0; padding:4px; }
+.sh-counter small { display:block; color:#9cf; font-size:11px; }
+.sh-count { display:block; font:700 20px "Courier New", monospace; color:#3bff3b; letter-spacing:2px; text-shadow:0 0 5px #3bff3b; }
+.sh-uc { background:repeating-linear-gradient(45deg, #fff200 0 10px, #111 10px 20px); padding:7px 4px; border:2px solid #fff200; }
+.sh-uc span { background:#fff200; color:#111; font-weight:700; padding:1px 4px; }
+.sh-best { color:#aab; font:10px Verdana, sans-serif; }
+.sh-links { right:14px; background:rgba(255, 47, 179, .14); border:2px dashed #ff8ad8; padding:8px 10px; font-size:13px; }
+.sh-links h4 { margin:0 0 4px; color:#fff200; font-size:14px; text-align:center; }
+.sh-links a { display:block; color:#38d9ff; text-decoration:underline; }
+.sh-links a.v { color:#c56bff; }
+.sh-ring { margin-top:8px; text-align:center; font-size:11px; color:#ccd; }
+.sh-box { position:absolute; left:166px; top:102px; width:428px; padding:8px 14px 10px; background:#fff0fa; color:#3a0050; border:5px ridge #ff66cc; text-align:center; z-index:2; }
+.sh-q { color:#ff2fb3; font-weight:700; font-size:13px; }
+.sh-prompt { font:700 21px/1.15 "Comic Sans MS", cursive; margin:3px 0 8px; color:#5a00a0; }
+.sh-row { display:flex; gap:8px; justify-content:center; }
+.sh-input { width:250px; height:30px; background:#fff; border:2px inset #999; text-align:left; padding:3px 6px; font:17px "Times New Roman", serif; color:#000; }
+.sh-btn { font:13px Tahoma, Verdana, sans-serif; background:#d4d0c8; border:2px outset #fff; padding:0 12px; color:#000; }
+.sh-timer { font:11px Verdana, sans-serif; margin-top:6px; color:#7a3a8a; }
+.sh-bar { display:inline-block; width:180px; height:10px; border:1px solid #7a3a8a; vertical-align:middle; background:#fff; }
+.sh-bar .timer-fill { background:repeating-linear-gradient(90deg, #ff2fb3 0 6px, #fff 6px 8px); }
+.sh-result { min-height:26px; margin-top:5px; font-weight:700; font-size:17px; color:#5a00a0; }
+.sh-result.on { animation:blink .4s steps(1) 5; }
+.sh-result .rb { background:linear-gradient(90deg, #ff3b3b, #ff9f1c, #e6c800, #22c55e, #0ea5e9, #a855f7); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.sh-score { font:11px Verdana, sans-serif; color:#7a3a8a; }
+.sh-strip { position:absolute; left:0; right:0; bottom:0; height:22px; background:repeating-linear-gradient(90deg, #ff2fb3 0 22px, #fff200 22px 44px, #38d9ff 44px 66px); }
+.s-shrine .tag { font:700 13px "Comic Sans MS", cursive; color:#fff200; text-shadow:1px 1px 0 #ff2fb3, -1px -1px 0 #ff2fb3; margin-top:2px; }
+.spark { position:absolute; z-index:20; pointer-events:none; font-size:15px; transform:translate(-50%, -50%); animation:sparkfall .9s ease-out forwards; }
+@keyframes sparkfall { to { transform:translate(-50%, 20px) scale(.2) rotate(120deg); opacity:0; } }
+
+/* =========================================================
+   C. WHATMAKESYOUUNCOMMON.EXE
+   ========================================================= */
+.s-xp { font-family:Tahoma, Verdana, sans-serif; font-size:12px; color:#000; }
+.s-xp .fig { --ink:#141414; --sw:4px; --beat:.38s; }
+.xp-sky { position:absolute; inset:0; background:linear-gradient(#2a6fe0 0%, #5b9cf0 38%, #a9d2ff 72%, #d8ecff 100%); }
+.xp-cloud { position:absolute; background:#fff; border-radius:50%; filter:blur(14px); opacity:.85; animation:drift 30s linear infinite alternate; }
+.xp-cloud.c1 { width:260px; height:58px; left:470px; top:150px; }
+.xp-cloud.c2 { width:200px; height:44px; left:560px; top:60px; opacity:.55; animation-duration:40s; }
+@keyframes drift { to { transform:translateX(-90px); } }
+.xp-hill { position:absolute; left:-25%; width:150%; bottom:-280px; height:540px; border-radius:50%; background:radial-gradient(ellipse at 45% 18%, #8ad04c, #4fa52a 45%, #2f7d1b 75%); }
+.xp-icons { position:absolute; right:14px; top:14px; display:flex; flex-direction:column; gap:12px; z-index:1; }
+.xp-icon { width:76px; text-align:center; color:#fff; font-size:11px; line-height:1.2; text-shadow:1px 1px 2px #000; }
+.xp-icon i { display:block; font-style:normal; font-size:30px; line-height:1.1; }
+.xp-win { position:absolute; left:20px; top:18px; width:452px; height:398px; background:#ece9d8; border:3px solid #0a4ed6; border-top:0; border-radius:8px 8px 0 0; box-shadow:3px 4px 14px rgba(0,0,0,.4); display:flex; flex-direction:column; z-index:3; }
+.xp-titlebar { height:30px; margin:0 -3px; border-radius:8px 8px 0 0; background:linear-gradient(#3a8cff 0%, #0a5de8 12%, #0a4ed6 50%, #0a49c8 88%, #0838a8 100%); color:#fff; font:700 13px "Trebuchet MS", Tahoma, sans-serif; text-shadow:1px 1px 1px #0a246a; display:flex; align-items:center; padding:0 6px; gap:6px; flex:none; }
+.xp-appicon { width:17px; height:17px; border-radius:50%; background:radial-gradient(circle at 35% 35%, #ffe28a, #ff9900); color:#7a3a00; display:flex; align-items:center; justify-content:center; font-size:11px; text-shadow:none; }
+.xp-btns { margin-left:auto; display:flex; gap:2px; }
+.xp-btns i { width:21px; height:21px; border:1px solid #fff; border-radius:3px; background:linear-gradient(#6aa8ff, #1f63e6); display:flex; align-items:center; justify-content:center; font:700 11px Tahoma, sans-serif; font-style:normal; }
+.xp-btns i.x { background:linear-gradient(#f2a585, #d8431c); }
+.xp-menubar { padding:3px 8px; font-size:12px; border-bottom:1px solid #c8c4b0; word-spacing:12px; flex:none; }
+.xp-body { flex:1; display:flex; gap:6px; padding:6px; min-height:0; }
+.xp-chat { flex:1; display:flex; flex-direction:column; gap:5px; min-width:0; }
+.xp-to { background:#fff; border:1px solid #7f9db9; padding:4px 6px; display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.xp-bar { flex:1; height:12px; border:1px solid #7f9db9; border-radius:3px; background:#fff; overflow:hidden; padding:1px; }
+.xp-bar .timer-fill { background:repeating-linear-gradient(90deg, #2fbf2f 0 7px, transparent 7px 9px); }
+.xp-log { flex:1; background:#fff; border:1px solid #7f9db9; padding:6px 8px; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-end; gap:6px; min-height:0; }
+.xp-log p { margin:0; font-size:13px; line-height:1.3; }
+.xp-log b { display:block; font-weight:400; font-size:11px; color:#666; }
+.xp-log .bot span { color:#7b1fa2; font-family:"Comic Sans MS", cursive; }
+.xp-log .bot small { color:#999; font-size:11px; }
+.xp-log .me span { color:#0b3d91; }
+.xp-log .sys { color:#888; font-size:11px; text-align:center; font-style:italic; }
+.xp-compose { display:flex; gap:5px; height:54px; flex:none; }
+.xp-text { flex:1; background:#fff; border:1px solid #7f9db9; padding:5px 6px; font:13px Tahoma, sans-serif; }
+.xp-send { width:62px; display:flex; align-items:center; justify-content:center; border:1px solid #003c74; border-radius:3px; background:linear-gradient(#fff, #ece9d8 80%, #d6d0bc); font:12px Tahoma, sans-serif; }
+.xp-status { font-size:11px; color:#444; padding:0 2px; flex:none; }
+.xp-buddies { width:118px; background:#fff; border:1px solid #7f9db9; padding:5px; display:flex; flex-direction:column; gap:5px; }
+.xp-bh { font-weight:700; color:#0a4ed6; font-size:11px; border-bottom:1px solid #dde; padding-bottom:3px; }
+.xp-buddy { display:flex; align-items:center; gap:6px; font-size:11px; line-height:1.2; }
+.xp-buddy em { display:block; font-style:normal; color:#2a8a2a; font-size:10px; }
+.mini { position:relative; flex:none; width:40px; height:44px; border:1px solid #9ab; border-radius:4px; background:linear-gradient(#eef6ff, #cfe3ff); --beat:.45s; }
+.mini .head-wrap { left:3px; top:3px; width:32px; height:36px; margin:0; }
+.xp-win.nudge { animation:nudge .6s linear; }
+@keyframes nudge { 0%, 100% { transform:translate(0, 0); } 10% { transform:translate(-9px, 3px); } 20% { transform:translate(8px, -4px); } 30% { transform:translate(-7px, -3px); } 40% { transform:translate(9px, 4px); } 50% { transform:translate(-6px, 2px); } 60% { transform:translate(7px, -2px); } 70% { transform:translate(-4px, 3px); } 80% { transform:translate(4px, -1px); } 90% { transform:translate(-2px, 1px); } }
+.xp-err { position:absolute; width:282px; background:#ece9d8; border:3px solid #0a4ed6; border-top:0; border-radius:8px 8px 0 0; box-shadow:3px 4px 14px rgba(0,0,0,.45); z-index:9; display:none; }
+.xp-err.show { display:block; animation:pop .16s ease-out; }
+@keyframes pop { from { transform:scale(.85); opacity:0; } }
+.xp-err .xp-titlebar { height:26px; font-size:12px; }
+.xp-err-body { display:flex; gap:10px; padding:12px 12px 10px; align-items:flex-start; font-size:12px; line-height:1.35; }
+.xp-err-body i { font-style:normal; font-size:28px; line-height:1; }
+.xp-err-btns { display:flex; gap:6px; justify-content:center; padding:0 0 12px; }
+.xp-err-btns span { padding:3px 14px; border:1px solid #003c74; border-radius:3px; background:linear-gradient(#fff, #ece9d8 80%, #d6d0bc); }
+.xp-taskbar { position:absolute; left:0; right:0; bottom:0; height:30px; background:linear-gradient(#3168d5 0%, #4993e6 8%, #2157d7 40%, #2663e0 90%, #1941a5 100%); display:flex; align-items:center; z-index:4; }
+.xp-start { height:100%; padding:0 22px 0 12px; background:linear-gradient(#3c9a3c 0%, #5bc35b 10%, #2f8f2f 50%, #2a7f2a 100%); border-radius:0 12px 12px 0; color:#fff; font:italic 700 17px "Trebuchet MS", sans-serif; text-shadow:1px 1px 2px #1a4d1a; display:flex; align-items:center; gap:7px; box-shadow:2px 0 4px rgba(0,0,0,.3); }
+.xp-start b { width:17px; height:17px; border-radius:50%; background:radial-gradient(circle at 35% 35%, #ffe28a, #ff9900); font:normal 700 11px Tahoma, sans-serif; color:#7a3a00; display:flex; align-items:center; justify-content:center; text-shadow:none; }
+.xp-task { margin-left:10px; height:22px; padding:0 10px; background:linear-gradient(#1e4fc0, #3a7ae8); border-radius:3px; color:#fff; display:flex; align-items:center; box-shadow:inset 1px 1px 2px rgba(0,0,0,.4); font-size:11px; }
+.xp-tray { margin-left:auto; height:100%; padding:0 14px; background:linear-gradient(#0c8fe6, #13a2f0 10%, #0c8ee4 90%); border-left:1px solid #0a5bb5; color:#fff; display:flex; align-items:center; font-size:11px; }
+
+/* =========================================================
+   D. THE DAILY COUNTDOWN
+   ========================================================= */
+.s-tv { background:#07020f; font-family:"Arial Black", Impact, sans-serif; color:#fff; }
+.s-tv .fig { --ink:#fff; --beat:.55s; }
+.s-tv .fig .rig { filter:drop-shadow(0 0 5px rgba(56, 217, 255, .9)); }
+.tv-bg { position:absolute; inset:0; background:radial-gradient(ellipse at 50% 30%, #3a0f6b 0%, #14062a 55%, #07020f 100%); }
+.tv-beams i { position:absolute; top:-30px; width:190px; height:560px; margin-left:-95px; transform-origin:50% 0; clip-path:polygon(46% 0, 54% 0, 100% 100%, 0 100%); mix-blend-mode:screen; animation:sweep 3.6s ease-in-out infinite alternate; }
+.tv-beams i:nth-child(1) { left:12%; background:linear-gradient(rgba(255, 60, 200, .7), rgba(255, 60, 200, 0) 80%); --bm1:-28deg; --bm2:12deg; }
+.tv-beams i:nth-child(2) { left:38%; background:linear-gradient(rgba(56, 217, 255, .6), rgba(56, 217, 255, 0) 80%); --bm1:18deg; --bm2:-14deg; animation-delay:-1.2s; }
+.tv-beams i:nth-child(3) { left:62%; background:linear-gradient(rgba(255, 230, 60, .55), rgba(255, 230, 60, 0) 80%); --bm1:-16deg; --bm2:20deg; animation-delay:-2.1s; }
+.tv-beams i:nth-child(4) { left:88%; background:linear-gradient(rgba(255, 60, 200, .7), rgba(255, 60, 200, 0) 80%); --bm1:26deg; --bm2:-10deg; animation-delay:-.6s; }
+@keyframes sweep { from { transform:rotate(var(--bm1)); } to { transform:rotate(var(--bm2)); } }
+.tv-wall { position:absolute; left:0; right:0; top:46px; text-align:center; font:italic 900 46px/.92 "Arial Black", sans-serif; letter-spacing:.02em; color:transparent; -webkit-text-stroke:2px rgba(255, 90, 220, .8); text-shadow:0 0 18px rgba(255, 80, 220, .55); animation:neon 2.4s ease-in-out infinite; }
+@keyframes neon { 50% { -webkit-text-stroke-color:rgba(56, 217, 255, .85); text-shadow:0 0 22px rgba(56, 217, 255, .6); } }
+.tv-risers { position:absolute; left:80px; right:80px; bottom:110px; height:110px; background:linear-gradient(#2c1556, #120726); clip-path:polygon(0 100%, 0 20%, 20% 20%, 20% 50%, 40% 50%, 40% 80%, 60% 80%, 60% 50%, 80% 50%, 80% 20%, 100% 20%, 100% 100%); }
+.tv-lower { position:absolute; left:26px; bottom:22px; width:540px; z-index:5; transition:opacity .3s, transform .3s; }
+.tv-lower.out { opacity:0; transform:translateX(-30px); }
+.tv-q { display:inline-block; background:linear-gradient(90deg, #ff2fa0, #ff8a00); padding:8px 16px 8px 12px; font:italic 900 17px/1.1 "Arial Black", sans-serif; text-transform:uppercase; transform:skew(-12deg); box-shadow:4px 4px 0 rgba(0, 0, 0, .5); }
+.tv-q b { background:#fff; color:#ff2fa0; padding:0 6px; margin-right:8px; }
+.tv-sms { margin-top:7px; display:flex; width:max-content; align-items:center; gap:8px; background:rgba(0, 0, 0, .75); border:2px solid #38d9ff; padding:6px 12px; font:700 13px "Courier New", monospace; color:#38d9ff; transform:skew(-12deg); letter-spacing:.06em; }
+.tv-in { min-width:230px; background:#38d9ff; color:#07020f; padding:2px 8px; font:700 16px "Courier New", monospace; }
+.tv-credit { position:absolute; left:34px; bottom:30px; z-index:5; opacity:0; transform:translateX(-30px); transition:.35s; font-family:Helvetica, Arial, sans-serif; text-shadow:1px 1px 3px #000; line-height:1.25; }
+.tv-credit.show { opacity:1; transform:none; }
+.tv-artist { font-size:15px; }
+.tv-song { font-size:25px; font-weight:700; }
+.tv-album { font-size:13px; opacity:.85; }
+.tv-chart { position:absolute; right:30px; bottom:24px; width:148px; height:148px; border-radius:50%; background:radial-gradient(circle at 35% 30%, #fff36b, #ffb800 60%, #e07a00); color:#2a0a40; display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:6; transform:scale(0); box-shadow:0 0 0 5px #fff, 0 0 30px #ffb800; text-align:center; }
+.tv-chart.show { animation:chartIn 3s cubic-bezier(.2, 1.5, .4, 1) forwards; }
+@keyframes chartIn { 0% { transform:scale(0) rotate(-30deg); } 15% { transform:scale(1) rotate(-8deg); } 88% { transform:scale(1) rotate(-4deg); opacity:1; } 100% { transform:scale(1.08); opacity:0; } }
+.tv-chart.bad { background:radial-gradient(circle at 35% 30%, #bbb, #555); color:#fff; box-shadow:0 0 0 5px #fff; }
+.tv-chart small { font:900 11px "Arial Black", sans-serif; letter-spacing:.1em; }
+.tv-chart b { font:italic 900 56px/1 "Arial Black", sans-serif; }
+.tv-chart span { font:900 14px "Arial Black", sans-serif; }
+.tv-osd { position:absolute; z-index:7; font:700 18px "Courier New", monospace; color:#fff; text-shadow:2px 2px 0 #000, 0 0 6px rgba(255, 255, 255, .6); letter-spacing:.08em; }
+.tv-osd.tl { left:22px; top:16px; }
+.tv-osd.tl2 { left:22px; top:40px; font-size:14px; }
+.tv-osd.tr { right:22px; top:16px; }
+.tv-osd.tr2 { right:22px; top:40px; font-size:14px; color:#ffb347; }
+.tv-scan { position:absolute; inset:0; z-index:10; pointer-events:none; background:repeating-linear-gradient(to bottom, rgba(0, 0, 0, .22) 0 1px, transparent 1px 3px); }
+.tv-track { position:absolute; left:0; right:0; height:26px; top:-30px; z-index:11; pointer-events:none; background:repeating-linear-gradient(90deg, rgba(255, 255, 255, .2) 0 3px, rgba(255, 255, 255, .04) 3px 9px, rgba(255, 255, 255, .13) 9px 11px); filter:blur(.6px); animation:track 7s linear infinite; }
+@keyframes track { 0% { top:-30px; } 30%, 100% { top:500px; } }
+.tv-flash { position:absolute; inset:0; z-index:9; background:#fff; opacity:0; pointer-events:none; }
+.tv-flash.go { animation:flash .4s ease-out; }
+@keyframes flash { 0% { opacity:.8; } 100% { opacity:0; } }
+</style>
+</head>
+<body>
+
+<header class="page wrap">
+  <div class="kicker">Design directions · draft · Dec 8, 2026</div>
+  <h1>A One Direction daily trivia game, four ways</h1>
+  <p>Same game in every mockup: type an answer, rarer answers score more. Each direction is a different early-2000s internet costume. The figures are live, and the toolbar sets off the head gags in every mockup at once. Click any figure to spin its head.</p>
+  <div class="names">Working titles: <span class="top">What Makes You Uncommon</span><span>Rarest Song Ever</span><span>Story of My Quiz</span><span>Deep Cuts Only</span></div>
+</header>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="lbl">Head gags:</span>
+    <button data-gag="spin">🌀 Spin a head</button>
+    <button data-gag="swap">🔀 Swap faces</button>
+    <button data-gag="cutout">🎭 New cut-out</button>
+    <button data-gag="big">🎈 Big head</button>
+    <button id="freeze">⏸ Freeze dancing</button>
+    <label><input type="checkbox" id="chaos" checked> Random chaos</label>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="block">
+    <h2>The game underneath</h2>
+    <div class="shape">
+      <div>
+        <h3>The daily loop</h3>
+        <p>5 questions a day, one hosted by each of the five, who takes centre stage for his question. 20 seconds each. Any valid answer counts, and the rarer it is, the more it scores. Everyone gets the same set; a new one drops at midnight.</p>
+      </div>
+      <div>
+        <h3>Score ladder (max 500)</h3>
+        <ul class="ladder">
+          <li><span>Heard It at a Wedding</span><b>10</b></li>
+          <li><span>Radio Listener</span><b>25</b></li>
+          <li><span>Has the Poster</span><b>40</b></li>
+          <li><span>Directioner</span><b>60</b></li>
+          <li><span>Day-One Directioner</span><b>80</b></li>
+          <li><span>Was at Bootcamp</span><b>100</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Rarity on day one</h3>
+        <p>No server needed: every accepted answer carries a hand-set tier in that day's level file, plus aliases and typo tolerance ("wmyb" counts). Later, a small backend can count what people actually type and re-tier from real data. The rarity values in these mockups are made up.</p>
+      </div>
+    </div>
+    <div class="pick"><b>My pick:</b> A as the base, since it's closest to what you described. On the reveal, use D's chart-position scoring and song credits, and take C's window "nudge" for wrong answers.</div>
+  </section>
+
+  <!-- ===================== A ===================== -->
+  <section class="dir" id="dir-a">
+    <div class="dir-head"><span class="letter">A</span><h2>Flash Portal ’04</h2>
+      <p>It's 2004, you're on a Flash game site in the school library, and the boys are bobbleheads on a disco floor.</p></div>
+    <div class="stage-wrap">
+      <div class="screen s-flash" id="stA">
+        <div class="fl-sun"></div>
+        <div class="fl-floor"></div>
+        <div class="fl-title"><span>What Makes You</span><b>UNCOMMON</b></div>
+        <div class="fl-hud">
+          <div class="fl-q">Q2<small>/5</small></div>
+          <div class="fl-timer"><i class="timer-fill"></i></div>
+          <div class="fl-score"><small>SCORE</small><b class="score">0</b></div>
+        </div>
+        <div class="fl-bubble"><small>Question 2 · hosted by Niall</small>Name a 1D song that was <u>never</u> a single!</div>
+        <div class="fig" data-m="harry" data-move="roof" data-tag style="left:62px; bottom:118px; --sc:.78; --delay:-.1s"></div>
+        <div class="fig" data-m="louis" data-move="roof" data-tag style="left:172px; bottom:140px; --sc:.68; --delay:-.3s"></div>
+        <div class="fig" data-m="liam" data-move="roof" data-tag style="left:528px; bottom:140px; --sc:.68; --delay:-.2s"></div>
+        <div class="fig" data-m="zayn" data-move="roof" data-tag style="left:640px; bottom:118px; --sc:.78; --delay:-.4s"></div>
+        <div class="fig host" data-m="niall" data-move="disco" style="left:350px; bottom:76px; --sc:1.25"></div>
+        <div class="fl-inputrow"><div class="fl-input"><span class="typed"></span><span class="caret"></span></div><div class="fl-go">GO!</div></div>
+        <div class="fl-burst"><div class="fl-burst-in"><b class="t"></b><span class="p"></span></div></div>
+      </div>
+    </div>
+    <div class="notes">
+      <div><h3>Look</h3><p>Fat black outlines on everything, Impact titles, glossy candy buttons, white cartoon gloves, a spinning sunburst and a checkerboard dance floor.</p></div>
+      <div><h3>Heads</h3><p>They bobble non-stop. Every so often one hop-spins with a BOING. The boy hosting the question stands front and centre, extra big.</p></div>
+      <div><h3>Answer feedback</h3><p>A starburst with your tier and all five jump. On a wrong answer the host falls flat on his face.</p></div>
+      <div><h3>Trade-off</h3><p>The most fun to watch and the closest to your brief. It's the busiest screen, so the input has to stay big and obvious on phones.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== B ===================== -->
+  <section class="dir" id="dir-b">
+    <div class="dir-head"><span class="letter">B</span><h2>Fan Shrine</h2>
+      <p>A 2006 GeoCities fan page that happens to be a game.</p></div>
+    <div class="stage-wrap">
+      <div class="screen s-shrine" id="stB">
+        <div class="sh-stars"></div>
+        <div class="sh-marquee"><span>~*~ WeLcOmE 2 tHe #1 DiReCtIoNeR qUiZ!!! ~*~ new quiz EVERY day ~*~ sign my guestbook ~*~ 1D 4EVA ~*~ no stealing my layout!! ~*~ last updated 12/09/2026 ~*~</span></div>
+        <div class="sh-title"><span class="wa">What Makes You Uncommon</span><em class="sh-new">NEW!</em></div>
+        <div class="sh-side">
+          <div class="sh-counter"><small>u r visitor #</small><b class="sh-count">0001963</b></div>
+          <div class="sh-uc"><span>under construction</span></div>
+          <div class="sh-best">best viewed in 800×600<br>with Internet Explorer 6</div>
+        </div>
+        <div class="sh-box">
+          <div class="sh-q">♥ question 2 of 5 ♥</div>
+          <div class="sh-prompt">name a 1D song that was NEVER a single!!</div>
+          <div class="sh-row"><div class="sh-input"><span class="typed"></span><span class="caret"></span></div><div class="sh-btn">Submit!!</div></div>
+          <div class="sh-timer">time left: <span class="sh-bar"><i class="timer-fill"></i></span></div>
+          <div class="sh-result">&nbsp;</div>
+          <div class="sh-score">ur score: <b class="score">0</b> pts</div>
+        </div>
+        <div class="sh-links">
+          <h4>♥ links ♥</h4>
+          <a>my fanfic (ch. 14!!)</a><a class="v">lyrics archive</a><a>my layouts</a><a class="v">guestbook</a>
+          <div class="sh-ring">« prev | 1D webring | next »</div>
+        </div>
+        <div class="sh-strip"></div>
+        <div class="fig" data-m="harry" data-move="mac" data-tag style="left:110px; bottom:32px; --sc:.86; --delay:0s"></div>
+        <div class="fig" data-m="niall" data-move="mac" data-tag style="left:240px; bottom:32px; --sc:.86; --delay:-.12s"></div>
+        <div class="fig" data-m="louis" data-move="mac" data-tag style="left:370px; bottom:32px; --sc:.86; --delay:-.24s"></div>
+        <div class="fig" data-m="liam" data-move="mac" data-tag style="left:500px; bottom:32px; --sc:.86; --delay:-.36s"></div>
+        <div class="fig" data-m="zayn" data-move="mac" data-tag style="left:630px; bottom:32px; --sc:.86; --delay:-.48s"></div>
+      </div>
+    </div>
+    <div class="notes">
+      <div><h3>Look</h3><p>Tiled star background, rainbow WordArt, a scrolling marquee, a hit counter, Windows 98 buttons and a sparkle trail behind your cursor (hover the mockup).</p></div>
+      <div><h3>Heads</h3><p>The whole row does the Macarena, a beat apart. Faces swap between bodies with a sparkle poof, then snap back.</p></div>
+      <div><h3>Answer feedback</h3><p>Blinking glitter text: "~*OMG!! Day-One Directioner!!*~". The results screen is a "sign my guestbook" share card.</p></div>
+      <div><h3>Trade-off</h3><p>The cheapest to build (it's mostly plain HTML) and the best for screenshots. Ugly on purpose can tip into just ugly, so keep the play box clean.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== C ===================== -->
+  <section class="dir" id="dir-c">
+    <div class="dir-head"><span class="letter">C</span><h2>WhatMakesYouUncommon.exe</h2>
+      <p>Your desktop in 2005: an IM chat with a quiz bot while the boys dance across the wallpaper like desktop buddies.</p></div>
+    <div class="stage-wrap">
+      <div class="screen s-xp" id="stC">
+        <div class="xp-sky"></div><div class="xp-cloud c2"></div><div class="xp-cloud c1"></div><div class="xp-hill"></div>
+        <div class="xp-icons"><div class="xp-icon"><i>💿</i>Midnight Memories</div><div class="xp-icon"><i>📁</i>my 1d pics</div></div>
+        <div class="xp-win">
+          <div class="xp-titlebar"><span class="xp-appicon">♪</span>WhatMakesYouUncommon.exe<span class="xp-btns"><i>_</i><i>□</i><i class="x">✕</i></span></div>
+          <div class="xp-menubar">File Edit Actions Tools Help</div>
+          <div class="xp-body">
+            <div class="xp-chat">
+              <div class="xp-to">To: <b>1D Quiz Bot</b> (Online) · time <span class="xp-bar"><i class="timer-fill"></i></span></div>
+              <div class="xp-log"></div>
+              <div class="xp-compose"><div class="xp-text"><span class="typed"></span><span class="caret"></span></div><div class="xp-send">Send</div></div>
+              <div class="xp-status">Score: <b class="score">0</b> · Question 2 of 5</div>
+            </div>
+            <div class="xp-buddies">
+              <div class="xp-bh">♫ Online (5)</div>
+              <div class="xp-buddy"><div class="mini" data-face="harry"></div><div>Harry<em>dancing</em></div></div>
+              <div class="xp-buddy"><div class="mini" data-face="niall"></div><div>Niall<em>dancing</em></div></div>
+              <div class="xp-buddy"><div class="mini" data-face="louis"></div><div>Louis<em>dancing</em></div></div>
+              <div class="xp-buddy"><div class="mini" data-face="liam"></div><div>Liam<em>dancing</em></div></div>
+              <div class="xp-buddy"><div class="mini" data-face="zayn"></div><div>Zayn<em>dancing</em></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="fig" data-m="harry" data-move="noodle" style="left:486px; bottom:46px; --sc:.82; --delay:0s"></div>
+        <div class="fig" data-m="niall" data-move="noodle" style="left:540px; bottom:66px; --sc:.74; --delay:-.15s"></div>
+        <div class="fig" data-m="louis" data-move="noodle" style="left:594px; bottom:40px; --sc:.82; --delay:-.3s"></div>
+        <div class="fig" data-m="liam" data-move="noodle" style="left:648px; bottom:66px; --sc:.74; --delay:-.1s"></div>
+        <div class="fig" data-m="zayn" data-move="noodle" style="left:700px; bottom:44px; --sc:.82; --delay:-.25s"></div>
+        <div class="xp-err">
+          <div class="xp-titlebar">head.exe<span class="xp-btns"><i class="x">✕</i></span></div>
+          <div class="xp-err-body"><i>⚠️</i><div><b>head.exe</b> has stopped responding.<br>It might be spinning.</div></div>
+          <div class="xp-err-btns"><span>Spin harder</span><span>OK</span></div>
+        </div>
+        <div class="xp-taskbar"><div class="xp-start"><b>♪</b>start</div><div class="xp-task">♪ WhatMakesYouUncommon.exe</div><div class="xp-tray">12:09 AM</div></div>
+      </div>
+    </div>
+    <div class="notes">
+      <div><h3>Look</h3><p>Rolling green-hill wallpaper, glossy blue windows, chat bubbles and a taskbar whose clock says 12:09 AM. Inspired by the era without using any real logos.</p></div>
+      <div><h3>Heads</h3><p>Buddy-list display pics bobble. Whenever a head spins, an error box pops up: "head.exe has stopped responding."</p></div>
+      <div><h3>Answer feedback</h3><p>You type answers like messages. A wrong answer gets you a nudge (the window shakes); a right one gets a bot reply with your tier and the album.</p></div>
+      <div><h3>Trade-off</h3><p>The most natural answer loop, and your answer history is just the chat log. Smaller figures, so the dancing is more background than show.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== D ===================== -->
+  <section class="dir" id="dir-d">
+    <div class="dir-head"><span class="letter">D</span><h2>The Daily Countdown</h2>
+      <p>A 2003 music-channel countdown taped off TV: VHS fuzz, light beams, boyband choreography.</p></div>
+    <div class="stage-wrap">
+      <div class="screen s-tv" id="stD" data-pad="1">
+        <div class="tv-bg"></div>
+        <div class="tv-beams"><i></i><i></i><i></i><i></i></div>
+        <div class="tv-wall">THE DAILY<br>COUNTDOWN</div>
+        <div class="tv-risers"></div>
+        <div class="fig" data-m="louis" data-move="sync" style="left:110px; bottom:198px; --sc:.8"></div>
+        <div class="fig" data-m="liam" data-move="sync" style="left:230px; bottom:165px; --sc:.9"></div>
+        <div class="fig" data-m="harry" data-move="sync" style="left:350px; bottom:132px; --sc:1"></div>
+        <div class="fig" data-m="niall" data-move="sync" style="left:470px; bottom:165px; --sc:.9"></div>
+        <div class="fig" data-m="zayn" data-move="sync" style="left:590px; bottom:198px; --sc:.8"></div>
+        <div class="tv-lower">
+          <div class="tv-q"><b>Q2/5</b>Name a 1D song that was never a single</div>
+          <div class="tv-sms">TEXT YOUR ANSWER ▸ <span class="tv-in"><span class="typed"></span><span class="caret"></span></span></div>
+        </div>
+        <div class="tv-credit"><div class="tv-artist">One Direction</div><div class="tv-song"></div><div class="tv-album"></div></div>
+        <div class="tv-chart"><small></small><b></b><span></span></div>
+        <div class="tv-osd tl">PLAY ▶</div>
+        <div class="tv-osd tl2">SCORE <span class="score">000</span></div>
+        <div class="tv-osd tr">SP <span class="tv-time">0:00:20</span></div>
+        <div class="tv-osd tr2">DEC. 9 2026</div>
+        <div class="tv-flash"></div>
+        <div class="tv-scan"></div><div class="tv-track"></div>
+      </div>
+    </div>
+    <div class="notes">
+      <div><h3>Look</h3><p>Scanlines and tracking noise, a VCR timer, a camcorder date stamp, hot-pink lower thirds and sweeping stage lights.</p></div>
+      <div><h3>Heads</h3><p>All five dance in perfect sync on risers, and faces swap on the beat drop. The day's last question could be the key change, where everyone stands up off their stools.</p></div>
+      <div><h3>Answer feedback</h3><p>Rarity becomes a chart position ("debuts at #1" is the rarest), and every answer gets a music-video credit (song, album, year), so players pick up the deep cuts.</p></div>
+      <div><h3>Trade-off</h3><p>The clearest identity and the best scoring metaphor. It's tidier than A, so the heads have to supply the chaos.</p></div>
+    </div>
+  </section>
+
+  <!-- ===================== head lab ===================== -->
+  <section class="block" id="lab">
+    <h2>Head lab</h2>
+    <p style="margin:0; max-width:75ch; font-size:14px;">The paper heads are placeholders. Drop transparent PNG cut-outs into <code>public/heads/</code> and reload: <code>harry.png</code>, or several per person as <code>harry-1.png</code>, <code>harry-2.png</code> and so on (same for <code>niall</code>, <code>louis</code>, <code>liam</code>, <code>zayn</code>). Extra cut-outs are what "New cut-out" cycles through, e.g. 2011 curls, then 2015 hair, then a shocked face. Click a head to cycle it.</p>
+    <div class="lab-row" id="labRow"></div>
+  </section>
+
+</main>
+<footer class="page wrap">Fan project mockups · placeholder heads drawn in code · sample answers: What Makes You Beautiful (single, Up All Night, 2011), Through the Dark and Something Great (Midnight Memories, 2013), Olivia and Change Your Ticket (Made in the A.M., 2015).</footer>
+
+<script>
+/* ---------------- data ---------------- */
+const MEMBERS = [
+  { id:'harry', name:'Harry', hair:'#4a2f1d', style:'curls' },
+  { id:'niall', name:'Niall', hair:'#e9c35b', style:'quiff' },
+  { id:'louis', name:'Louis', hair:'#7b5434', style:'fringe' },
+  { id:'liam',  name:'Liam',  hair:'#5e4128', style:'short' },
+  { id:'zayn',  name:'Zayn',  hair:'#1c1717', style:'tall' },
+];
+const M = Object.fromEntries(MEMBERS.map(m => [m.id, { ...m, photos: [] }]));
+const TIERS = [
+  { pts:10, name:'Heard It at a Wedding' }, { pts:25, name:'Radio Listener' }, { pts:40, name:'Has the Poster' },
+  { pts:60, name:'Directioner' }, { pts:80, name:'Day-One Directioner' }, { pts:100, name:'Was at Bootcamp' },
+];
+const SAMPLES = [
+  { t:'what makes you beautiful', title:'What Makes You Beautiful', ok:false, why:'their very first single', album:'Up All Night', year:2011 },
+  { t:'through the dark', title:'Through the Dark', ok:true, tier:3, album:'Midnight Memories', year:2013 },
+  { t:'olivia', title:'Olivia', ok:true, tier:2, album:'Made in the A.M.', year:2015 },
+  { t:'change your ticket', title:'Change Your Ticket', ok:true, tier:4, album:'Made in the A.M.', year:2015 },
+  { t:'something great', title:'Something Great', ok:true, tier:5, album:'Midnight Memories', year:2013 },
+];
+
+/* ---------------- placeholder heads (paper cut-outs) ---------------- */
+const HAIR = {
+  curls: c => `<g fill="${c}">${[[24,40,12],[36,27,13],[50,22,14],[64,27,13],[76,40,12],[19,54,9],[81,54,9],[30,36,10],[70,36,10]].map(([x,y,r]) => `<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>`,
+  quiff: c => `<path fill="${c}" d="M17 56 Q14 26 38 20 Q56 2 80 18 Q88 32 83 56 Q74 36 52 38 Q30 36 17 56Z"/>`,
+  fringe: c => `<path fill="${c}" d="M16 58 Q12 22 50 18 Q88 20 84 56 Q82 42 74 38 Q52 52 24 50 Q18 52 16 58Z"/>`,
+  short: c => `<path fill="${c}" d="M18 52 Q18 22 50 20 Q82 22 82 52 Q78 36 50 34 Q22 36 18 52Z"/>`,
+  tall: c => `<path fill="${c}" d="M19 52 Q16 28 30 20 Q36 0 60 2 Q84 8 80 30 Q84 42 81 52 Q72 34 50 34 Q28 34 19 52Z"/>`,
+};
+const STROKE = 'fill="none" stroke="#1d1b18" stroke-width="3.5" stroke-linecap="round"';
+const EXPR = {
+  smile: `<circle cx="39" cy="64" r="4"/><circle cx="61" cy="64" r="4"/><path d="M38 80 Q50 91 62 80" ${STROKE}/>`,
+  grin:  `<path d="M34 66 Q39 59 44 66 M56 66 Q61 59 66 66" ${STROKE}/><path d="M35 77 H65 Q63 93 50 93 Q37 93 35 77Z"/><ellipse cx="50" cy="89" rx="7" ry="4" fill="#ff7aa8"/>`,
+  wink:  `<path d="M34 64 Q39 59 44 64" ${STROKE}/><circle cx="61" cy="64" r="4"/><path d="M39 81 Q53 89 63 77" ${STROKE}/>`,
+  shock: `<circle cx="39" cy="63" r="5.5"/><circle cx="61" cy="63" r="5.5"/><circle cx="41" cy="61" r="1.6" fill="#fff"/><circle cx="63" cy="61" r="1.6" fill="#fff"/><ellipse cx="50" cy="84" rx="6.5" ry="8.5"/>`,
+};
+const EXPRS = Object.keys(EXPR);
+function headSVG(m, expr) {
+  return `<svg viewBox="0 0 100 106" aria-hidden="true">
+    <ellipse cx="50" cy="62" rx="36" ry="42" fill="none" stroke="#9b958a" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <ellipse cx="50" cy="62" rx="32" ry="38" fill="#fffaf0" stroke="#1d1b18" stroke-width="3"/>
+    <ellipse cx="32" cy="77" rx="6" ry="3.5" fill="#ff9db5" opacity=".55"/><ellipse cx="68" cy="77" rx="6" ry="3.5" fill="#ff9db5" opacity=".55"/>
+    ${HAIR[m.style](m.hair)}
+    <g fill="#1d1b18">${EXPR[expr]}</g></svg>`;
+}
+function renderFace(h) {
+  const m = M[h.dataset.face], v = +h.dataset.v || 0, el = h.querySelector('.face');
+  el.innerHTML = m.photos.length
+    ? `<img alt="${m.name}" src="${m.photos[v % m.photos.length]}">`
+    : headSVG(m, EXPRS[v % EXPRS.length]);
+}
+
+/* ---------------- build rigs ---------------- */
+const HEAD = `<div class="head-wrap"><div class="head"><div class="face"></div></div></div>`;
+const RIG = `<div class="rig">${HEAD}<div class="torso"><div class="limb arm l"><div class="limb fore"></div></div><div class="limb arm r"><div class="limb fore"></div></div><div class="limb leg l"><div class="limb shin"></div></div><div class="limb leg r"><div class="limb shin"></div></div></div></div>`;
+document.querySelectorAll('.fig').forEach(f => {
+  f.classList.add('holder', 'mv-' + f.dataset.move);
+  f.dataset.face = f.dataset.m; f.dataset.v = 0;
+  f.innerHTML = RIG + (f.hasAttribute('data-tag') ? `<div class="tag">${M[f.dataset.m].name}</div>` : '');
+  f.addEventListener('click', () => retrigger(f.querySelector('.head'), 'spin', 1300));
+});
+document.querySelectorAll('.mini').forEach(h => { h.classList.add('holder'); h.dataset.v = 0; h.innerHTML = HEAD; });
+const labRow = document.getElementById('labRow');
+MEMBERS.forEach(m => {
+  const c = document.createElement('div'); c.className = 'lab-card';
+  c.innerHTML = `<div class="holder" data-face="${m.id}" data-v="0">${HEAD}</div><b>${m.name}</b><small data-status="${m.id}">placeholder</small>`;
+  c.addEventListener('click', () => { const h = c.querySelector('.holder'); flip(h, () => h.dataset.v = +h.dataset.v + 1); });
+  labRow.appendChild(c);
+});
+const renderAll = () => document.querySelectorAll('.holder').forEach(renderFace);
+renderAll();
+
+/* look for real photo cut-outs in ../public/heads/ */
+const probe = src => new Promise(r => { const i = new Image(); i.onload = () => r(src); i.onerror = () => r(null); i.src = src; });
+(async () => {
+  for (const m of MEMBERS) {
+    const files = [`${m.id}.png`, ...[1, 2, 3, 4, 5, 6].map(n => `${m.id}-${n}.png`)];
+    M[m.id].photos = (await Promise.all(files.map(f => probe('../public/heads/' + f)))).filter(Boolean);
+    const n = M[m.id].photos.length;
+    document.querySelector(`[data-status="${m.id}"]`).textContent = n ? `${n} photo cut-out${n > 1 ? 's' : ''}` : 'placeholder';
+  }
+  renderAll();
+})();
+
+/* ---------------- stage scaling ---------------- */
+const ro = new ResizeObserver(es => es.forEach(e => e.target.style.setProperty('--s', e.contentRect.width / 760)));
+document.querySelectorAll('.stage-wrap').forEach(w => ro.observe(w));
+
+/* ---------------- helpers ---------------- */
+const $ = (st, q) => st.querySelector(q);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const figsOf = st => [...st.querySelectorAll('.fig')];
+function retrigger(el, cls, ms) {
+  el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls);
+  clearTimeout(el['_t' + cls]); el['_t' + cls] = setTimeout(() => el.classList.remove(cls), ms);
+}
+function posIn(st, el) {
+  const s = st.parentElement.clientWidth / 760, a = st.getBoundingClientRect(), b = el.getBoundingClientRect();
+  return { x: (b.left - a.left + b.width / 2) / s, y: (b.top - a.top + b.height / 2) / s };
+}
+function fx(st, cls, html, x, y, ms = 1000) {
+  const d = document.createElement('div'); d.className = cls; d.innerHTML = html;
+  d.style.left = x + 'px'; d.style.top = y + 'px'; st.appendChild(d); setTimeout(() => d.remove(), ms); return d;
+}
+function flip(h, change) {
+  const head = h.querySelector('.head'); head.classList.add('flip');
+  setTimeout(() => { change(); renderFace(h); head.classList.remove('flip'); }, 170);
+}
+function derange(a) { let b; do { b = a.slice().sort(() => Math.random() - .5); } while (b.some((x, i) => x === a[i])); return b; }
+const emit = (st, type, fig) => st.dispatchEvent(new CustomEvent('gag', { detail: { type, fig } }));
+function sparkle(st, x, y, n = 6) {
+  const cols = ['#fff200', '#ff6ad5', '#38d9ff', '#fff', '#3bff6e'];
+  for (let i = 0; i < n; i++) {
+    const s = fx(st, 'spark', pick(['✦', '✧', '★', '♥']), x + (Math.random() - .5) * 50, y + (Math.random() - .5) * 40, 900);
+    s.style.color = pick(cols); s.style.animationDelay = (i * 40) + 'ms';
+  }
+}
+
+/* ---------------- gags ---------------- */
+const GAGS = {
+  spin(st) { const f = pick(figsOf(st)); retrigger(f.querySelector('.head'), 'spin', 1300); emit(st, 'spin', f); },
+  big(st) { const f = pick(figsOf(st)); retrigger(f.querySelector('.head'), 'big', 1900); emit(st, 'big', f); },
+  cutout(st) {
+    st.querySelectorAll('.holder').forEach((h, i) => setTimeout(() => flip(h, () => h.dataset.v = +h.dataset.v + 1), i * 70));
+    emit(st, 'cutout');
+  },
+  swap(st) {
+    if (st._swapped) return; st._swapped = true;
+    const fs = figsOf(st), order = derange(fs.map(f => f.dataset.face));
+    fs.forEach((f, i) => flip(f, () => f.dataset.face = order[i]));
+    emit(st, 'swap');
+    setTimeout(() => { fs.forEach(f => flip(f, () => f.dataset.face = f.dataset.m)); st._swapped = false; }, 2600);
+  },
+};
+const stages = [...document.querySelectorAll('.screen')];
+document.querySelectorAll('[data-gag]').forEach(b => b.addEventListener('click', () => stages.forEach(st => GAGS[b.dataset.gag](st))));
+const freezeBtn = document.getElementById('freeze');
+freezeBtn.addEventListener('click', () => {
+  const on = document.body.classList.toggle('frozen');
+  freezeBtn.textContent = on ? '▶ Resume dancing' : '⏸ Freeze dancing';
+});
+const chaos = document.getElementById('chaos');
+setInterval(() => { if (chaos.checked && !document.hidden) pick([GAGS.spin, GAGS.spin, GAGS.swap, GAGS.cutout, GAGS.big])(pick(stages)); }, 2200);
+
+/* ---------------- demo loop: type a sample answer, reveal, repeat ---------------- */
+function makeTimer(st, total, onTick) {
+  const fill = $(st, '.timer-fill'); let t0 = 0, running = false;
+  function tick() {
+    if (!running) return;
+    const left = Math.max(0, total - (performance.now() - t0) / 1000);
+    if (fill) fill.style.transform = `scaleX(${left / total})`;
+    onTick && onTick(left);
+    if (left > 0) requestAnimationFrame(tick);
+  }
+  return { start() { t0 = performance.now(); running = true; tick(); }, stop() { running = false; } };
+}
+function setScore(st, n) { st.querySelectorAll('.score').forEach(e => e.textContent = st.dataset.pad ? String(n).padStart(3, '0') : n); }
+function demo(st, h) {
+  const typed = $(st, '.typed'), timer = makeTimer(st, 20, h.tick);
+  let i = 0, score = 0;
+  (async () => {
+    await wait(h.offset || 0);
+    for (;;) {
+      const k = i % SAMPLES.length, s = SAMPLES[k];
+      if (k === 0) { score = 0; h.newRound && h.newRound(); }
+      h.reset && h.reset(s); setScore(st, score); typed.textContent = ''; timer.start();
+      await wait(1000);
+      for (const ch of s.t) { typed.textContent += ch; await wait(50 + Math.random() * 80); }
+      await wait(500); timer.stop();
+      if (s.ok) score += TIERS[s.tier].pts;
+      await h.reveal(s);
+      setScore(st, score);
+      await wait(3000);
+      i++;
+    }
+  })();
+}
+
+/* A: Flash portal */
+(() => {
+  const st = document.getElementById('stA'), burst = $(st, '.fl-burst');
+  let n = 14, pts = [];
+  for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n - Math.PI / 2, r = i % 2 ? 37 : 50; pts.push(`${(50 + r * Math.cos(a)).toFixed(1)}% ${(50 + r * Math.sin(a)).toFixed(1)}%`); }
+  document.documentElement.style.setProperty('--star', `polygon(${pts.join(',')})`);
+  demo(st, {
+    offset: 0,
+    reset() { burst.classList.remove('show', 'bad'); },
+    reveal(s) {
+      burst.classList.toggle('bad', !s.ok);
+      $(burst, '.t').textContent = s.ok ? TIERS[s.tier].name + '!' : 'Nope!';
+      $(burst, '.p').textContent = s.ok ? '+' + TIERS[s.tier].pts : 'that was a single';
+      void burst.offsetWidth; burst.classList.add('show');
+      if (s.ok) figsOf(st).forEach((f, i) => setTimeout(() => retrigger(f, 'jump', 700), i * 60));
+      else retrigger($(st, '.fig.host'), 'flop', 1550);
+    },
+  });
+  st.addEventListener('gag', e => {
+    if (e.detail.type === 'spin' || e.detail.type === 'big') {
+      const p = posIn(st, e.detail.fig.querySelector('.head-wrap'));
+      fx(st, 'fx-boing', e.detail.type === 'spin' ? 'BOING!' : 'WHOA!', p.x, p.y - 20, 900);
+    }
+  });
+})();
+
+/* B: Fan shrine */
+(() => {
+  const st = document.getElementById('stB'), res = $(st, '.sh-result'), count = $(st, '.sh-count');
+  let visitors = 1963;
+  demo(st, {
+    offset: 1500,
+    reset() { res.innerHTML = '&nbsp;'; },
+    reveal(s) {
+      res.innerHTML = s.ok ? `~*OMG!! <span class="rb">${TIERS[s.tier].name}</span>!!*~ +${TIERS[s.tier].pts}` : `~*no way!! dat was a single*~ :(`;
+      retrigger(res, 'on', 2200);
+      count.textContent = String(++visitors).padStart(7, '0');
+      if (s.ok) { const p = posIn(st, res); sparkle(st, p.x, p.y, 10); }
+    },
+  });
+  st.addEventListener('gag', e => {
+    if (e.detail.type === 'swap' || e.detail.type === 'spin') {
+      (e.detail.fig ? [e.detail.fig] : figsOf(st)).forEach(f => { const p = posIn(st, f.querySelector('.head-wrap')); sparkle(st, p.x, p.y, 5); });
+    }
+  });
+  let last = 0;
+  st.parentElement.addEventListener('mousemove', ev => {
+    const now = performance.now(); if (now - last < 45) return; last = now;
+    const s = st.parentElement.clientWidth / 760, r = st.getBoundingClientRect();
+    sparkle(st, (ev.clientX - r.left) / s, (ev.clientY - r.top) / s, 1);
+  });
+})();
+
+/* C: .exe */
+(() => {
+  const st = document.getElementById('stC'), log = $(st, '.xp-log'), win = $(st, '.xp-win'), err = $(st, '.xp-err'), typed = $(st, '.typed');
+  const add = (cls, html) => {
+    const p = document.createElement('p'); p.className = cls;
+    p.innerHTML = cls === 'sys' ? html : `<b>${cls === 'bot' ? '1D Quiz Bot says:' : 'you say:'}</b><span>${html}</span>`;
+    log.appendChild(p); while (log.children.length > 7) log.firstChild.remove();
+  };
+  demo(st, {
+    offset: 3000,
+    newRound() { log.innerHTML = ''; add('bot', 'question 2 of 5 ✿ name a 1D song that was NEVER a single'); },
+    async reveal(s) {
+      add('me', s.t); typed.textContent = '';
+      await wait(700);
+      if (!s.ok) { add('bot', `lol that was ${s.why} 🙄`); add('sys', '1D Quiz Bot has just sent you a nudge!'); retrigger(win, 'nudge', 700); }
+      else add('bot', `ooh rare!! 💎 <b style="display:inline;color:#7b1fa2;font-size:13px;font-weight:700">${TIERS[s.tier].name}</b> +${TIERS[s.tier].pts}<br><small>(${s.album}, ${s.year})</small>`);
+    },
+  });
+  st.addEventListener('gag', e => {
+    if (e.detail.type !== 'spin') return;
+    err.style.left = (190 + Math.random() * 140) + 'px'; err.style.top = (90 + Math.random() * 120) + 'px';
+    retrigger(err, 'show', 2300);
+  });
+})();
+
+/* D: countdown */
+(() => {
+  const st = document.getElementById('stD'), lower = $(st, '.tv-lower'), credit = $(st, '.tv-credit'), chart = $(st, '.tv-chart'), time = $(st, '.tv-time');
+  demo(st, {
+    offset: 4500,
+    tick(left) { time.textContent = '0:00:' + String(Math.ceil(left)).padStart(2, '0'); },
+    reset() { lower.classList.remove('out'); credit.classList.remove('show'); chart.classList.remove('show', 'bad'); },
+    reveal(s) {
+      lower.classList.add('out');
+      $(credit, '.tv-song').textContent = `“${s.title}”`;
+      $(credit, '.tv-album').textContent = `${s.album} · ${s.year}` + (s.ok ? '' : ' · it was a single!');
+      chart.classList.toggle('bad', !s.ok);
+      $(chart, 'small').textContent = s.ok ? 'DEBUTS AT' : 'DID NOT CHART';
+      $(chart, 'b').textContent = s.ok ? '#' + (6 - s.tier) : '✕';
+      $(chart, 'span').textContent = s.ok ? '+' + TIERS[s.tier].pts : '+0';
+      credit.classList.add('show'); void chart.offsetWidth; chart.classList.add('show');
+    },
+  });
+  st.addEventListener('gag', e => { if (e.detail.type === 'swap') retrigger($(st, '.tv-flash'), 'go', 450); });
+})();
+</script>
+</body>
+</html>

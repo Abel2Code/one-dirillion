@@ -1,0 +1,967 @@
+{
+ "quiz": 2,
+ "date": "2026-12-10",
+ "questions": [
+  {
+   "host": "niall",
+   "prompt": "name a country where 1D played a concert",
+   "pool": "own",
+   "dict": "countries",
+   "why": "no 1D concert there :(",
+   "nope": {
+    "Paraguay": "that show got cancelled :( (2014)",
+    "Dubai": "that's the city!! which country is it in?"
+   },
+   "answers": [
+    {
+     "a": "United Kingdom",
+     "pts": 10,
+     "aka": [
+      "uk",
+      "britain",
+      "great britain",
+      "gb"
+     ],
+     "credit": "London, Manchester, Belfast +16 more"
+    },
+    {
+     "a": "United States",
+     "pts": 10,
+     "aka": [
+      "usa",
+      "us",
+      "america",
+      "united states of america"
+     ],
+     "credit": "East Rutherford, Los Angeles, Detroit +56 more"
+    },
+    {
+     "a": "England",
+     "pts": 25,
+     "credit": "London, Manchester, Birmingham +12 more"
+    },
+    {
+     "a": "Ireland",
+     "pts": 25,
+     "aka": [
+      "republic of ireland",
+      "eire"
+     ],
+     "credit": "Dublin"
+    },
+    {
+     "a": "Canada",
+     "pts": 25,
+     "credit": "Toronto, Montreal, Vancouver +3 more"
+    },
+    {
+     "a": "Australia",
+     "pts": 25,
+     "credit": "Melbourne, Sydney, Brisbane +2 more"
+    },
+    {
+     "a": "Scotland",
+     "pts": 40,
+     "credit": "Glasgow, Edinburgh"
+    },
+    {
+     "a": "Mexico",
+     "pts": 40,
+     "credit": "Mexico City"
+    },
+    {
+     "a": "France",
+     "pts": 40,
+     "credit": "Saint-Denis, Paris, Metz"
+    },
+    {
+     "a": "Germany",
+     "pts": 40,
+     "credit": "Oberhausen, Berlin, Hamburg +2 more"
+    },
+    {
+     "a": "Italy",
+     "pts": 40,
+     "credit": "Milan, Verona, Turin"
+    },
+    {
+     "a": "Spain",
+     "pts": 40,
+     "credit": "Madrid, Badalona, Barcelona"
+    },
+    {
+     "a": "Japan",
+     "pts": 40,
+     "credit": "Saitama, Chiba, Osaka"
+    },
+    {
+     "a": "Brazil",
+     "pts": 40,
+     "credit": "São Paulo, Rio de Janeiro"
+    },
+    {
+     "a": "Netherlands",
+     "pts": 40,
+     "aka": [
+      "holland",
+      "the netherlands"
+     ],
+     "credit": "Amsterdam"
+    },
+    {
+     "a": "Sweden",
+     "pts": 40,
+     "credit": "Stockholm, Gothenburg"
+    },
+    {
+     "a": "Wales",
+     "pts": 60,
+     "credit": "Cardiff"
+    },
+    {
+     "a": "Northern Ireland",
+     "pts": 60,
+     "credit": "Belfast"
+    },
+    {
+     "a": "New Zealand",
+     "pts": 60,
+     "credit": "Auckland, Henderson, Wellington +1 more"
+    },
+    {
+     "a": "Denmark",
+     "pts": 60,
+     "credit": "Copenhagen, Herning, Horsens"
+    },
+    {
+     "a": "Norway",
+     "pts": 60,
+     "credit": "Bærum, Oslo"
+    },
+    {
+     "a": "Belgium",
+     "pts": 60,
+     "credit": "Antwerp, Brussels"
+    },
+    {
+     "a": "Portugal",
+     "pts": 60,
+     "credit": "Lisbon, Porto"
+    },
+    {
+     "a": "Switzerland",
+     "pts": 60,
+     "credit": "Zürich, Bern"
+    },
+    {
+     "a": "Argentina",
+     "pts": 60,
+     "credit": "Buenos Aires"
+    },
+    {
+     "a": "Chile",
+     "pts": 60,
+     "credit": "Santiago"
+    },
+    {
+     "a": "Austria",
+     "pts": 60,
+     "credit": "Vienna"
+    },
+    {
+     "a": "Finland",
+     "pts": 80,
+     "credit": "Helsinki"
+    },
+    {
+     "a": "South Africa",
+     "pts": 80,
+     "credit": "Johannesburg, Cape Town"
+    },
+    {
+     "a": "United Arab Emirates",
+     "pts": 80,
+     "aka": [
+      "uae",
+      "emirates"
+     ],
+     "credit": "Dubai"
+    },
+    {
+     "a": "Singapore",
+     "pts": 80,
+     "credit": "Singapore"
+    },
+    {
+     "a": "Hong Kong",
+     "pts": 80,
+     "credit": "Hong Kong (technically a territory!)"
+    },
+    {
+     "a": "Colombia",
+     "pts": 80,
+     "credit": "Bogotá"
+    },
+    {
+     "a": "Peru",
+     "pts": 80,
+     "credit": "Lima"
+    },
+    {
+     "a": "Uruguay",
+     "pts": 100,
+     "credit": "Montevideo"
+    },
+    {
+     "a": "Thailand",
+     "pts": 100,
+     "credit": "Bangkok"
+    },
+    {
+     "a": "Philippines",
+     "pts": 100,
+     "aka": [
+      "the philippines"
+     ],
+     "credit": "Manila"
+    },
+    {
+     "a": "Indonesia",
+     "pts": 100,
+     "credit": "Jakarta"
+    }
+   ],
+   "decoys": [
+    "Paraguay",
+    "Russia",
+    "China",
+    "India",
+    "South Korea",
+    "Poland",
+    "Greece",
+    "Turkey",
+    "Egypt",
+    "Nigeria",
+    "Israel",
+    "Iceland",
+    "Malaysia",
+    "Puerto Rico",
+    "Venezuela",
+    "Dubai"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a judge, host or contestant from the boys' X Factor year (2010)",
+   "pool": "own",
+   "dict": "people",
+   "why": "not on the 2010 series!!",
+   "nope": {
+    "One Direction": "that's them!! someone ELSE",
+    "Olly Murs": "Olly was the year BEFORE (2009)!!",
+    "Little Mix": "Little Mix won the year AFTER (2011)!!",
+    "Leona Lewis": "she won back in 2006!!",
+    "JLS": "JLS were 2008!!",
+    "Alexandra Burke": "she won in 2008!!",
+    "James Arthur": "he won in 2012!!",
+    "Gary Barlow": "he judged from 2011!!",
+    "Tulisa": "she judged from 2011!!",
+    "Caroline Flack": "she hosted The Xtra Factor from 2011!!",
+    "Harry Styles": "that's one of the boys!! someone ELSE",
+    "Niall Horan": "that's one of the boys!! someone ELSE",
+    "Louis Tomlinson": "that's one of the boys!! someone ELSE",
+    "Liam Payne": "that's one of the boys!! someone ELSE",
+    "Zayn Malik": "that's one of the boys!! someone ELSE",
+    "Harry": "that's one of the boys!! someone ELSE",
+    "Niall": "that's one of the boys!! someone ELSE",
+    "Louis": "that's one of the boys!! someone ELSE",
+    "Liam": "that's one of the boys!! someone ELSE",
+    "Zayn": "that's one of the boys!! someone ELSE"
+   },
+   "answers": [
+    {
+     "a": "Simon Cowell",
+     "pts": 10,
+     "aka": [
+      "simon"
+     ],
+     "credit": "judge, and their mentor"
+    },
+    {
+     "a": "Cheryl Cole",
+     "pts": 25,
+     "aka": [
+      "cheryl",
+      "cheryl tweedy"
+     ],
+     "credit": "judge (mentored the Girls)"
+    },
+    {
+     "a": "Louis Walsh",
+     "pts": 25,
+     "credit": "judge (mentored the Over 28s)"
+    },
+    {
+     "a": "Cher Lloyd",
+     "pts": 25,
+     "credit": "finalist · 4th"
+    },
+    {
+     "a": "Dannii Minogue",
+     "pts": 40,
+     "aka": [
+      "dannii",
+      "danni minogue"
+     ],
+     "credit": "judge (mentored the Boys)"
+    },
+    {
+     "a": "Matt Cardle",
+     "pts": 40,
+     "credit": "finalist · the winner!!"
+    },
+    {
+     "a": "Dermot O'Leary",
+     "pts": 40,
+     "credit": "presenter"
+    },
+    {
+     "a": "Rebecca Ferguson",
+     "pts": 40,
+     "credit": "finalist · runner-up"
+    },
+    {
+     "a": "Katy Perry",
+     "pts": 40,
+     "credit": "guest judge, Dublin auditions"
+    },
+    {
+     "a": "Nicole Scherzinger",
+     "pts": 40,
+     "credit": "guest judge, Manchester auditions and bootcamp"
+    },
+    {
+     "a": "Mary Byrne",
+     "pts": 60,
+     "credit": "finalist · 5th"
+    },
+    {
+     "a": "Wagner",
+     "pts": 60,
+     "credit": "finalist · 6th"
+    },
+    {
+     "a": "Konnie Huq",
+     "pts": 60,
+     "credit": "presenter of The Xtra Factor"
+    },
+    {
+     "a": "Geri Halliwell",
+     "pts": 60,
+     "credit": "guest judge, Glasgow auditions"
+    },
+    {
+     "a": "Pixie Lott",
+     "pts": 60,
+     "credit": "guest judge, Cardiff auditions"
+    },
+    {
+     "a": "Natalie Imbruglia",
+     "pts": 60,
+     "credit": "guest judge in Birmingham... AND the voice of “Torn”!!"
+    },
+    {
+     "a": "Katie Waissel",
+     "pts": 80,
+     "credit": "finalist · 7th"
+    },
+    {
+     "a": "Belle Amie",
+     "pts": 80,
+     "credit": "finalist · 11th (the girl group made at bootcamp, same day as 1D!)"
+    },
+    {
+     "a": "Aiden Grimshaw",
+     "pts": 80,
+     "credit": "finalist · 9th"
+    },
+    {
+     "a": "Paije Richardson",
+     "pts": 80,
+     "credit": "finalist · 8th"
+    },
+    {
+     "a": "Treyc Cohen",
+     "pts": 80,
+     "credit": "finalist · 10th"
+    },
+    {
+     "a": "John Adeleye",
+     "pts": 100,
+     "credit": "finalist · 12th"
+    },
+    {
+     "a": "Diva Fever",
+     "pts": 100,
+     "credit": "finalist · 13th"
+    },
+    {
+     "a": "Storm Lee",
+     "pts": 100,
+     "credit": "finalist · 14th"
+    },
+    {
+     "a": "F.Y.D.",
+     "pts": 100,
+     "aka": [
+      "fyd"
+     ],
+     "credit": "finalist · 15th"
+    },
+    {
+     "a": "Nicolo Festa",
+     "pts": 100,
+     "credit": "finalist · 16th"
+    }
+   ],
+   "decoys": [
+    "One Direction",
+    "Olly Murs",
+    "Little Mix",
+    "Leona Lewis",
+    "JLS",
+    "Alexandra Burke",
+    "James Arthur",
+    "Gary Barlow",
+    "Tulisa",
+    "Caroline Flack",
+    "Harry Styles",
+    "Niall Horan",
+    "Louis Tomlinson",
+    "Liam Payne",
+    "Zayn Malik",
+    "Harry",
+    "Niall",
+    "Louis",
+    "Liam",
+    "Zayn"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a famous person one of the boys has dated",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a confirmed 1D relationship!!",
+   "nope": {
+    "Eleanor Calder": "true!! but only famous-in-their-own-right people count here",
+    "Danielle Peazer": "true!! but only famous-in-their-own-right people count here",
+    "Sophia Smith": "true!! but only famous-in-their-own-right people count here",
+    "Kate Cassidy": "true!! but only famous-in-their-own-right people count here",
+    "Amelia Woolley": "true!! but only famous-in-their-own-right people count here",
+    "Briana Jungwirth": "true!! but only famous-in-their-own-right people count here"
+   },
+   "answers": [
+    {
+     "a": "Taylor Swift",
+     "pts": 10,
+     "aka": [
+      "taylor",
+      "tswift"
+     ],
+     "credit": "Harry · 2012"
+    },
+    {
+     "a": "Gigi Hadid",
+     "pts": 25,
+     "aka": [
+      "gigi"
+     ],
+     "credit": "Zayn · 2015–2021"
+    },
+    {
+     "a": "Perrie Edwards",
+     "pts": 25,
+     "aka": [
+      "perrie"
+     ],
+     "credit": "Zayn · 2011–2015"
+    },
+    {
+     "a": "Kendall Jenner",
+     "pts": 40,
+     "aka": [
+      "kendall"
+     ],
+     "credit": "Harry"
+    },
+    {
+     "a": "Olivia Wilde",
+     "pts": 40,
+     "credit": "Harry · 2021–2022"
+    },
+    {
+     "a": "Cheryl",
+     "pts": 40,
+     "aka": [
+      "cheryl cole",
+      "cheryl tweedy"
+     ],
+     "credit": "Liam · 2016–2018"
+    },
+    {
+     "a": "Zoë Kravitz",
+     "pts": 40,
+     "aka": [
+      "zoe"
+     ],
+     "credit": "Harry · since 2025"
+    },
+    {
+     "a": "Hailee Steinfeld",
+     "pts": 60,
+     "aka": [
+      "hailee"
+     ],
+     "credit": "Niall · 2017–2018"
+    },
+    {
+     "a": "Caroline Flack",
+     "pts": 60,
+     "credit": "Harry · 2011–2012"
+    },
+    {
+     "a": "Camille Rowe",
+     "pts": 80,
+     "credit": "Harry · 2017–2018"
+    },
+    {
+     "a": "Taylor Russell",
+     "pts": 80,
+     "credit": "Harry · 2023–2024"
+    },
+    {
+     "a": "Danielle Campbell",
+     "pts": 80,
+     "credit": "Louis · 2015–2016"
+    },
+    {
+     "a": "Maya Henry",
+     "pts": 80,
+     "credit": "Liam · 2019–2022"
+    },
+    {
+     "a": "Zara McDermott",
+     "pts": 80,
+     "credit": "Louis · since 2025"
+    },
+    {
+     "a": "Rebecca Ferguson",
+     "pts": 100,
+     "credit": "Zayn · she was the 2010 X Factor runner-up!!"
+    }
+   ],
+   "decoys": [
+    "Eleanor Calder",
+    "Danielle Peazer",
+    "Sophia Smith",
+    "Kate Cassidy",
+    "Amelia Woolley",
+    "Briana Jungwirth"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a song from Midnight Memories or Four",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Story of My Life",
+     "pts": 10
+    },
+    {
+     "a": "Best Song Ever",
+     "pts": 25
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 25
+    },
+    {
+     "a": "18",
+     "pts": 40
+    },
+    {
+     "a": "Diana",
+     "pts": 40
+    },
+    {
+     "a": "Fireproof",
+     "pts": 40
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 40
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 40
+    },
+    {
+     "a": "You & I",
+     "pts": 40
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60
+    },
+    {
+     "a": "Clouds",
+     "pts": 60
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 60
+    },
+    {
+     "a": "Girl Almighty",
+     "pts": 60
+    },
+    {
+     "a": "Happily",
+     "pts": 60
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "No Control",
+     "pts": 60
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60
+    },
+    {
+     "a": "Right Now",
+     "pts": 60
+    },
+    {
+     "a": "Something Great",
+     "pts": 60
+    },
+    {
+     "a": "Spaces",
+     "pts": 60
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 60
+    },
+    {
+     "a": "Strong",
+     "pts": 60
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 60
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 80
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 100
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 100
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a Harry Styles solo song",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's {artist}, not Harry!!",
+   "answers": [
+    {
+     "a": "As It Was",
+     "pts": 10,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Sign of the Times",
+     "pts": 25,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Watermelon Sugar",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Adore You",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "American Girls",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Falling",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Golden",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Late Night Talking",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Lights Up",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Music for a Sushi Restaurant",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Sweet Creature",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Coming Up Roses",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Dance No More",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Fine Line",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Treat People with Kindness",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Two Ghosts",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Are You Listening Yet?",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Canyon Moon",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Carla's Song",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Carolina",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Cherry",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Cinema",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daylight",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Ever Since New York",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "From the Dining Table",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Keep Driving",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Little Freak",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Love of My Life",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Meet Me in the Hallway",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Only Angel",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Pop",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "She",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Taste Back",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "The Waiting Game",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Woman",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 100,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Paint by Numbers",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Ready, Steady, Go!",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Season 2 Weight Loss",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Sunflower, Vol. 6",
+     "pts": 100,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "To Be So Lonely",
+     "pts": 100,
+     "credit": "Harry Styles · Fine Line (2019)"
+    }
+   ]
+  }
+ ]
+}
