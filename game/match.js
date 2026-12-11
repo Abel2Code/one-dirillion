@@ -55,14 +55,17 @@
       for (const d of q.decoys || []) entries.push(entry(d, { right: false }));
     } else {
       const ans = q.answers;
-      const isAnswer = (s, solo) => ans.find(a => a.a === s.title && (!solo || !a.credit || a.credit.startsWith(s.artist + ' ·')));
+      /* an answer names its song by title, plus `by` ('1D' or the solo artist) when the title isn't unique */
+      const isAnswer = (s, artist) => ans.find(a => a.a === s.title &&
+        (a.by ? a.by === artist : artist === '1D' || !a.credit || a.credit.startsWith(artist + ' ·')));
+      const both = q.pool === 'all';   // 1D and solo songs alike
       for (const s of catalog.songs) {
-        const a = q.pool === 'songs' && isAnswer(s, false);
+        const a = (q.pool === 'songs' || both) && isAnswer(s, '1D');
         entries.push(entry(s.title, { aka: s.aka, kind: '1d', album: s.album, year: s.year, single: s.single, right: !!a, pts: a ? a.pts : 0, credit: a && a.credit }));
       }
       for (const s of catalog.solo) {
-        const a = q.pool === 'solo' && isAnswer(s, true);
-        entries.push(entry(s.title, { aka: s.aka, kind: 'solo', artist: s.artist, album: s.album, year: s.year, single: s.single, right: !!a, pts: a ? a.pts : 0, credit: a && a.credit }));
+        const a = (q.pool === 'solo' || both) && isAnswer(s, s.artist);
+        entries.push(entry(s.title, { aka: s.aka, kind: 'solo', artist: s.artist, album: s.album, year: s.year, released: s.released, single: s.single, right: !!a, pts: a ? a.pts : 0, credit: a && a.credit }));
       }
     }
     /* the question's suggestion dictionary (cities, people, other songs...): wrong, but suggestable and recognisable,
@@ -96,7 +99,7 @@
         if (k === t) { offer(e, 0); continue; }
         if (k.includes(' ') && sortedWords(k) === ts) { offer(e, 0.5); continue; }
         const kc = compact(k), max = allowed(kc.length);
-        if (!max || (kc.length < 8 && kc[0] !== tc[0])) continue;   // short names: a typo can't be in the first letter (banana ≠ Na Na Na)
+        if (!max || tc.length < 4 || (kc.length < 8 && kc[0] !== tc[0])) continue;   // short names: a typo can't be in the first letter (banana ≠ Na Na Na), and a 3-letter guess must be exact (lol ≠ Loml)
         const d = distance(tc, kc, max);
         if (d <= max) offer(e, d);
       }
@@ -129,14 +132,17 @@
 
   function fill(tpl, e) {
     return tpl.replace(/\{(\w+)\}/g, (m, k) =>
-      k === 'album' ? e.album : k === 'single' ? (e.single || '') : k === 'words' ? words(e.title)
+      k === 'album' ? e.album : k === 'year' ? (e.released || e.year) : k === 'single' ? (e.single || '') : k === 'words' ? words(e.title)
         : k === 'first' ? e.title[0].toUpperCase() : k === 'artist' ? (e.artist || 'One Direction') : m);
   }
   const DICT_LINE = 'hmm... not on our list :(';
   function wrongLine(q, e) {
     const nk = q.nope && Object.keys(q.nope).find(k => k === e.title || e.keys.includes(norm(k)));
     if (nk) return q.nope[nk];
-    if (e.kind === 'dict') return e.by ? `that's ${e.by}, not ${q.pool === 'solo' ? 'one of the boys' : '1D'}!!` : DICT_LINE;
+    if (e.kind === 'dict') {
+      if (q.dictLine) return q.dictLine.replace('{by}', e.by || '').replace('{title}', e.title);   // e.g. "that's {by}, not Taylor!!"
+      return e.by ? `that's ${e.by}, not ${q.pool === 'solo' ? 'one of the boys' : q.pool === 'all' ? '1D or the boys' : '1D'}!!` : DICT_LINE;
+    }
     if (q.pool === 'songs' && e.kind === 'solo') return `that's a ${firstName(e.artist)} solo song!! we need 1D`;
     if (q.pool === 'solo' && e.kind === '1d') return "that's a One Direction song!! we need a solo one";
     return /\{\w+\}/.test(q.why) && q.pool === 'own' ? q.why.replace(/\{\w+\}/g, '') : fill(q.why, e);
@@ -185,7 +191,7 @@
      - the start of a title, at least 3 letters and a third of it ("lond" → London, "taylor" → Taylor Swift)
      - the whole title inside a longer guess ("thats what makes you beautiful")
      - extra words in front of the start of a title ("thats what makes you beau")
-     - a whole later word of 4+ letters ("swift" → Taylor Swift, "beautiful")
+     - a whole later word of 5+ letters that doesn't start other titles ("swift" → Taylor Swift, "beautiful")
      - every word started, 6+ letters in all ("makes beauti")
      - a close typo (the same rules as a time-out), or a typo in the start of a long title
      Ties go to the title closest in length, then alphabetical, never to the right answer, so it gives nothing away. */
@@ -206,7 +212,7 @@
       if (k.startsWith(t) && starts.size === 1 && tc.length >= 3 && tc.length * 3 >= kc.length) { offer(e, 1, 'start'); continue; }
       if (kw.length >= 2 && kc.length >= 8 && tw.length > kw.length && tw.length - kw.length <= 2 && (' ' + t + ' ').includes(' ' + k + ' ')) { offer(e, 1.5, 'within'); continue; }
       if (tw.length > 2 && [1, 2].some(j => { const r = tw.slice(j); return r.length >= 2 && compact(r.join(' ')).length * 3 >= kc.length && k.startsWith(r.join(' ')) && k !== r.join(' '); })) { offer(e, 1.6, 'within'); continue; }
-      if (tc.length >= 5 && tw.length === 1 && kw.length > 1 && kw.slice(1).includes(t) && tc.length * 3 >= kc.length) { offer(e, 2, 'word'); continue; }
+      if (tc.length >= 5 && tw.length === 1 && starts.size <= 1 && kw.length > 1 && kw.slice(1).includes(t) && tc.length * 3 >= kc.length) { offer(e, 2, 'word'); continue; }
       if (tw.length > 1 && tc.length >= 6 && tw.every(w => kw.some(x => x.startsWith(w))) && compact(tw.join('')).length * 2 >= kc.length) { offer(e, 3, 'words'); continue; }
       const max = allowed(kc.length);
       if (max && (kc.length >= 8 || kc[0] === tc[0])) { const d = distance(tc, kc, max); if (d <= max) { offer(e, 4 + d / 10, 'typo'); continue; } }

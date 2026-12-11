@@ -1,0 +1,1233 @@
+{
+ "quiz": 16,
+ "date": "2026-12-24",
+ "questions": [
+  {
+   "host": "louis",
+   "prompt": "name a Louis Tomlinson solo song (happy birthday Louis!!)",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's not a Louis song!!",
+   "answers": [
+    {
+     "a": "Back to You",
+     "pts": 10,
+     "credit": "Louis Tomlinson · single (2017) · with Bebe Rexha and Digital Farm Animals"
+    },
+    {
+     "a": "Two of Us",
+     "pts": 25,
+     "credit": "Louis Tomlinson · Walls (2019)"
+    },
+    {
+     "a": "Just Hold On",
+     "pts": 25,
+     "credit": "Louis Tomlinson · Walls (2016) · with Steve Aoki"
+    },
+    {
+     "a": "Miss You",
+     "pts": 25,
+     "credit": "Louis Tomlinson · Walls (2017)"
+    },
+    {
+     "a": "Kill My Mind",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2019)"
+    },
+    {
+     "a": "We Made It",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2019)"
+    },
+    {
+     "a": "Walls",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Bigger Than Me",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Lucky Again",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Out of My System",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Silver Tongues",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Lemonade",
+     "pts": 40,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Don't Let It Break Your Heart",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Too Young",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Habit",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Always You",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Fearless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Perfect Now",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Defenceless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Only the Brave",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Written All Over Your Face",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Face the Music",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Palaces",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Imposter",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "The Greatest",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Chicago",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Common People",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Angels Fly",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Saturdays",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "She Is Beauty We Are World Class",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "All This Time",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "That's the Way Love Goes",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "On Fire",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Sunflowers",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lazy",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Last Night",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Broken Bones",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Dark to Light",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Sanity",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Jump the Gun",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lucid",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Just Like You",
+     "pts": 80,
+     "credit": "Louis Tomlinson · single (2017)"
+    },
+    {
+     "a": "Headline",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Holding On to Heartache",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Paradise",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Change",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "High in California",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a 1D song that starts with a letter in L·O·U·I·S",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in LOUIS!!",
+   "answers": [
+    {
+     "a": "Little Things",
+     "pts": 10
+    },
+    {
+     "a": "One Thing",
+     "pts": 25
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 25
+    },
+    {
+     "a": "Story of My Life",
+     "pts": 25
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 25
+    },
+    {
+     "a": "Up All Night",
+     "pts": 40
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 40
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 40
+    },
+    {
+     "a": "Over Again",
+     "pts": 40
+    },
+    {
+     "a": "Strong",
+     "pts": 40
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40
+    },
+    {
+     "a": "Spaces",
+     "pts": 40
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "Olivia",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 60
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "Summer Love",
+     "pts": 60
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60
+    },
+    {
+     "a": "Something Great",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Stand Up",
+     "pts": 80
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 80
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Still the One",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a famous Louis (not Tomlinson!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Louis we know!!",
+   "nope": {
+    "Louis Tomlinson": "we said NOT Tomlinson!! ♥",
+    "Lewis Hamilton": "that's LEWIS!! (so close)",
+    "Lewis Capaldi": "that's LEWIS!! (so close)",
+    "Lois Lane": "that's LOIS!!",
+    "Lois Griffin": "that's LOIS!!",
+    "Louise Redknapp": "LouisE!! (so close)",
+    "Louis": "first AND last name pls!!"
+   },
+   "answers": [
+    {
+     "a": "Louis Armstrong",
+     "pts": 10,
+     "credit": "\"What a Wonderful World\""
+    },
+    {
+     "a": "Louis Walsh",
+     "pts": 25,
+     "credit": "the X Factor judge!! (and Westlife's manager)"
+    },
+    {
+     "a": "Louis Theroux",
+     "pts": 25,
+     "credit": "\"jiggle jiggle\"!!"
+    },
+    {
+     "a": "Louis Vuitton",
+     "pts": 25,
+     "credit": "the designer behind the bags"
+    },
+    {
+     "a": "Louis XIV",
+     "pts": 40,
+     "aka": [
+      "louis 14",
+      "the sun king",
+      "king louis xiv"
+     ],
+     "credit": "the Sun King"
+    },
+    {
+     "a": "Louis Pasteur",
+     "pts": 40,
+     "credit": "pasteurisation!!"
+    },
+    {
+     "a": "Louis Partridge",
+     "pts": 40,
+     "credit": "Enola Holmes"
+    },
+    {
+     "a": "Louis Braille",
+     "pts": 40,
+     "aka": [
+      "braille"
+     ],
+     "credit": "invented braille"
+    },
+    {
+     "a": "Louis Spence",
+     "pts": 40,
+     "credit": "Pineapple Dance Studios!!"
+    },
+    {
+     "a": "Louis Smith",
+     "pts": 40,
+     "credit": "Olympic gymnast (and Strictly winner)"
+    },
+    {
+     "a": "Louis XVI",
+     "pts": 60,
+     "aka": [
+      "louis 16",
+      "king louis xvi"
+     ],
+     "credit": "Marie Antoinette's husband"
+    },
+    {
+     "a": "Louis Garrel",
+     "pts": 60,
+     "credit": "actor"
+    },
+    {
+     "a": "Louis Gossett Jr.",
+     "pts": 60,
+     "aka": [
+      "louis gossett jr",
+      "louis gossett"
+     ],
+     "credit": "won an Oscar"
+    },
+    {
+     "a": "Louis Prima",
+     "pts": 60,
+     "credit": "\"Jump, Jive an' Wail\""
+    },
+    {
+     "a": "Louis van Gaal",
+     "pts": 60,
+     "credit": "football manager"
+    },
+    {
+     "a": "Louis Saha",
+     "pts": 60,
+     "credit": "footballer"
+    },
+    {
+     "a": "Louis Rees-Zammit",
+     "pts": 60,
+     "aka": [
+      "louis rees zammit"
+     ],
+     "credit": "rugby & NFL"
+    },
+    {
+     "a": "Louis Litt",
+     "pts": 60,
+     "credit": "Suits!!"
+    },
+    {
+     "a": "Louis de Pointe du Lac",
+     "pts": 60,
+     "aka": [
+      "louis de pointe du lac"
+     ],
+     "credit": "Interview with the Vampire"
+    },
+    {
+     "a": "Louis the alligator",
+     "pts": 60,
+     "credit": "The Princess and the Frog!!"
+    },
+    {
+     "a": "King Louie",
+     "pts": 60,
+     "aka": [
+      "louie"
+     ],
+     "credit": "The Jungle Book"
+    },
+    {
+     "a": "Louis Cole",
+     "pts": 60,
+     "credit": "musician"
+    },
+    {
+     "a": "Louis the Child",
+     "pts": 60,
+     "credit": "DJ duo"
+    },
+    {
+     "a": "Louis Bell",
+     "pts": 60,
+     "credit": "hitmaking producer"
+    },
+    {
+     "a": "Louis Hynes",
+     "pts": 60,
+     "credit": "actor"
+    },
+    {
+     "a": "Louis Zamperini",
+     "pts": 60,
+     "credit": "Unbroken"
+    },
+    {
+     "a": "Louis Kahn",
+     "pts": 60,
+     "credit": "architect"
+    },
+    {
+     "a": "Louis Daguerre",
+     "pts": 60,
+     "credit": "photography pioneer"
+    },
+    {
+     "a": "Louis Sullivan",
+     "pts": 80,
+     "credit": "\"form follows function\""
+    },
+    {
+     "a": "Louis Malle",
+     "pts": 80,
+     "credit": "director"
+    },
+    {
+     "a": "Louis Riel",
+     "pts": 80,
+     "credit": "Canadian history"
+    },
+    {
+     "a": "Louis Leakey",
+     "pts": 80,
+     "credit": "palaeontologist"
+    },
+    {
+     "a": "Louis de Funès",
+     "pts": 80,
+     "aka": [
+      "louis de funes"
+     ],
+     "credit": "French comedy legend"
+    },
+    {
+     "a": "Louis Jordan",
+     "pts": 80,
+     "credit": "jump blues"
+    },
+    {
+     "a": "Louis IX",
+     "pts": 80,
+     "aka": [
+      "louis 9",
+      "saint louis"
+     ],
+     "credit": "the saint (and the city's name)"
+    },
+    {
+     "a": "Louis Ashbourne Serkis",
+     "pts": 80,
+     "credit": "actor"
+    },
+    {
+     "a": "Louis Dunford",
+     "pts": 80,
+     "credit": "singer-songwriter"
+    },
+    {
+     "a": "Louis Aragon",
+     "pts": 80,
+     "credit": "poet"
+    },
+    {
+     "a": "Louis Bleriot",
+     "pts": 80,
+     "aka": [
+      "louis blériot"
+     ],
+     "credit": "first to fly the Channel"
+    },
+    {
+     "a": "Louis Chevrolet",
+     "pts": 80,
+     "credit": "the car guy!!"
+    },
+    {
+     "a": "Louis Renault",
+     "pts": 80,
+     "credit": "the other car guy!!"
+    },
+    {
+     "a": "Louis Cartier",
+     "pts": 100,
+     "credit": "jeweller"
+    },
+    {
+     "a": "Louis Bacon",
+     "pts": 100,
+     "credit": "investor"
+    }
+   ],
+   "decoys": [
+    "Louis Tomlinson",
+    "Lewis Hamilton",
+    "Lewis Capaldi",
+    "Lois Lane",
+    "Lois Griffin",
+    "Louise Redknapp",
+    "Louis"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a member of The Beatles, Queen, Oasis or The Rolling Stones",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in any of those bands!!",
+   "nope": {
+    "Adam Lambert": "he SINGS with Queen, but he's not a member!!",
+    "Yoko Ono": "John's wife!! not a Beatle",
+    "Gallagher": "which one?? (Liam or Noel!)"
+   },
+   "answers": [
+    {
+     "a": "Paul McCartney",
+     "pts": 10,
+     "aka": [
+      "mccartney"
+     ],
+     "credit": "The Beatles"
+    },
+    {
+     "a": "John Lennon",
+     "pts": 25,
+     "aka": [
+      "lennon"
+     ],
+     "credit": "The Beatles"
+    },
+    {
+     "a": "Freddie Mercury",
+     "pts": 25,
+     "aka": [
+      "freddie"
+     ],
+     "credit": "Queen"
+    },
+    {
+     "a": "Mick Jagger",
+     "pts": 25,
+     "aka": [
+      "jagger"
+     ],
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Liam Gallagher",
+     "pts": 25,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Noel Gallagher",
+     "pts": 25,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Ringo Starr",
+     "pts": 25,
+     "aka": [
+      "ringo"
+     ],
+     "credit": "The Beatles"
+    },
+    {
+     "a": "George Harrison",
+     "pts": 25,
+     "credit": "The Beatles"
+    },
+    {
+     "a": "Brian May",
+     "pts": 40,
+     "credit": "Queen"
+    },
+    {
+     "a": "Keith Richards",
+     "pts": 40,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Roger Taylor",
+     "pts": 40,
+     "credit": "Queen"
+    },
+    {
+     "a": "John Deacon",
+     "pts": 40,
+     "credit": "Queen"
+    },
+    {
+     "a": "Charlie Watts",
+     "pts": 40,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Ronnie Wood",
+     "pts": 40,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Bill Wyman",
+     "pts": 60,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Brian Jones",
+     "pts": 60,
+     "credit": "The Rolling Stones (a founder)"
+    },
+    {
+     "a": "Pete Best",
+     "pts": 60,
+     "credit": "The Beatles (the drummer before Ringo!!)"
+    },
+    {
+     "a": "Paul Arthurs",
+     "pts": 60,
+     "aka": [
+      "bonehead"
+     ],
+     "credit": "Oasis"
+    },
+    {
+     "a": "Gem Archer",
+     "pts": 60,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Andy Bell",
+     "pts": 60,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Stuart Sutcliffe",
+     "pts": 80,
+     "credit": "The Beatles (the original bassist)"
+    },
+    {
+     "a": "Mick Taylor",
+     "pts": 80,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Paul McGuigan",
+     "pts": 80,
+     "aka": [
+      "guigsy"
+     ],
+     "credit": "Oasis"
+    },
+    {
+     "a": "Tony McCarroll",
+     "pts": 80,
+     "credit": "Oasis (the first drummer)"
+    },
+    {
+     "a": "Alan White",
+     "pts": 80,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Zak Starkey",
+     "pts": 80,
+     "credit": "Oasis (and Ringo's son!!)"
+    },
+    {
+     "a": "Ian Stewart",
+     "pts": 80,
+     "credit": "The Rolling Stones (the sixth Stone)"
+    },
+    {
+     "a": "Chris Sharrock",
+     "pts": 100,
+     "credit": "Oasis"
+    },
+    {
+     "a": "Tim Staffell",
+     "pts": 100,
+     "credit": "before Queen was Queen (Smile)"
+    }
+   ],
+   "decoys": [
+    "Adam Lambert",
+    "Yoko Ono",
+    "Gallagher"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a Christmas movie",
+   "pool": "own",
+   "why": "hmm... not a Christmas movie we know!!",
+   "nope": {
+    "Frozen": "it's WINTER, not Christmas!!",
+    "The Lion King": "not Christmassy!!",
+    "Titanic": "lol no",
+    "Harry Potter": "Christmassy vibes... but no!!",
+    "Harry Potter and the Philosopher's Stone": "Christmassy vibes... but no!!",
+    "One Direction: This Is Us": "lol, a 1D movie, not a Christmas one!!"
+   },
+   "answers": [
+    {
+     "a": "Home Alone",
+     "pts": 10
+    },
+    {
+     "a": "Elf",
+     "pts": 25
+    },
+    {
+     "a": "Love Actually",
+     "pts": 25
+    },
+    {
+     "a": "How the Grinch Stole Christmas",
+     "pts": 25,
+     "aka": [
+      "the grinch",
+      "grinch"
+     ]
+    },
+    {
+     "a": "The Polar Express",
+     "pts": 25,
+     "aka": [
+      "polar express"
+     ]
+    },
+    {
+     "a": "The Muppet Christmas Carol",
+     "pts": 40,
+     "aka": [
+      "muppet christmas carol"
+     ]
+    },
+    {
+     "a": "A Christmas Carol",
+     "pts": 40,
+     "credit": "every version counts!!"
+    },
+    {
+     "a": "The Holiday",
+     "pts": 40
+    },
+    {
+     "a": "It's a Wonderful Life",
+     "pts": 40,
+     "aka": [
+      "its a wonderful life"
+     ]
+    },
+    {
+     "a": "Miracle on 34th Street",
+     "pts": 40
+    },
+    {
+     "a": "The Santa Clause",
+     "pts": 40,
+     "aka": [
+      "santa clause"
+     ]
+    },
+    {
+     "a": "Jingle All the Way",
+     "pts": 40
+    },
+    {
+     "a": "The Nightmare Before Christmas",
+     "pts": 40,
+     "aka": [
+      "nightmare before christmas"
+     ]
+    },
+    {
+     "a": "A Christmas Story",
+     "pts": 40,
+     "aka": [
+      "christmas story"
+     ]
+    },
+    {
+     "a": "National Lampoon's Christmas Vacation",
+     "pts": 40,
+     "aka": [
+      "christmas vacation",
+      "national lampoons christmas vacation"
+     ]
+    },
+    {
+     "a": "Home Alone 2: Lost in New York",
+     "pts": 40,
+     "aka": [
+      "home alone 2"
+     ]
+    },
+    {
+     "a": "Die Hard",
+     "pts": 40,
+     "credit": "the eternal debate... we'll allow it!!"
+    },
+    {
+     "a": "Klaus",
+     "pts": 60
+    },
+    {
+     "a": "Arthur Christmas",
+     "pts": 60
+    },
+    {
+     "a": "Four Christmases",
+     "pts": 60
+    },
+    {
+     "a": "Last Christmas",
+     "pts": 60,
+     "credit": "named after the Wham! song"
+    },
+    {
+     "a": "Scrooged",
+     "pts": 60
+    },
+    {
+     "a": "Bad Santa",
+     "pts": 60
+    },
+    {
+     "a": "Gremlins",
+     "pts": 60
+    },
+    {
+     "a": "The Princess Switch",
+     "pts": 60
+    },
+    {
+     "a": "Noelle",
+     "pts": 60
+    },
+    {
+     "a": "Fred Claus",
+     "pts": 60
+    },
+    {
+     "a": "The Night Before",
+     "pts": 60
+    },
+    {
+     "a": "Office Christmas Party",
+     "pts": 60
+    },
+    {
+     "a": "Spirited",
+     "pts": 60
+    },
+    {
+     "a": "Red One",
+     "pts": 60
+    },
+    {
+     "a": "The Christmas Chronicles",
+     "pts": 60
+    },
+    {
+     "a": "Happiest Season",
+     "pts": 60
+    },
+    {
+     "a": "Christmas with the Kranks",
+     "pts": 60
+    },
+    {
+     "a": "The Family Stone",
+     "pts": 60
+    },
+    {
+     "a": "White Christmas",
+     "pts": 60
+    },
+    {
+     "a": "Nativity!",
+     "pts": 60,
+     "aka": [
+      "nativity"
+     ]
+    },
+    {
+     "a": "The Snowman",
+     "pts": 60
+    },
+    {
+     "a": "Violent Night",
+     "pts": 60
+    },
+    {
+     "a": "A Christmas Prince",
+     "pts": 60
+    },
+    {
+     "a": "Deck the Halls",
+     "pts": 80
+    },
+    {
+     "a": "Krampus",
+     "pts": 80
+    },
+    {
+     "a": "A Bad Moms Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Love Hard",
+     "pts": 80
+    },
+    {
+     "a": "Single All the Way",
+     "pts": 80
+    },
+    {
+     "a": "Surviving Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Holiday Inn",
+     "pts": 80
+    },
+    {
+     "a": "Get Santa",
+     "pts": 80
+    },
+    {
+     "a": "Jack Frost",
+     "pts": 80
+    },
+    {
+     "a": "The Holdovers",
+     "pts": 80
+    },
+    {
+     "a": "Rise of the Guardians",
+     "pts": 80
+    },
+    {
+     "a": "Santa Claus: The Movie",
+     "pts": 80,
+     "aka": [
+      "santa claus the movie"
+     ]
+    },
+    {
+     "a": "Holidate",
+     "pts": 80
+    },
+    {
+     "a": "Let It Snow",
+     "pts": 80
+    },
+    {
+     "a": "A Castle for Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Jingle Jangle: A Christmas Journey",
+     "pts": 80,
+     "aka": [
+      "jingle jangle"
+     ]
+    },
+    {
+     "a": "Mickey's Once Upon a Christmas",
+     "pts": 80
+    },
+    {
+     "a": "The Grinch (2018)",
+     "pts": 80,
+     "aka": [
+      "the grinch 2018"
+     ]
+    },
+    {
+     "a": "Carol",
+     "pts": 100
+    },
+    {
+     "a": "Joyeux Noël",
+     "pts": 100,
+     "aka": [
+      "joyeux noel"
+     ]
+    },
+    {
+     "a": "Black Christmas",
+     "pts": 100
+    },
+    {
+     "a": "Ernest Saves Christmas",
+     "pts": 100
+    },
+    {
+     "a": "Prancer",
+     "pts": 100
+    },
+    {
+     "a": "Christmas Inheritance",
+     "pts": 100
+    },
+    {
+     "a": "8-Bit Christmas",
+     "pts": 100,
+     "aka": [
+      "8 bit christmas"
+     ]
+    },
+    {
+     "a": "The Star",
+     "pts": 100
+    },
+    {
+     "a": "Anna and the Apocalypse",
+     "pts": 100
+    },
+    {
+     "a": "Christmas in Connecticut",
+     "pts": 100
+    },
+    {
+     "a": "The Bishop's Wife",
+     "pts": 100,
+     "aka": [
+      "the bishops wife"
+     ]
+    },
+    {
+     "a": "Meet Me in St. Louis",
+     "pts": 100,
+     "aka": [
+      "meet me in st louis"
+     ]
+    },
+    {
+     "a": "Mixed Nuts",
+     "pts": 100
+    },
+    {
+     "a": "Babes in Toyland",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Frozen",
+    "The Lion King",
+    "Titanic",
+    "Harry Potter",
+    "Harry Potter and the Philosopher's Stone",
+    "One Direction: This Is Us"
+   ]
+  }
+ ]
+}

@@ -16,7 +16,7 @@ const Q = (day, n) => days[day].questions[n];
 for (const d of days) for (const q of d.questions) {
   for (const a of q.answers) {
     const r = J(q, a.a);
-    ok(r.kind === 'right' && r.title === a.a && (r.pts === a.pts || q.pool === 'solo'), `${d.date} "${q.prompt}": "${a.a}" → ${JSON.stringify(r)}`);
+    ok(r.kind === 'right' && r.title === a.a && (r.pts === a.pts || q.pool === 'solo' || q.pool === 'all'), `${d.date} "${q.prompt}": "${a.a}" → ${JSON.stringify(r)}`);
     for (const k of a.aka || []) { const r2 = J(q, k); ok(r2.kind === 'right' && r2.title === a.a, `alias "${k}" → ${JSON.stringify(r2)}`); }
   }
   for (const dcy of q.decoys || []) { const r = J(q, dcy); ok(r.kind === 'wrong', `${d.date} decoy "${dcy}" → ${r.kind}`); }
@@ -38,10 +38,15 @@ ok(typoMissed.length <= typoTried * 0.02, `typos missed ${typoMissed.length}/${t
 
 /* 3. junk never scores */
 const junk = ['asdf', 'pizza', 'banana', 'hello', 'love', 'one', 'the', 'song', 'a', 'x', 'idk', 'one direction', 'harry', 'qwerty', 'zzzzzz', 'lol', 'yes', 'music', 'baby', 'girl'];
-for (const d of days) for (const q of d.questions) for (const j of junk) {
-  const r = J(q, j);
-  ok(r.kind !== 'right', `${d.date} "${q.prompt}": junk "${j}" scored as ${r.title}`);
-}
+/* a junk word never scores straight away, unless it really is an answer (banana is a fruit!). In the first three days
+   it doesn't score at time-out or after confirming a proposal either; later days have long answer lists of everyday
+   words, where "love" at time-out fairly counts as a typo of "Lover". */
+const isKey = (q, j) => Match.prepare(q, catalog).entries.some(e => e.right && e.keys.includes(Match.norm(j)));
+days.forEach((d, di) => d.questions.forEach(q => junk.forEach(j => {
+  if (isKey(q, j)) return;
+  for (const [how, r] of [['typed', J1(q, j)], ...(di < 3 ? [['time-out', J1(q, j, { timeout: true })], ['confirmed', J(q, j)]] : [])])
+    ok(r.kind !== 'right', `${d.date} "${q.prompt}": junk "${j}" scored as ${r.title} (${how})`);
+})));
 
 /* 4. spot checks */
 const eq = (r, kind, title, line) => r.kind === kind && (!title || r.title === title) && (!line || (r.line || '').includes(line));

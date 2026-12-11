@@ -1,0 +1,1804 @@
+{
+ "quiz": 10,
+ "date": "2026-12-18",
+ "questions": [
+  {
+   "host": "niall",
+   "prompt": "name a 1D song that starts with a letter in N·I·A·L·L",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in NIALL!!",
+   "answers": [
+    {
+     "a": "Night Changes",
+     "pts": 10
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 25
+    },
+    {
+     "a": "Little Things",
+     "pts": 25
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 40
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 40
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 40
+    },
+    {
+     "a": "No Control",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 40
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a song from Fine Line",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Watermelon Sugar",
+     "pts": 10,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Golden",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Adore You",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Falling",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Lights Up",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Cherry",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Treat People with Kindness",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Fine Line",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "To Be So Lonely",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "She",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Sunflower, Vol. 6",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Canyon Moon",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a word that rhymes with \"Heart\"",
+   "pool": "own",
+   "why": "hmm... that doesn't rhyme with Heart!!",
+   "nope": {
+    "Heart": "nice try!! that's the word itself",
+    "Half a Heart": "that's a 1D song!! (a great one)",
+    "Stole My Heart": "that's a 1D song!!",
+    "Hurt": "close!! but not quite",
+    "Harder": "close!! but not quite"
+   },
+   "answers": [
+    {
+     "a": "Start",
+     "pts": 10
+    },
+    {
+     "a": "Art",
+     "pts": 25
+    },
+    {
+     "a": "Part",
+     "pts": 25
+    },
+    {
+     "a": "Apart",
+     "pts": 25
+    },
+    {
+     "a": "Smart",
+     "pts": 25
+    },
+    {
+     "a": "Cart",
+     "pts": 25
+    },
+    {
+     "a": "Dart",
+     "pts": 25
+    },
+    {
+     "a": "Chart",
+     "pts": 25
+    },
+    {
+     "a": "Fart",
+     "pts": 25,
+     "credit": "lol"
+    },
+    {
+     "a": "Tart",
+     "pts": 40
+    },
+    {
+     "a": "Mart",
+     "pts": 40
+    },
+    {
+     "a": "Kart",
+     "pts": 40,
+     "aka": [
+      "go kart",
+      "go-kart"
+     ]
+    },
+    {
+     "a": "Restart",
+     "pts": 40
+    },
+    {
+     "a": "Depart",
+     "pts": 40
+    },
+    {
+     "a": "Sweetheart",
+     "pts": 40
+    },
+    {
+     "a": "Hart",
+     "pts": 40,
+     "credit": "like Kevin Hart"
+    },
+    {
+     "a": "Shopping cart",
+     "pts": 40
+    },
+    {
+     "a": "Impart",
+     "pts": 60
+    },
+    {
+     "a": "Counterpart",
+     "pts": 60
+    },
+    {
+     "a": "Upstart",
+     "pts": 60
+    },
+    {
+     "a": "Braveheart",
+     "pts": 60
+    },
+    {
+     "a": "Walmart",
+     "pts": 60
+    },
+    {
+     "a": "Jumpstart",
+     "pts": 60,
+     "aka": [
+      "jump start"
+     ]
+    },
+    {
+     "a": "Head start",
+     "pts": 60,
+     "aka": [
+      "headstart"
+     ]
+    },
+    {
+     "a": "Mozart",
+     "pts": 60
+    },
+    {
+     "a": "Outsmart",
+     "pts": 60
+    },
+    {
+     "a": "Bart",
+     "pts": 60,
+     "credit": "like Bart Simpson"
+    },
+    {
+     "a": "Quart",
+     "pts": 60
+    },
+    {
+     "a": "Rampart",
+     "pts": 80
+    },
+    {
+     "a": "Kmart",
+     "pts": 80,
+     "aka": [
+      "k mart"
+     ]
+    },
+    {
+     "a": "Bogart",
+     "pts": 80
+    },
+    {
+     "a": "Flowchart",
+     "pts": 80,
+     "aka": [
+      "flow chart"
+     ]
+    },
+    {
+     "a": "Pie chart",
+     "pts": 80
+    },
+    {
+     "a": "Body part",
+     "pts": 80
+    },
+    {
+     "a": "Spare part",
+     "pts": 80
+    },
+    {
+     "a": "Street smart",
+     "pts": 80
+    },
+    {
+     "a": "Dispart",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Heart",
+    "Half a Heart",
+    "Stole My Heart",
+    "Hurt",
+    "Harder"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a Kardashian or Jenner",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a Kardashian or Jenner!!",
+   "nope": {
+    "Kanye West": "an EX-in-law!! not a Kardashian",
+    "Travis Scott": "not married in!! (Stormi's dad tho)",
+    "Tristan Thompson": "not married in!!",
+    "Lamar Odom": "an ex!!",
+    "Hailey Bieber": "close friends, not family!!",
+    "Kim Possible": "lol. no."
+   },
+   "answers": [
+    {
+     "a": "Kim Kardashian",
+     "pts": 10,
+     "aka": [
+      "kim"
+     ]
+    },
+    {
+     "a": "Kylie Jenner",
+     "pts": 25,
+     "aka": [
+      "kylie"
+     ]
+    },
+    {
+     "a": "Kendall Jenner",
+     "pts": 25,
+     "aka": [
+      "kendall"
+     ],
+     "credit": "dated Harry!!"
+    },
+    {
+     "a": "Khloé Kardashian",
+     "pts": 25,
+     "aka": [
+      "khloe",
+      "khloe kardashian"
+     ]
+    },
+    {
+     "a": "Kourtney Kardashian",
+     "pts": 25,
+     "aka": [
+      "kourtney"
+     ]
+    },
+    {
+     "a": "Kris Jenner",
+     "pts": 25,
+     "aka": [
+      "kris",
+      "momager"
+     ]
+    },
+    {
+     "a": "Caitlyn Jenner",
+     "pts": 40,
+     "aka": [
+      "caitlyn",
+      "bruce jenner"
+     ]
+    },
+    {
+     "a": "Rob Kardashian",
+     "pts": 40,
+     "aka": [
+      "rob"
+     ]
+    },
+    {
+     "a": "North West",
+     "pts": 40,
+     "aka": [
+      "north"
+     ]
+    },
+    {
+     "a": "Stormi Webster",
+     "pts": 40,
+     "aka": [
+      "stormi"
+     ]
+    },
+    {
+     "a": "Robert Kardashian",
+     "pts": 60,
+     "aka": [
+      "robert kardashian sr"
+     ],
+     "credit": "their dad"
+    },
+    {
+     "a": "True Thompson",
+     "pts": 60,
+     "aka": [
+      "true"
+     ]
+    },
+    {
+     "a": "Penelope Disick",
+     "pts": 60,
+     "aka": [
+      "penelope"
+     ]
+    },
+    {
+     "a": "Mason Disick",
+     "pts": 60,
+     "aka": [
+      "mason"
+     ]
+    },
+    {
+     "a": "Reign Disick",
+     "pts": 60,
+     "aka": [
+      "reign"
+     ]
+    },
+    {
+     "a": "Saint West",
+     "pts": 60,
+     "aka": [
+      "saint"
+     ]
+    },
+    {
+     "a": "Chicago West",
+     "pts": 60,
+     "aka": [
+      "chicago"
+     ]
+    },
+    {
+     "a": "Psalm West",
+     "pts": 60,
+     "aka": [
+      "psalm"
+     ]
+    },
+    {
+     "a": "Dream Kardashian",
+     "pts": 60,
+     "aka": [
+      "dream"
+     ]
+    },
+    {
+     "a": "Brody Jenner",
+     "pts": 60,
+     "aka": [
+      "brody"
+     ]
+    },
+    {
+     "a": "Scott Disick",
+     "pts": 60,
+     "aka": [
+      "scott",
+      "lord disick"
+     ],
+     "credit": "honorary!!"
+    },
+    {
+     "a": "Travis Barker",
+     "pts": 60,
+     "credit": "married in!!"
+    },
+    {
+     "a": "Aire Webster",
+     "pts": 80,
+     "aka": [
+      "aire"
+     ]
+    },
+    {
+     "a": "Tatum Thompson",
+     "pts": 80,
+     "aka": [
+      "tatum"
+     ]
+    },
+    {
+     "a": "Rocky Thirteen Barker",
+     "pts": 80,
+     "aka": [
+      "rocky barker",
+      "rocky"
+     ]
+    },
+    {
+     "a": "Brandon Jenner",
+     "pts": 80,
+     "aka": [
+      "brandon"
+     ]
+    },
+    {
+     "a": "Burt Jenner",
+     "pts": 100
+    },
+    {
+     "a": "Casey Jenner",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Kanye West",
+    "Travis Scott",
+    "Tristan Thompson",
+    "Lamar Odom",
+    "Hailey Bieber",
+    "Kim Possible"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a stadium, arena or theatre where 1D played a concert",
+   "pool": "own",
+   "why": "hmm... no 1D concert there that we know of!!",
+   "nope": {
+    "Hollywood Bowl": "never played there!!",
+    "Red Rocks": "never played there!!",
+    "Glastonbury": "never played it :(",
+    "Coachella": "never played it as 1D!! (Harry did, 2022)",
+    "Old Trafford": "that's for football!! (they played the Etihad)",
+    "Anfield": "never played there!!",
+    "Yankee Stadium": "never played there!!",
+    "Dodger Stadium": "never played there!! (Harry did tho)"
+   },
+   "answers": [
+    {
+     "a": "Wembley Stadium",
+     "pts": 10,
+     "aka": [
+      "wembley"
+     ],
+     "credit": "2014"
+    },
+    {
+     "a": "Croke Park",
+     "pts": 25,
+     "credit": "Dublin, 2014"
+    },
+    {
+     "a": "MetLife Stadium",
+     "pts": 25,
+     "aka": [
+      "metlife"
+     ],
+     "credit": "New Jersey, 2014 and 2015"
+    },
+    {
+     "a": "The O2 Arena",
+     "pts": 25,
+     "aka": [
+      "the o2",
+      "o2 arena",
+      "o2 london",
+      "the o2 london"
+     ],
+     "credit": "London, 2013 and 2015"
+    },
+    {
+     "a": "Madison Square Garden",
+     "pts": 40,
+     "aka": [
+      "msg"
+     ],
+     "credit": "New York, 2012"
+    },
+    {
+     "a": "Rose Bowl",
+     "pts": 40,
+     "credit": "Pasadena, 2014"
+    },
+    {
+     "a": "Soldier Field",
+     "pts": 40,
+     "credit": "Chicago, 2014 and 2015"
+    },
+    {
+     "a": "Gillette Stadium",
+     "pts": 40,
+     "credit": "Foxborough, 2014 and 2015"
+    },
+    {
+     "a": "San Siro",
+     "pts": 40,
+     "credit": "Milan, 2014 — where they filmed the concert film!!"
+    },
+    {
+     "a": "Manchester Arena",
+     "pts": 40,
+     "aka": [
+      "ao arena",
+      "manchester evening news arena"
+     ],
+     "credit": "2013 and 2015"
+    },
+    {
+     "a": "Staples Center",
+     "pts": 40,
+     "aka": [
+      "crypto.com arena",
+      "cryptocom arena"
+     ],
+     "credit": "Los Angeles, 2013"
+    },
+    {
+     "a": "Stade de France",
+     "pts": 60,
+     "credit": "Paris, 2014"
+    },
+    {
+     "a": "Amsterdam Arena",
+     "pts": 60,
+     "aka": [
+      "johan cruyff arena",
+      "amsterdam arena"
+     ],
+     "credit": "2014"
+    },
+    {
+     "a": "Murrayfield Stadium",
+     "pts": 60,
+     "aka": [
+      "murrayfield"
+     ],
+     "credit": "Edinburgh, 2014"
+    },
+    {
+     "a": "Millennium Stadium",
+     "pts": 60,
+     "aka": [
+      "principality stadium"
+     ],
+     "credit": "Cardiff, 2015"
+    },
+    {
+     "a": "City of Manchester Stadium",
+     "pts": 60,
+     "aka": [
+      "etihad",
+      "etihad stadium manchester"
+     ],
+     "credit": "Manchester, 2014"
+    },
+    {
+     "a": "Stadium of Light",
+     "pts": 60,
+     "credit": "Sunderland, 2014"
+    },
+    {
+     "a": "Rogers Centre",
+     "pts": 60,
+     "credit": "Toronto, 2014 and 2015"
+    },
+    {
+     "a": "Ford Field",
+     "pts": 60,
+     "credit": "Detroit, 2014 and 2015"
+    },
+    {
+     "a": "Lincoln Financial Field",
+     "pts": 60,
+     "credit": "Philadelphia, 2014 and 2015"
+    },
+    {
+     "a": "AT&T Stadium",
+     "pts": 60,
+     "aka": [
+      "att stadium",
+      "cowboys stadium"
+     ],
+     "credit": "Arlington, 2014"
+    },
+    {
+     "a": "Georgia Dome",
+     "pts": 60,
+     "credit": "Atlanta, 2014"
+    },
+    {
+     "a": "Superdome",
+     "pts": 60,
+     "aka": [
+      "mercedes-benz superdome",
+      "caesars superdome",
+      "louisiana superdome"
+     ],
+     "credit": "New Orleans, 2014"
+    },
+    {
+     "a": "Raymond James Stadium",
+     "pts": 60,
+     "credit": "Tampa, 2014"
+    },
+    {
+     "a": "Hard Rock Stadium",
+     "pts": 60,
+     "aka": [
+      "sun life stadium"
+     ],
+     "credit": "Miami, 2014"
+    },
+    {
+     "a": "Nationals Park",
+     "pts": 60,
+     "credit": "Washington, 2014"
+    },
+    {
+     "a": "CenturyLink Field",
+     "pts": 60,
+     "aka": [
+      "lumen field"
+     ],
+     "credit": "Seattle, 2015"
+    },
+    {
+     "a": "Arrowhead Stadium",
+     "pts": 60,
+     "aka": [
+      "arrowhead"
+     ],
+     "credit": "Kansas City, 2015"
+    },
+    {
+     "a": "Levi's Stadium",
+     "pts": 60,
+     "aka": [
+      "levis stadium"
+     ],
+     "credit": "Santa Clara, 2015"
+    },
+    {
+     "a": "Heinz Field",
+     "pts": 60,
+     "aka": [
+      "acrisure stadium"
+     ],
+     "credit": "Pittsburgh, 2015"
+    },
+    {
+     "a": "Lucas Oil Stadium",
+     "pts": 60,
+     "credit": "Indianapolis, 2015"
+    },
+    {
+     "a": "M&T Bank Stadium",
+     "pts": 60,
+     "credit": "Baltimore, 2015"
+    },
+    {
+     "a": "Friends Arena",
+     "pts": 60,
+     "credit": "Stockholm, 2013 and 2014"
+    },
+    {
+     "a": "Hammersmith Apollo",
+     "pts": 60,
+     "aka": [
+      "eventim apollo",
+      "hammersmith"
+     ],
+     "credit": "London, 2012"
+    },
+    {
+     "a": "Beacon Theatre",
+     "pts": 60,
+     "credit": "New York, 2012"
+    },
+    {
+     "a": "Saitama Super Arena",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "SSE Hydro",
+     "pts": 60,
+     "aka": [
+      "the hydro",
+      "ovo hydro"
+     ],
+     "credit": "Glasgow, 2015"
+    },
+    {
+     "a": "3Arena",
+     "pts": 60,
+     "aka": [
+      "the o2 dublin",
+      "o2 dublin",
+      "3 arena"
+     ],
+     "credit": "Dublin, 2013 and 2015"
+    },
+    {
+     "a": "Odyssey Arena",
+     "pts": 60,
+     "aka": [
+      "sse arena belfast"
+     ],
+     "credit": "Belfast, 2013 and 2015"
+    },
+    {
+     "a": "Air Canada Centre",
+     "pts": 60,
+     "aka": [
+      "scotiabank arena"
+     ],
+     "credit": "Toronto, 2013"
+    },
+    {
+     "a": "Wells Fargo Center",
+     "pts": 60,
+     "credit": "Philadelphia, 2013"
+    },
+    {
+     "a": "American Airlines Center",
+     "pts": 60,
+     "credit": "Dallas, 2013"
+    },
+    {
+     "a": "Bridgestone Arena",
+     "pts": 60,
+     "credit": "Nashville, 2013"
+    },
+    {
+     "a": "American Airlines Arena",
+     "pts": 60,
+     "aka": [
+      "kaseya center",
+      "ftx arena"
+     ],
+     "credit": "Miami, 2013"
+    },
+    {
+     "a": "Ziggo Dome",
+     "pts": 60,
+     "credit": "Amsterdam, 2013"
+    },
+    {
+     "a": "Estadio Nacional",
+     "pts": 60,
+     "credit": "Lima AND Santiago!! (2014)"
+    },
+    {
+     "a": "Echo Arena",
+     "pts": 60,
+     "aka": [
+      "echo arena liverpool",
+      "m&s bank arena"
+     ],
+     "credit": "Liverpool"
+    },
+    {
+     "a": "Ohio Stadium",
+     "pts": 80,
+     "credit": "Columbus, 2015"
+    },
+    {
+     "a": "Miller Park",
+     "pts": 80,
+     "aka": [
+      "american family field"
+     ],
+     "credit": "Milwaukee, 2015"
+    },
+    {
+     "a": "FirstEnergy Stadium",
+     "pts": 80,
+     "aka": [
+      "cleveland browns stadium",
+      "huntington bank field"
+     ],
+     "credit": "Cleveland, 2015"
+    },
+    {
+     "a": "Ralph Wilson Stadium",
+     "pts": 80,
+     "aka": [
+      "highmark stadium"
+     ],
+     "credit": "Buffalo, 2015"
+    },
+    {
+     "a": "Olympic Stadium",
+     "pts": 80,
+     "aka": [
+      "montreal olympic stadium"
+     ],
+     "credit": "Montreal, 2015"
+    },
+    {
+     "a": "BC Place",
+     "pts": 80,
+     "credit": "Vancouver, 2015"
+    },
+    {
+     "a": "Commonwealth Stadium",
+     "pts": 80,
+     "credit": "Edmonton, 2015"
+    },
+    {
+     "a": "Investors Group Field",
+     "pts": 80,
+     "aka": [
+      "ig field",
+      "princess auto stadium"
+     ],
+     "credit": "Winnipeg, 2015"
+    },
+    {
+     "a": "Qualcomm Stadium",
+     "pts": 80,
+     "aka": [
+      "qualcomm"
+     ],
+     "credit": "San Diego, 2015"
+    },
+    {
+     "a": "TCF Bank Stadium",
+     "pts": 80,
+     "aka": [
+      "huntington bank stadium"
+     ],
+     "credit": "Minneapolis, 2015"
+    },
+    {
+     "a": "Nissan Stadium",
+     "pts": 80,
+     "aka": [
+      "lp field"
+     ],
+     "credit": "Nashville, 2014"
+    },
+    {
+     "a": "NRG Stadium",
+     "pts": 80,
+     "aka": [
+      "reliant stadium"
+     ],
+     "credit": "Houston, 2014"
+    },
+    {
+     "a": "Edward Jones Dome",
+     "pts": 80,
+     "aka": [
+      "the dome at americas center"
+     ],
+     "credit": "St. Louis, 2014"
+    },
+    {
+     "a": "State Farm Stadium",
+     "pts": 80,
+     "aka": [
+      "university of phoenix stadium"
+     ],
+     "credit": "Glendale, 2014"
+    },
+    {
+     "a": "Sun Bowl",
+     "pts": 80,
+     "credit": "El Paso, 2014"
+    },
+    {
+     "a": "Alamodome",
+     "pts": 80,
+     "credit": "San Antonio, 2014"
+    },
+    {
+     "a": "BOK Center",
+     "pts": 80,
+     "credit": "Tulsa, 2014"
+    },
+    {
+     "a": "PNC Music Pavilion",
+     "pts": 80,
+     "credit": "Charlotte, 2014"
+    },
+    {
+     "a": "Canadian Tire Centre",
+     "pts": 80,
+     "credit": "Ottawa, 2015"
+    },
+    {
+     "a": "Osaka Dome",
+     "pts": 80,
+     "aka": [
+      "kyocera dome"
+     ],
+     "credit": "2015"
+    },
+    {
+     "a": "Makuhari Messe",
+     "pts": 80,
+     "credit": "Chiba, 2013"
+    },
+    {
+     "a": "National Stadium",
+     "pts": 80,
+     "aka": [
+      "singapore national stadium"
+     ],
+     "credit": "Singapore, 2015"
+    },
+    {
+     "a": "Etihad Stadium",
+     "pts": 80,
+     "aka": [
+      "marvel stadium",
+      "docklands stadium"
+     ],
+     "credit": "Melbourne, 2015"
+    },
+    {
+     "a": "Allianz Stadium",
+     "pts": 80,
+     "aka": [
+      "sydney football stadium"
+     ],
+     "credit": "Sydney, 2015"
+    },
+    {
+     "a": "Suncorp Stadium",
+     "pts": 80,
+     "credit": "Brisbane, 2015"
+    },
+    {
+     "a": "FNB Stadium",
+     "pts": 80,
+     "aka": [
+      "soccer city"
+     ],
+     "credit": "Johannesburg, 2015"
+    },
+    {
+     "a": "Cape Town Stadium",
+     "pts": 80,
+     "credit": "2015"
+    },
+    {
+     "a": "Parken Stadium",
+     "pts": 80,
+     "aka": [
+      "parken"
+     ],
+     "credit": "Copenhagen, 2014"
+    },
+    {
+     "a": "Ullevaal Stadion",
+     "pts": 80,
+     "aka": [
+      "ullevaal"
+     ],
+     "credit": "Oslo, 2015"
+    },
+    {
+     "a": "Ullevi",
+     "pts": 80,
+     "credit": "Gothenburg, 2015"
+    },
+    {
+     "a": "Ernst-Happel-Stadion",
+     "pts": 80,
+     "aka": [
+      "ernst happel stadion"
+     ],
+     "credit": "Vienna, 2015"
+    },
+    {
+     "a": "King Baudouin Stadium",
+     "pts": 80,
+     "credit": "Brussels, 2015"
+    },
+    {
+     "a": "Stadio Olimpico di Torino",
+     "pts": 80,
+     "aka": [
+      "stadio olimpico grande torino"
+     ],
+     "credit": "Turin, 2014"
+    },
+    {
+     "a": "Estadi Olímpic Lluís Companys",
+     "pts": 80,
+     "aka": [
+      "estadi olimpic",
+      "olympic stadium barcelona"
+     ],
+     "credit": "Barcelona, 2014"
+    },
+    {
+     "a": "Vicente Calderón",
+     "pts": 80,
+     "aka": [
+      "estadio vicente calderon"
+     ],
+     "credit": "Madrid, 2014"
+    },
+    {
+     "a": "Estádio do Dragão",
+     "pts": 80,
+     "aka": [
+      "estadio do dragao"
+     ],
+     "credit": "Porto, 2014"
+    },
+    {
+     "a": "Esprit Arena",
+     "pts": 80,
+     "aka": [
+      "merkur spiel-arena"
+     ],
+     "credit": "Düsseldorf, 2014"
+    },
+    {
+     "a": "Estadio El Campín",
+     "pts": 80,
+     "aka": [
+      "el campin"
+     ],
+     "credit": "Bogotá, 2014"
+    },
+    {
+     "a": "Estadio Centenario",
+     "pts": 80,
+     "credit": "Montevideo, 2014"
+    },
+    {
+     "a": "Morumbi",
+     "pts": 80,
+     "aka": [
+      "estadio do morumbi",
+      "estádio do morumbi"
+     ],
+     "credit": "São Paulo, 2014"
+    },
+    {
+     "a": "Foro Sol",
+     "pts": 80,
+     "aka": [
+      "estadio gnp seguros"
+     ],
+     "credit": "Mexico City, 2013"
+    },
+    {
+     "a": "Auditorio Nacional",
+     "pts": 80,
+     "credit": "Mexico City, 2012"
+    },
+    {
+     "a": "O2 World Berlin",
+     "pts": 80,
+     "aka": [
+      "uber arena",
+      "mercedes-benz arena berlin"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "Sportpaleis",
+     "pts": 80,
+     "credit": "Antwerp, 2013"
+    },
+    {
+     "a": "Bercy",
+     "pts": 80,
+     "aka": [
+      "palais omnisports de paris-bercy",
+      "accor arena"
+     ],
+     "credit": "Paris, 2013"
+    },
+    {
+     "a": "Mediolanum Forum",
+     "pts": 80,
+     "aka": [
+      "unipol forum"
+     ],
+     "credit": "Milan, 2013"
+    },
+    {
+     "a": "Verona Arena",
+     "pts": 80,
+     "aka": [
+      "arena di verona"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "Hallenstadion",
+     "pts": 80,
+     "credit": "Zürich, 2013"
+    },
+    {
+     "a": "Olympiahalle",
+     "pts": 80,
+     "credit": "Munich, 2013"
+    },
+    {
+     "a": "MEO Arena",
+     "pts": 80,
+     "aka": [
+      "altice arena"
+     ],
+     "credit": "Lisbon, 2013"
+    },
+    {
+     "a": "KFC Yum! Center",
+     "pts": 80,
+     "aka": [
+      "kfc yum center"
+     ],
+     "credit": "Louisville, 2013"
+    },
+    {
+     "a": "Nationwide Arena",
+     "pts": 80,
+     "credit": "Columbus, 2013"
+    },
+    {
+     "a": "Philips Arena",
+     "pts": 80,
+     "aka": [
+      "state farm arena"
+     ],
+     "credit": "Atlanta, 2013"
+    },
+    {
+     "a": "PNC Arena",
+     "pts": 80,
+     "credit": "Raleigh, 2013"
+    },
+    {
+     "a": "Verizon Center",
+     "pts": 80,
+     "aka": [
+      "capital one arena"
+     ],
+     "credit": "Washington, 2013"
+    },
+    {
+     "a": "Jones Beach Theater",
+     "pts": 80,
+     "aka": [
+      "jones beach"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "Bell Centre",
+     "pts": 80,
+     "credit": "Montreal, 2013"
+    },
+    {
+     "a": "Hersheypark Stadium",
+     "pts": 80,
+     "credit": "Hershey, 2013"
+    },
+    {
+     "a": "Consol Energy Center",
+     "pts": 80,
+     "aka": [
+      "ppg paints arena"
+     ],
+     "credit": "Pittsburgh, 2013"
+    },
+    {
+     "a": "The Palace of Auburn Hills",
+     "pts": 80,
+     "aka": [
+      "palace of auburn hills"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "Target Center",
+     "pts": 80,
+     "credit": "Minneapolis, 2013"
+    },
+    {
+     "a": "Sprint Center",
+     "pts": 80,
+     "aka": [
+      "t-mobile center"
+     ],
+     "credit": "Kansas City, 2013"
+    },
+    {
+     "a": "Toyota Center",
+     "pts": 80,
+     "credit": "Houston, 2013"
+    },
+    {
+     "a": "Pepsi Center",
+     "pts": 80,
+     "aka": [
+      "ball arena"
+     ],
+     "credit": "Denver, 2013"
+    },
+    {
+     "a": "Rogers Arena",
+     "pts": 80,
+     "credit": "Vancouver, 2013"
+    },
+    {
+     "a": "SAP Center",
+     "pts": 80,
+     "credit": "San Jose, 2013"
+    },
+    {
+     "a": "Oracle Arena",
+     "pts": 80,
+     "credit": "Oakland, 2013"
+    },
+    {
+     "a": "Mandalay Bay Events Center",
+     "pts": 80,
+     "aka": [
+      "michelob ultra arena"
+     ],
+     "credit": "Las Vegas, 2013"
+    },
+    {
+     "a": "Rod Laver Arena",
+     "pts": 80,
+     "credit": "Melbourne, 2013"
+    },
+    {
+     "a": "Allphones Arena",
+     "pts": 80,
+     "aka": [
+      "qudos bank arena"
+     ],
+     "credit": "Sydney, 2013"
+    },
+    {
+     "a": "Perth Arena",
+     "pts": 80,
+     "credit": "2013"
+    },
+    {
+     "a": "Vector Arena",
+     "pts": 80,
+     "aka": [
+      "spark arena"
+     ],
+     "credit": "Auckland, 2013"
+    },
+    {
+     "a": "Brisbane Entertainment Centre",
+     "pts": 80,
+     "credit": "2013"
+    },
+    {
+     "a": "Izod Center",
+     "pts": 80,
+     "credit": "New Jersey, 2012 and 2013"
+    },
+    {
+     "a": "Allstate Arena",
+     "pts": 80,
+     "credit": "Chicago, 2012"
+    },
+    {
+     "a": "Amway Center",
+     "pts": 80,
+     "credit": "Orlando, 2012"
+    },
+    {
+     "a": "Gibson Amphitheatre",
+     "pts": 80,
+     "credit": "Los Angeles, 2012"
+    },
+    {
+     "a": "Wolverhampton Civic Hall",
+     "pts": 80,
+     "aka": [
+      "wolverhampton civic"
+     ],
+     "credit": "LIAM'S HOMETOWN ♥ (2011)"
+    },
+    {
+     "a": "O2 Apollo Manchester",
+     "pts": 80,
+     "aka": [
+      "manchester apollo"
+     ],
+     "credit": "2011"
+    },
+    {
+     "a": "National Indoor Arena",
+     "pts": 80,
+     "aka": [
+      "barclaycard arena",
+      "utilita arena birmingham"
+     ],
+     "credit": "Birmingham, 2011 and 2015"
+    },
+    {
+     "a": "Motorpoint Arena Cardiff",
+     "pts": 80,
+     "aka": [
+      "cardiff international arena",
+      "utilita arena cardiff"
+     ],
+     "credit": "2012 and 2013"
+    },
+    {
+     "a": "Sheffield Arena",
+     "pts": 80,
+     "aka": [
+      "motorpoint arena sheffield",
+      "utilita arena sheffield"
+     ],
+     "credit": "2013 and 2015"
+    },
+    {
+     "a": "Metro Radio Arena",
+     "pts": 80,
+     "aka": [
+      "utilita arena newcastle"
+     ],
+     "credit": "Newcastle, 2013 and 2015"
+    },
+    {
+     "a": "LG Arena",
+     "pts": 80,
+     "aka": [
+      "resorts world arena"
+     ],
+     "credit": "Birmingham, 2013"
+    },
+    {
+     "a": "Capital FM Arena",
+     "pts": 80,
+     "aka": [
+      "motorpoint arena nottingham"
+     ],
+     "credit": "Nottingham, 2013"
+    },
+    {
+     "a": "SECC",
+     "pts": 80,
+     "aka": [
+      "sec centre",
+      "scottish exhibition and conference centre"
+     ],
+     "credit": "Glasgow, 2013"
+    },
+    {
+     "a": "Clyde Auditorium",
+     "pts": 100,
+     "aka": [
+      "the armadillo"
+     ],
+     "credit": "Glasgow, 2012"
+    },
+    {
+     "a": "Watford Colosseum",
+     "pts": 100,
+     "credit": "2011 — the very first UAN Tour show!!"
+    },
+    {
+     "a": "Cliffs Pavilion",
+     "pts": 100,
+     "credit": "Westcliff-on-Sea, 2011"
+    },
+    {
+     "a": "Bournemouth International Centre",
+     "pts": 100,
+     "aka": [
+      "bic"
+     ],
+     "credit": "2011"
+    },
+    {
+     "a": "Plymouth Pavilions",
+     "pts": 100,
+     "credit": "2011"
+    },
+    {
+     "a": "Nottingham Royal Concert Hall",
+     "pts": 100,
+     "credit": "2011"
+    },
+    {
+     "a": "Brighton Centre",
+     "pts": 100,
+     "credit": "2011"
+    },
+    {
+     "a": "Newcastle City Hall",
+     "pts": 100,
+     "credit": "2012"
+    },
+    {
+     "a": "Blackpool Opera House",
+     "pts": 100,
+     "credit": "2012"
+    },
+    {
+     "a": "Sheffield City Hall",
+     "pts": 100,
+     "credit": "2012"
+    },
+    {
+     "a": "Waterfront Hall",
+     "pts": 100,
+     "credit": "Belfast, 2012"
+    },
+    {
+     "a": "Hordern Pavilion",
+     "pts": 100,
+     "credit": "Sydney, 2012"
+    },
+    {
+     "a": "Hisense Arena",
+     "pts": 100,
+     "aka": [
+      "john cain arena"
+     ],
+     "credit": "Melbourne, 2012"
+    },
+    {
+     "a": "Mohegan Sun Arena",
+     "pts": 100,
+     "credit": "Connecticut, 2012"
+    },
+    {
+     "a": "Patriot Center",
+     "pts": 100,
+     "aka": [
+      "eaglebank arena"
+     ],
+     "credit": "Virginia, 2012"
+    },
+    {
+     "a": "Fox Theatre",
+     "pts": 100,
+     "credit": "Detroit, 2012"
+    },
+    {
+     "a": "Viejas Arena",
+     "pts": 100,
+     "credit": "San Diego, 2012"
+    },
+    {
+     "a": "Paramount Theatre",
+     "pts": 100,
+     "credit": "Oakland, 2012"
+    },
+    {
+     "a": "Molson Canadian Amphitheatre",
+     "pts": 100,
+     "aka": [
+      "budweiser stage"
+     ],
+     "credit": "Toronto, 2012"
+    },
+    {
+     "a": "Gexa Energy Pavilion",
+     "pts": 100,
+     "credit": "Dallas, 2012"
+    },
+    {
+     "a": "Galaxie Amnéville",
+     "pts": 100,
+     "aka": [
+      "galaxie amneville"
+     ],
+     "credit": "Metz, 2013"
+    },
+    {
+     "a": "Jyske Bank Boxen",
+     "pts": 100,
+     "credit": "Herning, 2013"
+    },
+    {
+     "a": "Telenor Arena",
+     "pts": 100,
+     "credit": "Oslo, 2013"
+    },
+    {
+     "a": "Forum Copenhagen",
+     "pts": 100,
+     "credit": "2013"
+    },
+    {
+     "a": "König Pilsener Arena",
+     "pts": 100,
+     "aka": [
+      "konig pilsener arena",
+      "rudolf weber-arena"
+     ],
+     "credit": "Oberhausen, 2013"
+    },
+    {
+     "a": "O2 World Hamburg",
+     "pts": 100,
+     "aka": [
+      "barclays arena"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "Palacio Vistalegre",
+     "pts": 100,
+     "credit": "Madrid, 2013"
+    },
+    {
+     "a": "Maverik Center",
+     "pts": 100,
+     "credit": "Utah, 2013"
+    },
+    {
+     "a": "Sleep Train Amphitheatre",
+     "pts": 100,
+     "credit": "Chula Vista, 2013"
+    },
+    {
+     "a": "Adelaide Entertainment Centre",
+     "pts": 100,
+     "credit": "2013"
+    },
+    {
+     "a": "Stade de Suisse",
+     "pts": 100,
+     "aka": [
+      "wankdorf"
+     ],
+     "credit": "Bern, 2014"
+    },
+    {
+     "a": "José Amalfitani Stadium",
+     "pts": 100,
+     "aka": [
+      "estadio jose amalfitani",
+      "velez sarsfield stadium"
+     ],
+     "credit": "Buenos Aires, 2014"
+    },
+    {
+     "a": "Parque dos Atletas",
+     "pts": 100,
+     "credit": "Rio, 2014"
+    },
+    {
+     "a": "CASA Arena Horsens",
+     "pts": 100,
+     "credit": "Denmark, 2015"
+    },
+    {
+     "a": "The Sevens Stadium",
+     "pts": 100,
+     "aka": [
+      "the sevens"
+     ],
+     "credit": "Dubai, 2015"
+    },
+    {
+     "a": "Gelora Bung Karno Stadium",
+     "pts": 100,
+     "aka": [
+      "gelora bung karno"
+     ],
+     "credit": "Jakarta, 2015"
+    },
+    {
+     "a": "Rajamangala Stadium",
+     "pts": 100,
+     "credit": "Bangkok, 2015"
+    },
+    {
+     "a": "AsiaWorld–Arena",
+     "pts": 100,
+     "aka": [
+      "asiaworld arena",
+      "asia world arena"
+     ],
+     "credit": "Hong Kong, 2015"
+    },
+    {
+     "a": "SM Mall of Asia Arena",
+     "pts": 100,
+     "aka": [
+      "mall of asia",
+      "moa arena",
+      "sm mall of asia concert grounds"
+     ],
+     "credit": "Manila, 2015"
+    },
+    {
+     "a": "AAMI Stadium",
+     "pts": 100,
+     "aka": [
+      "football park"
+     ],
+     "credit": "Adelaide, 2015"
+    },
+    {
+     "a": "Domain Stadium",
+     "pts": 100,
+     "aka": [
+      "subiaco oval"
+     ],
+     "credit": "Perth, 2015"
+    }
+   ],
+   "decoys": [
+    "Hollywood Bowl",
+    "Red Rocks",
+    "Glastonbury",
+    "Coachella",
+    "Old Trafford",
+    "Anfield",
+    "Yankee Stadium",
+    "Dodger Stadium"
+   ]
+  }
+ ]
+}

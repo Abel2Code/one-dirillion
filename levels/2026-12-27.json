@@ -1,0 +1,2331 @@
+{
+ "quiz": 19,
+ "date": "2026-12-27",
+ "questions": [
+  {
+   "host": "louis",
+   "prompt": "name a 1D song with \"I\", \"me\" or \"my\" in the title",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "no I, me or my in that one!!",
+   "answers": [
+    {
+     "a": "Story of My Life",
+     "pts": 10
+    },
+    {
+     "a": "You & I",
+     "pts": 25
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 25
+    },
+    {
+     "a": "Drag Me Down",
+     "pts": 25
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 40
+    },
+    {
+     "a": "Change My Mind",
+     "pts": 40
+    },
+    {
+     "a": "I Would",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60
+    },
+    {
+     "a": "Rock Me",
+     "pts": 60
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a Disney song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that from a Disney movie??",
+   "dictLine": "that's {by}, not Disney!!",
+   "nope": {
+    "All Star": "that's Shrek!! (DreamWorks, not Disney)",
+    "I'm a Believer": "that's Shrek!! (DreamWorks)",
+    "Once Upon a December": "Anastasia's not Disney!! (it's Fox)",
+    "Journey to the Past": "Anastasia's not Disney!!",
+    "My Heart Will Go On": "Titanic!! not Disney",
+    "The Greatest Show": "Greatest Showman's not Disney!!",
+    "This Is Me": "Greatest Showman's not Disney!!",
+    "Can't Stop the Feeling!": "Trolls is DreamWorks!!"
+   },
+   "answers": [
+    {
+     "a": "Let It Go",
+     "pts": 10,
+     "credit": "Frozen"
+    },
+    {
+     "a": "A Whole New World",
+     "pts": 25,
+     "credit": "Aladdin · ZAYN sang it (2019, with Zhavia Ward)!!"
+    },
+    {
+     "a": "Hakuna Matata",
+     "pts": 25,
+     "credit": "The Lion King"
+    },
+    {
+     "a": "Under the Sea",
+     "pts": 25,
+     "credit": "The Little Mermaid"
+    },
+    {
+     "a": "Circle of Life",
+     "pts": 25,
+     "credit": "The Lion King"
+    },
+    {
+     "a": "How Far I'll Go",
+     "pts": 25,
+     "aka": [
+      "how far ill go"
+     ],
+     "credit": "Moana"
+    },
+    {
+     "a": "We Don't Talk About Bruno",
+     "pts": 25,
+     "aka": [
+      "we dont talk about bruno"
+     ],
+     "credit": "Encanto"
+    },
+    {
+     "a": "Part of Your World",
+     "pts": 25,
+     "credit": "The Little Mermaid"
+    },
+    {
+     "a": "Be Our Guest",
+     "pts": 25,
+     "credit": "Beauty and the Beast"
+    },
+    {
+     "a": "Can You Feel the Love Tonight",
+     "pts": 25,
+     "credit": "The Lion King"
+    },
+    {
+     "a": "Do You Want to Build a Snowman?",
+     "pts": 25,
+     "aka": [
+      "do you want to build a snowman"
+     ],
+     "credit": "Frozen"
+    },
+    {
+     "a": "You've Got a Friend in Me",
+     "pts": 40,
+     "aka": [
+      "youve got a friend in me"
+     ],
+     "credit": "Toy Story"
+    },
+    {
+     "a": "I Just Can't Wait to Be King",
+     "pts": 40,
+     "aka": [
+      "i just cant wait to be king"
+     ],
+     "credit": "The Lion King"
+    },
+    {
+     "a": "Beauty and the Beast",
+     "pts": 40,
+     "aka": [
+      "tale as old as time"
+     ],
+     "credit": "Beauty and the Beast"
+    },
+    {
+     "a": "Colors of the Wind",
+     "pts": 40,
+     "credit": "Pocahontas"
+    },
+    {
+     "a": "Reflection",
+     "pts": 40,
+     "credit": "Mulan"
+    },
+    {
+     "a": "I'll Make a Man Out of You",
+     "pts": 40,
+     "aka": [
+      "ill make a man out of you"
+     ],
+     "credit": "Mulan"
+    },
+    {
+     "a": "Friend Like Me",
+     "pts": 40,
+     "credit": "Aladdin"
+    },
+    {
+     "a": "Prince Ali",
+     "pts": 40,
+     "credit": "Aladdin"
+    },
+    {
+     "a": "The Bare Necessities",
+     "pts": 40,
+     "aka": [
+      "bare necessities"
+     ],
+     "credit": "The Jungle Book"
+    },
+    {
+     "a": "Supercalifragilisticexpialidocious",
+     "pts": 40,
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "A Spoonful of Sugar",
+     "pts": 40,
+     "aka": [
+      "spoonful of sugar"
+     ],
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "Bibbidi-Bobbidi-Boo",
+     "pts": 40,
+     "aka": [
+      "bibbidi bobbidi boo"
+     ],
+     "credit": "Cinderella"
+    },
+    {
+     "a": "When You Wish Upon a Star",
+     "pts": 40,
+     "credit": "Pinocchio"
+    },
+    {
+     "a": "Whistle While You Work",
+     "pts": 40,
+     "credit": "Snow White"
+    },
+    {
+     "a": "Heigh-Ho",
+     "pts": 40,
+     "aka": [
+      "heigh ho"
+     ],
+     "credit": "Snow White"
+    },
+    {
+     "a": "Kiss the Girl",
+     "pts": 40,
+     "credit": "The Little Mermaid"
+    },
+    {
+     "a": "Poor Unfortunate Souls",
+     "pts": 40,
+     "credit": "The Little Mermaid"
+    },
+    {
+     "a": "Go the Distance",
+     "pts": 40,
+     "credit": "Hercules"
+    },
+    {
+     "a": "You'll Be in My Heart",
+     "pts": 40,
+     "aka": [
+      "youll be in my heart"
+     ],
+     "credit": "Tarzan"
+    },
+    {
+     "a": "I See the Light",
+     "pts": 40,
+     "credit": "Tangled"
+    },
+    {
+     "a": "For the First Time in Forever",
+     "pts": 40,
+     "credit": "Frozen"
+    },
+    {
+     "a": "Love Is an Open Door",
+     "pts": 40,
+     "credit": "Frozen"
+    },
+    {
+     "a": "Into the Unknown",
+     "pts": 40,
+     "credit": "Frozen 2"
+    },
+    {
+     "a": "You're Welcome",
+     "pts": 40,
+     "aka": [
+      "youre welcome"
+     ],
+     "credit": "Moana"
+    },
+    {
+     "a": "Surface Pressure",
+     "pts": 40,
+     "credit": "Encanto"
+    },
+    {
+     "a": "Remember Me",
+     "pts": 40,
+     "credit": "Coco"
+    },
+    {
+     "a": "Try Everything",
+     "pts": 40,
+     "credit": "Zootopia"
+    },
+    {
+     "a": "Be Prepared",
+     "pts": 40,
+     "credit": "The Lion King"
+    },
+    {
+     "a": "Once Upon a Dream",
+     "pts": 40,
+     "credit": "Sleeping Beauty"
+    },
+    {
+     "a": "It's a Small World",
+     "pts": 40,
+     "aka": [
+      "its a small world"
+     ],
+     "credit": "the theme parks!!"
+    },
+    {
+     "a": "Life Is a Highway",
+     "pts": 40,
+     "credit": "Cars"
+    },
+    {
+     "a": "Breaking Free",
+     "pts": 40,
+     "credit": "High School Musical"
+    },
+    {
+     "a": "We're All in This Together",
+     "pts": 40,
+     "aka": [
+      "were all in this together"
+     ],
+     "credit": "High School Musical"
+    },
+    {
+     "a": "Get'cha Head in the Game",
+     "pts": 40,
+     "aka": [
+      "getcha head in the game"
+     ],
+     "credit": "High School Musical"
+    },
+    {
+     "a": "Start of Something New",
+     "pts": 40,
+     "credit": "High School Musical"
+    },
+    {
+     "a": "The Best of Both Worlds",
+     "pts": 40,
+     "aka": [
+      "best of both worlds"
+     ],
+     "credit": "Hannah Montana"
+    },
+    {
+     "a": "The Climb",
+     "pts": 40,
+     "credit": "Hannah Montana: The Movie"
+    },
+    {
+     "a": "I Wan'na Be Like You",
+     "pts": 60,
+     "aka": [
+      "i wanna be like you"
+     ],
+     "credit": "The Jungle Book"
+    },
+    {
+     "a": "Chim Chim Cher-ee",
+     "pts": 60,
+     "aka": [
+      "chim chim cheree"
+     ],
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "A Dream Is a Wish Your Heart Makes",
+     "pts": 60,
+     "credit": "Cinderella"
+    },
+    {
+     "a": "Someday My Prince Will Come",
+     "pts": 60,
+     "credit": "Snow White"
+    },
+    {
+     "a": "Gaston",
+     "pts": 60,
+     "credit": "Beauty and the Beast"
+    },
+    {
+     "a": "Belle",
+     "pts": 60,
+     "credit": "Beauty and the Beast"
+    },
+    {
+     "a": "I Won't Say (I'm in Love)",
+     "pts": 60,
+     "aka": [
+      "i wont say im in love",
+      "i wont say"
+     ],
+     "credit": "Hercules"
+    },
+    {
+     "a": "Zero to Hero",
+     "pts": 60,
+     "credit": "Hercules"
+    },
+    {
+     "a": "Almost There",
+     "pts": 60,
+     "credit": "The Princess and the Frog"
+    },
+    {
+     "a": "When Will My Life Begin",
+     "pts": 60,
+     "credit": "Tangled"
+    },
+    {
+     "a": "Mother Knows Best",
+     "pts": 60,
+     "credit": "Tangled"
+    },
+    {
+     "a": "Show Yourself",
+     "pts": 60,
+     "credit": "Frozen 2"
+    },
+    {
+     "a": "In Summer",
+     "pts": 60,
+     "credit": "Frozen"
+    },
+    {
+     "a": "Lost in the Woods",
+     "pts": 60,
+     "credit": "Frozen 2"
+    },
+    {
+     "a": "Shiny",
+     "pts": 60,
+     "credit": "Moana"
+    },
+    {
+     "a": "We Know the Way",
+     "pts": 60,
+     "credit": "Moana"
+    },
+    {
+     "a": "What Else Can I Do?",
+     "pts": 60,
+     "aka": [
+      "what else can i do"
+     ],
+     "credit": "Encanto"
+    },
+    {
+     "a": "The Family Madrigal",
+     "pts": 60,
+     "credit": "Encanto"
+    },
+    {
+     "a": "This Wish",
+     "pts": 60,
+     "credit": "Wish"
+    },
+    {
+     "a": "Un Poco Loco",
+     "pts": 60,
+     "credit": "Coco"
+    },
+    {
+     "a": "Cruella De Vil",
+     "pts": 60,
+     "credit": "101 Dalmatians"
+    },
+    {
+     "a": "Out There",
+     "pts": 60,
+     "credit": "The Hunchback of Notre Dame"
+    },
+    {
+     "a": "Hellfire",
+     "pts": 60,
+     "credit": "The Hunchback of Notre Dame"
+    },
+    {
+     "a": "Just Around the Riverbend",
+     "pts": 60,
+     "credit": "Pocahontas"
+    },
+    {
+     "a": "Everybody Wants to Be a Cat",
+     "pts": 60,
+     "credit": "The Aristocats"
+    },
+    {
+     "a": "Feed the Birds",
+     "pts": 60,
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "Let's Go Fly a Kite",
+     "pts": 60,
+     "aka": [
+      "lets go fly a kite"
+     ],
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "I've Got No Strings",
+     "pts": 60,
+     "aka": [
+      "ive got no strings"
+     ],
+     "credit": "Pinocchio"
+    },
+    {
+     "a": "Yo Ho (A Pirate's Life for Me)",
+     "pts": 60,
+     "aka": [
+      "yo ho",
+      "a pirates life for me"
+     ],
+     "credit": "Pirates of the Caribbean (the ride!!)"
+    },
+    {
+     "a": "When She Loved Me",
+     "pts": 60,
+     "credit": "Toy Story 2"
+    },
+    {
+     "a": "Hawaiian Roller Coaster Ride",
+     "pts": 60,
+     "credit": "Lilo & Stitch"
+    },
+    {
+     "a": "Bop to the Top",
+     "pts": 60,
+     "credit": "High School Musical"
+    },
+    {
+     "a": "What Time Is It",
+     "pts": 60,
+     "credit": "High School Musical 2"
+    },
+    {
+     "a": "Fabulous",
+     "pts": 60,
+     "credit": "High School Musical 2"
+    },
+    {
+     "a": "Gotta Go My Own Way",
+     "pts": 60,
+     "credit": "High School Musical 2"
+    },
+    {
+     "a": "Nobody's Perfect",
+     "pts": 60,
+     "aka": [
+      "nobodys perfect"
+     ],
+     "credit": "Hannah Montana"
+    },
+    {
+     "a": "Rotten to the Core",
+     "pts": 60,
+     "credit": "Descendants"
+    },
+    {
+     "a": "Something There",
+     "pts": 80,
+     "credit": "Beauty and the Beast"
+    },
+    {
+     "a": "Two Worlds",
+     "pts": 80,
+     "credit": "Tarzan"
+    },
+    {
+     "a": "Strangers Like Me",
+     "pts": 80,
+     "credit": "Tarzan"
+    },
+    {
+     "a": "Son of Man",
+     "pts": 80,
+     "credit": "Tarzan"
+    },
+    {
+     "a": "Friends on the Other Side",
+     "pts": 80,
+     "credit": "The Princess and the Frog"
+    },
+    {
+     "a": "Fixer Upper",
+     "pts": 80,
+     "credit": "Frozen"
+    },
+    {
+     "a": "Dos Oruguitas",
+     "pts": 80,
+     "credit": "Encanto"
+    },
+    {
+     "a": "Waiting on a Miracle",
+     "pts": 80,
+     "credit": "Encanto"
+    },
+    {
+     "a": "God Help the Outcasts",
+     "pts": 80,
+     "credit": "The Hunchback of Notre Dame"
+    },
+    {
+     "a": "Topsy Turvy",
+     "pts": 80,
+     "credit": "The Hunchback of Notre Dame"
+    },
+    {
+     "a": "He Lives in You",
+     "pts": 80,
+     "credit": "The Lion King II"
+    },
+    {
+     "a": "The Siamese Cat Song",
+     "pts": 80,
+     "aka": [
+      "siamese cat song"
+     ],
+     "credit": "Lady and the Tramp"
+    },
+    {
+     "a": "Oo-De-Lally",
+     "pts": 80,
+     "aka": [
+      "oo de lally"
+     ],
+     "credit": "Robin Hood"
+    },
+    {
+     "a": "Bella Notte",
+     "pts": 80,
+     "credit": "Lady and the Tramp"
+    },
+    {
+     "a": "Step in Time",
+     "pts": 80,
+     "credit": "Mary Poppins"
+    },
+    {
+     "a": "Baby Mine",
+     "pts": 80,
+     "credit": "Dumbo"
+    },
+    {
+     "a": "Pink Elephants on Parade",
+     "pts": 80,
+     "credit": "Dumbo"
+    },
+    {
+     "a": "Real Gone",
+     "pts": 80,
+     "credit": "Cars"
+    },
+    {
+     "a": "Strange Things",
+     "pts": 80,
+     "credit": "Toy Story"
+    },
+    {
+     "a": "He Mele No Lilo",
+     "pts": 80,
+     "credit": "Lilo & Stitch"
+    },
+    {
+     "a": "He Could Be the One",
+     "pts": 80,
+     "credit": "Hannah Montana"
+    },
+    {
+     "a": "Ways to Be Wicked",
+     "pts": 80,
+     "credit": "Descendants 2"
+    },
+    {
+     "a": "Savages",
+     "pts": 100,
+     "credit": "Pocahontas"
+    },
+    {
+     "a": "Shadowland",
+     "pts": 100,
+     "credit": "The Lion King (Broadway)"
+    },
+    {
+     "a": "Little April Shower",
+     "pts": 100,
+     "credit": "Bambi"
+    },
+    {
+     "a": "Grim Grinning Ghosts",
+     "pts": 100,
+     "credit": "the Haunted Mansion"
+    },
+    {
+     "a": "I'm Still Here",
+     "pts": 100,
+     "aka": [
+      "im still here"
+     ],
+     "credit": "Treasure Planet"
+    },
+    {
+     "a": "Trashin' the Camp",
+     "pts": 100,
+     "aka": [
+      "trashin the camp"
+     ],
+     "credit": "Tarzan"
+    }
+   ],
+   "decoys": [
+    "All Star",
+    "I'm a Believer",
+    "Once Upon a December",
+    "Journey to the Past",
+    "My Heart Will Go On",
+    "The Greatest Show",
+    "This Is Me",
+    "Can't Stop the Feeling!"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a Marvel superhero",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a Marvel hero!!",
+   "nope": {
+    "Batman": "that's DC!!",
+    "Superman": "that's DC!!",
+    "Wonder Woman": "that's DC!!",
+    "The Flash": "that's DC!!",
+    "Flash": "that's DC!!",
+    "Aquaman": "that's DC!!",
+    "Green Lantern": "that's DC!!",
+    "Robin": "that's DC!!",
+    "Supergirl": "that's DC!!",
+    "Cyborg": "that's DC!!",
+    "Shazam": "that's DC!!",
+    "Harley Quinn": "that's DC!!",
+    "Thanos": "VILLAIN!!",
+    "Magneto": "villain!! (mostly)",
+    "Joker": "DC and a villain lol",
+    "Ultron": "VILLAIN!!",
+    "Red Skull": "VILLAIN!!",
+    "Green Goblin": "VILLAIN!!",
+    "Kang": "VILLAIN!!",
+    "Galactus": "VILLAIN!!"
+   },
+   "answers": [
+    {
+     "a": "Spider-Man",
+     "pts": 10,
+     "aka": [
+      "spiderman",
+      "spider man",
+      "peter parker"
+     ]
+    },
+    {
+     "a": "Iron Man",
+     "pts": 10,
+     "aka": [
+      "ironman",
+      "tony stark"
+     ]
+    },
+    {
+     "a": "Captain America",
+     "pts": 25,
+     "aka": [
+      "cap",
+      "steve rogers"
+     ]
+    },
+    {
+     "a": "Thor",
+     "pts": 25
+    },
+    {
+     "a": "Hulk",
+     "pts": 25,
+     "aka": [
+      "the hulk",
+      "bruce banner",
+      "the incredible hulk"
+     ]
+    },
+    {
+     "a": "Black Widow",
+     "pts": 25,
+     "aka": [
+      "natasha romanoff"
+     ]
+    },
+    {
+     "a": "Wolverine",
+     "pts": 25,
+     "aka": [
+      "logan"
+     ]
+    },
+    {
+     "a": "Black Panther",
+     "pts": 25,
+     "aka": [
+      "tchalla",
+      "t'challa"
+     ]
+    },
+    {
+     "a": "Deadpool",
+     "pts": 25
+    },
+    {
+     "a": "Doctor Strange",
+     "pts": 40,
+     "aka": [
+      "dr strange",
+      "dr. strange"
+     ]
+    },
+    {
+     "a": "Captain Marvel",
+     "pts": 40,
+     "aka": [
+      "carol danvers"
+     ]
+    },
+    {
+     "a": "Hawkeye",
+     "pts": 40,
+     "aka": [
+      "clint barton"
+     ]
+    },
+    {
+     "a": "Ant-Man",
+     "pts": 40,
+     "aka": [
+      "antman",
+      "ant man",
+      "scott lang"
+     ]
+    },
+    {
+     "a": "Scarlet Witch",
+     "pts": 40,
+     "aka": [
+      "wanda",
+      "wanda maximoff"
+     ]
+    },
+    {
+     "a": "Vision",
+     "pts": 40
+    },
+    {
+     "a": "Star-Lord",
+     "pts": 40,
+     "aka": [
+      "starlord",
+      "star lord",
+      "peter quill"
+     ]
+    },
+    {
+     "a": "Groot",
+     "pts": 40,
+     "aka": [
+      "i am groot"
+     ]
+    },
+    {
+     "a": "Rocket",
+     "pts": 40,
+     "aka": [
+      "rocket raccoon"
+     ]
+    },
+    {
+     "a": "Gamora",
+     "pts": 40
+    },
+    {
+     "a": "Storm",
+     "pts": 40
+    },
+    {
+     "a": "Professor X",
+     "pts": 40,
+     "aka": [
+      "charles xavier",
+      "professor xavier"
+     ]
+    },
+    {
+     "a": "Falcon",
+     "pts": 40,
+     "aka": [
+      "the falcon",
+      "sam wilson"
+     ]
+    },
+    {
+     "a": "Winter Soldier",
+     "pts": 40,
+     "aka": [
+      "bucky",
+      "bucky barnes"
+     ]
+    },
+    {
+     "a": "Daredevil",
+     "pts": 40
+    },
+    {
+     "a": "Nick Fury",
+     "pts": 40
+    },
+    {
+     "a": "Miles Morales",
+     "pts": 40
+    },
+    {
+     "a": "Loki",
+     "pts": 40,
+     "credit": "more of a villain, but we'll allow it!!"
+    },
+    {
+     "a": "Drax",
+     "pts": 60,
+     "aka": [
+      "drax the destroyer"
+     ]
+    },
+    {
+     "a": "Cyclops",
+     "pts": 60
+    },
+    {
+     "a": "Jean Grey",
+     "pts": 60
+    },
+    {
+     "a": "Rogue",
+     "pts": 60
+    },
+    {
+     "a": "Gambit",
+     "pts": 60
+    },
+    {
+     "a": "Beast",
+     "pts": 60
+    },
+    {
+     "a": "Nightcrawler",
+     "pts": 60
+    },
+    {
+     "a": "War Machine",
+     "pts": 60
+    },
+    {
+     "a": "Shang-Chi",
+     "pts": 60,
+     "aka": [
+      "shang chi"
+     ]
+    },
+    {
+     "a": "Ms. Marvel",
+     "pts": 60,
+     "aka": [
+      "ms marvel",
+      "kamala khan"
+     ]
+    },
+    {
+     "a": "She-Hulk",
+     "pts": 60,
+     "aka": [
+      "she hulk"
+     ]
+    },
+    {
+     "a": "Moon Knight",
+     "pts": 60
+    },
+    {
+     "a": "Punisher",
+     "pts": 60,
+     "aka": [
+      "the punisher"
+     ]
+    },
+    {
+     "a": "Luke Cage",
+     "pts": 60
+    },
+    {
+     "a": "Jessica Jones",
+     "pts": 60
+    },
+    {
+     "a": "Iron Fist",
+     "pts": 60
+    },
+    {
+     "a": "Blade",
+     "pts": 60
+    },
+    {
+     "a": "Ghost Rider",
+     "pts": 60
+    },
+    {
+     "a": "Silver Surfer",
+     "pts": 60
+    },
+    {
+     "a": "Mister Fantastic",
+     "pts": 60,
+     "aka": [
+      "mr fantastic",
+      "reed richards"
+     ]
+    },
+    {
+     "a": "Invisible Woman",
+     "pts": 60,
+     "aka": [
+      "sue storm"
+     ]
+    },
+    {
+     "a": "Human Torch",
+     "pts": 60,
+     "aka": [
+      "johnny storm"
+     ]
+    },
+    {
+     "a": "The Thing",
+     "pts": 60,
+     "aka": [
+      "thing",
+      "ben grimm"
+     ]
+    },
+    {
+     "a": "Wasp",
+     "pts": 60,
+     "aka": [
+      "the wasp"
+     ]
+    },
+    {
+     "a": "Quicksilver",
+     "pts": 60
+    },
+    {
+     "a": "Mantis",
+     "pts": 60
+    },
+    {
+     "a": "Nebula",
+     "pts": 60
+    },
+    {
+     "a": "Okoye",
+     "pts": 60
+    },
+    {
+     "a": "Shuri",
+     "pts": 60
+    },
+    {
+     "a": "Valkyrie",
+     "pts": 60
+    },
+    {
+     "a": "Kate Bishop",
+     "pts": 60
+    },
+    {
+     "a": "Yelena Belova",
+     "pts": 60,
+     "aka": [
+      "yelena"
+     ]
+    },
+    {
+     "a": "Spider-Gwen",
+     "pts": 60,
+     "aka": [
+      "spider gwen",
+      "ghost-spider",
+      "gwen stacy"
+     ]
+    },
+    {
+     "a": "Venom",
+     "pts": 60,
+     "credit": "antihero... we'll allow it"
+    },
+    {
+     "a": "Sersi",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Ikaris",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Thena",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Kingo",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Makkari",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Druig",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Phastos",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Gilgamesh",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Ajak",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Sprite",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "America Chavez",
+     "pts": 80
+    },
+    {
+     "a": "Squirrel Girl",
+     "pts": 80
+    },
+    {
+     "a": "Colossus",
+     "pts": 80
+    },
+    {
+     "a": "Kitty Pryde",
+     "pts": 80,
+     "aka": [
+      "shadowcat"
+     ]
+    },
+    {
+     "a": "Psylocke",
+     "pts": 80
+    },
+    {
+     "a": "Emma Frost",
+     "pts": 80
+    },
+    {
+     "a": "Cable",
+     "pts": 80
+    },
+    {
+     "a": "Domino",
+     "pts": 80
+    },
+    {
+     "a": "Jubilee",
+     "pts": 80
+    },
+    {
+     "a": "Iceman",
+     "pts": 80
+    },
+    {
+     "a": "Angel",
+     "pts": 80
+    },
+    {
+     "a": "Adam Warlock",
+     "pts": 80
+    },
+    {
+     "a": "Sentry",
+     "pts": 80
+    },
+    {
+     "a": "Hercules",
+     "pts": 80
+    },
+    {
+     "a": "Black Bolt",
+     "pts": 80
+    },
+    {
+     "a": "Namor",
+     "pts": 80
+    },
+    {
+     "a": "Echo",
+     "pts": 80
+    },
+    {
+     "a": "Wonder Man",
+     "pts": 80
+    },
+    {
+     "a": "Wiccan",
+     "pts": 80
+    },
+    {
+     "a": "Ironheart",
+     "pts": 80
+    },
+    {
+     "a": "Red Hulk",
+     "pts": 80
+    },
+    {
+     "a": "Eros",
+     "pts": 100,
+     "aka": [
+      "starfox"
+     ],
+     "credit": "HARRY!! (Eternals, 2021)"
+    },
+    {
+     "a": "Pip the Troll",
+     "pts": 100,
+     "aka": [
+      "pip"
+     ],
+     "credit": "Eros's sidekick, in Harry's scene!!"
+    },
+    {
+     "a": "Havok",
+     "pts": 100
+    },
+    {
+     "a": "Polaris",
+     "pts": 100
+    },
+    {
+     "a": "Dazzler",
+     "pts": 100
+    },
+    {
+     "a": "Moondragon",
+     "pts": 100
+    },
+    {
+     "a": "Captain Britain",
+     "pts": 100
+    },
+    {
+     "a": "Medusa",
+     "pts": 100
+    },
+    {
+     "a": "White Tiger",
+     "pts": 100
+    },
+    {
+     "a": "Cloak",
+     "pts": 100
+    },
+    {
+     "a": "Dagger",
+     "pts": 100
+    },
+    {
+     "a": "Hulkling",
+     "pts": 100
+    },
+    {
+     "a": "Speed",
+     "pts": 100
+    },
+    {
+     "a": "Crystal",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Batman",
+    "Superman",
+    "Wonder Woman",
+    "The Flash",
+    "Flash",
+    "Aquaman",
+    "Green Lantern",
+    "Robin",
+    "Supergirl",
+    "Cyborg",
+    "Shazam",
+    "Harley Quinn",
+    "Thanos",
+    "Magneto",
+    "Joker",
+    "Ultron",
+    "Red Skull",
+    "Green Goblin",
+    "Kang",
+    "Galactus"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name an award show where Harry won something (solo!)",
+   "pool": "own",
+   "dict": "awards",
+   "why": "Harry hasn't won there (solo)!!",
+   "nope": {
+    "BBC Music Awards": "nominated (2017), never won!!",
+    "Mercury Prize": "nominated (2022), didn't win!!",
+    "Academy Awards": "no Oscar (yet)!!",
+    "Oscars": "no Oscar (yet)!!",
+    "Emmy Awards": "no Emmy!!",
+    "Golden Globe Awards": "no Golden Globe!!",
+    "Critics' Choice Movie Awards": "nominated (2017)!!",
+    "Golden Globes": "no Golden Globe!!",
+    "Emmys": "no Emmy!!"
+   },
+   "answers": [
+    {
+     "a": "Grammy Awards",
+     "pts": 10,
+     "aka": [
+      "grammys",
+      "the grammys",
+      "grammy"
+     ],
+     "credit": "2021 and 2023 (Album of the Year!!)"
+    },
+    {
+     "a": "Brit Awards",
+     "pts": 25,
+     "aka": [
+      "brits",
+      "the brits",
+      "brit awards",
+      "brit"
+     ],
+     "credit": "2018, 2021, 2023"
+    },
+    {
+     "a": "MTV Video Music Awards",
+     "pts": 25,
+     "aka": [
+      "vmas",
+      "vma",
+      "the vmas",
+      "mtv vmas"
+     ],
+     "credit": "2021 and 2022"
+    },
+    {
+     "a": "American Music Awards",
+     "pts": 25,
+     "aka": [
+      "amas",
+      "ama",
+      "the amas"
+     ],
+     "credit": "2020 and 2022"
+    },
+    {
+     "a": "Billboard Music Awards",
+     "pts": 40,
+     "aka": [
+      "bbmas",
+      "billboard awards"
+     ],
+     "credit": "2020"
+    },
+    {
+     "a": "iHeartRadio Music Awards",
+     "pts": 40,
+     "aka": [
+      "iheartradio awards",
+      "iheart awards"
+     ],
+     "credit": "2018–2023"
+    },
+    {
+     "a": "People's Choice Awards",
+     "pts": 40,
+     "aka": [
+      "peoples choice",
+      "pcas"
+     ],
+     "credit": "2018, 2019, 2022"
+    },
+    {
+     "a": "Teen Choice Awards",
+     "pts": 40,
+     "aka": [
+      "teen choice",
+      "tcas"
+     ],
+     "credit": "2017 and 2018"
+    },
+    {
+     "a": "Nickelodeon Kids' Choice Awards",
+     "pts": 40,
+     "aka": [
+      "kids choice awards",
+      "kcas",
+      "kids choice"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "MTV Europe Music Awards",
+     "pts": 40,
+     "aka": [
+      "emas",
+      "mtv emas",
+      "ema"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "ARIA Music Awards",
+     "pts": 60,
+     "aka": [
+      "arias",
+      "aria awards"
+     ],
+     "credit": "2017, 2020, 2022"
+    },
+    {
+     "a": "Juno Awards",
+     "pts": 60,
+     "aka": [
+      "junos"
+     ],
+     "credit": "2021 and 2023"
+    },
+    {
+     "a": "Ivor Novello Awards",
+     "pts": 60,
+     "aka": [
+      "ivors",
+      "ivor novellos"
+     ],
+     "credit": "2021 and 2023"
+    },
+    {
+     "a": "Global Awards",
+     "pts": 60,
+     "credit": "2020, 2021, 2023"
+    },
+    {
+     "a": "The Fashion Awards",
+     "pts": 80,
+     "aka": [
+      "british fashion awards",
+      "fashion awards"
+     ],
+     "credit": "2013"
+    },
+    {
+     "a": "BMI Pop Awards",
+     "pts": 80,
+     "aka": [
+      "bmi awards"
+     ],
+     "credit": "2018, 2022, 2023"
+    },
+    {
+     "a": "iHeartRadio Titanium Awards",
+     "pts": 80,
+     "aka": [
+      "titanium awards"
+     ],
+     "credit": "2020–2022"
+    },
+    {
+     "a": "Music Week Awards",
+     "pts": 80,
+     "credit": "2020"
+    },
+    {
+     "a": "MTV Millennial Awards",
+     "pts": 80,
+     "aka": [
+      "mtv miaw",
+      "miaw"
+     ],
+     "credit": "2021"
+    },
+    {
+     "a": "Los 40 Music Awards",
+     "pts": 80,
+     "aka": [
+      "los 40"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "NRJ Music Awards",
+     "pts": 80,
+     "aka": [
+      "nrj awards"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "Webby Awards",
+     "pts": 80,
+     "aka": [
+      "webbys"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "Pollstar Awards",
+     "pts": 80,
+     "credit": "2021 and 2023"
+    },
+    {
+     "a": "Variety Hitmakers",
+     "pts": 80,
+     "aka": [
+      "variety hitmakers awards",
+      "variety's hitmakers awards"
+     ],
+     "credit": "2020"
+    },
+    {
+     "a": "Silver Clef Awards",
+     "pts": 80,
+     "aka": [
+      "silver clef"
+     ],
+     "credit": "2018"
+    },
+    {
+     "a": "UK Music Video Awards",
+     "pts": 80,
+     "aka": [
+      "ukmva",
+      "uk mvas"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "NME Awards",
+     "pts": 80,
+     "aka": [
+      "nme"
+     ],
+     "credit": "2013 and 2014 (back in the 1D days)"
+    },
+    {
+     "a": "Swiss Music Awards",
+     "pts": 100,
+     "credit": "2023"
+    },
+    {
+     "a": "APRA Music Awards",
+     "pts": 100,
+     "aka": [
+      "apra awards"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "British Arrows",
+     "pts": 100,
+     "credit": "2023"
+    },
+    {
+     "a": "Clio Awards",
+     "pts": 100,
+     "aka": [
+      "clios"
+     ],
+     "credit": "2020"
+    },
+    {
+     "a": "D&AD Awards",
+     "pts": 100,
+     "aka": [
+      "d&ad",
+      "d and ad awards"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "Gaffa Awards",
+     "pts": 100,
+     "aka": [
+      "gaffa"
+     ],
+     "credit": "2021 and 2023"
+    },
+    {
+     "a": "Hits FM Music Awards",
+     "pts": 100,
+     "credit": "2022"
+    },
+    {
+     "a": "MTV Video Music Awards Japan",
+     "pts": 100,
+     "aka": [
+      "mtv vmaj",
+      "vmaj"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "Music Producers Guild Awards",
+     "pts": 100,
+     "aka": [
+      "mpg awards"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "MVPA Awards",
+     "pts": 100,
+     "credit": "2020 and 2022"
+    },
+    {
+     "a": "Premios MUSA",
+     "pts": 100,
+     "credit": "2022"
+    },
+    {
+     "a": "Premios Odeón",
+     "pts": 100,
+     "aka": [
+      "premios odeon"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "Qmusic Top 40 Awards",
+     "pts": 100,
+     "aka": [
+      "qmusic awards"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "RTHK International Pop Poll Awards",
+     "pts": 100,
+     "aka": [
+      "rthk awards"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "TIFF Tribute Awards",
+     "pts": 100,
+     "aka": [
+      "tiff tribute"
+     ],
+     "credit": "2022, with the My Policeman cast"
+    },
+    {
+     "a": "Žebřík Music Awards",
+     "pts": 100,
+     "aka": [
+      "zebrik",
+      "zebrik music awards"
+     ],
+     "credit": "2021 and 2023"
+    }
+   ],
+   "decoys": [
+    "BBC Music Awards",
+    "Mercury Prize",
+    "Academy Awards",
+    "Oscars",
+    "Emmy Awards",
+    "Golden Globe Awards",
+    "Critics' Choice Movie Awards",
+    "Golden Globes",
+    "Emmys"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a TV presenter or talk show host",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a TV presenter we know!!",
+   "nope": {
+    "Simon Cowell": "a JUDGE, not a presenter!!",
+    "Louis Walsh": "a JUDGE, not a presenter!!",
+    "Cheryl": "a JUDGE, not a presenter!!",
+    "Sharon Osbourne": "mostly a judge!!"
+   },
+   "answers": [
+    {
+     "a": "Ant & Dec",
+     "pts": 10,
+     "aka": [
+      "ant and dec",
+      "ant mcpartlin",
+      "declan donnelly",
+      "ant",
+      "dec"
+     ]
+    },
+    {
+     "a": "Holly Willoughby",
+     "pts": 25
+    },
+    {
+     "a": "Dermot O'Leary",
+     "pts": 25,
+     "aka": [
+      "dermot oleary"
+     ],
+     "credit": "hosted The X Factor in 1D's year!!"
+    },
+    {
+     "a": "Graham Norton",
+     "pts": 25
+    },
+    {
+     "a": "James Corden",
+     "pts": 25,
+     "credit": "Carpool Karaoke!!"
+    },
+    {
+     "a": "Jimmy Fallon",
+     "pts": 25
+    },
+    {
+     "a": "Ellen DeGeneres",
+     "pts": 25,
+     "aka": [
+      "ellen"
+     ]
+    },
+    {
+     "a": "Oprah Winfrey",
+     "pts": 25,
+     "aka": [
+      "oprah"
+     ]
+    },
+    {
+     "a": "Jimmy Kimmel",
+     "pts": 25
+    },
+    {
+     "a": "Ryan Seacrest",
+     "pts": 25
+    },
+    {
+     "a": "Claudia Winkleman",
+     "pts": 25
+    },
+    {
+     "a": "David Attenborough",
+     "pts": 25
+    },
+    {
+     "a": "Jeremy Clarkson",
+     "pts": 25
+    },
+    {
+     "a": "Jonathan Ross",
+     "pts": 40
+    },
+    {
+     "a": "Piers Morgan",
+     "pts": 40
+    },
+    {
+     "a": "Davina McCall",
+     "pts": 40
+    },
+    {
+     "a": "Tess Daly",
+     "pts": 40
+    },
+    {
+     "a": "Bruce Forsyth",
+     "pts": 40
+    },
+    {
+     "a": "Alan Carr",
+     "pts": 40,
+     "credit": "Chatty Man!!"
+    },
+    {
+     "a": "Rylan Clark",
+     "pts": 40,
+     "credit": "X Factor 2012!!"
+    },
+    {
+     "a": "Stacey Solomon",
+     "pts": 40
+    },
+    {
+     "a": "Fearne Cotton",
+     "pts": 40
+    },
+    {
+     "a": "Nick Grimshaw",
+     "pts": 40,
+     "credit": "Harry's bestie!!"
+    },
+    {
+     "a": "Greg James",
+     "pts": 40
+    },
+    {
+     "a": "Zoe Ball",
+     "pts": 40
+    },
+    {
+     "a": "Maya Jama",
+     "pts": 40
+    },
+    {
+     "a": "Emma Willis",
+     "pts": 40
+    },
+    {
+     "a": "Vernon Kay",
+     "pts": 40
+    },
+    {
+     "a": "Paddy McGuinness",
+     "pts": 40
+    },
+    {
+     "a": "Keith Lemon",
+     "pts": 40
+    },
+    {
+     "a": "Gary Lineker",
+     "pts": 40
+    },
+    {
+     "a": "Richard Hammond",
+     "pts": 40
+    },
+    {
+     "a": "James May",
+     "pts": 40
+    },
+    {
+     "a": "Lorraine Kelly",
+     "pts": 40
+    },
+    {
+     "a": "Gordon Ramsay",
+     "pts": 40
+    },
+    {
+     "a": "Michael McIntyre",
+     "pts": 40
+    },
+    {
+     "a": "Alison Hammond",
+     "pts": 40
+    },
+    {
+     "a": "Cat Deeley",
+     "pts": 40
+    },
+    {
+     "a": "Steve Harvey",
+     "pts": 40
+    },
+    {
+     "a": "Nick Cannon",
+     "pts": 40
+    },
+    {
+     "a": "Tyra Banks",
+     "pts": 40
+    },
+    {
+     "a": "Kelly Ripa",
+     "pts": 40
+    },
+    {
+     "a": "Kelly Clarkson",
+     "pts": 40
+    },
+    {
+     "a": "Drew Barrymore",
+     "pts": 40
+    },
+    {
+     "a": "Jay Leno",
+     "pts": 40
+    },
+    {
+     "a": "David Letterman",
+     "pts": 40
+    },
+    {
+     "a": "Conan O'Brien",
+     "pts": 40,
+     "aka": [
+      "conan obrien",
+      "conan"
+     ]
+    },
+    {
+     "a": "Stephen Colbert",
+     "pts": 40
+    },
+    {
+     "a": "Trevor Noah",
+     "pts": 40
+    },
+    {
+     "a": "Steve Irwin",
+     "pts": 40
+    },
+    {
+     "a": "Bear Grylls",
+     "pts": 40
+    },
+    {
+     "a": "Louis Theroux",
+     "pts": 40
+    },
+    {
+     "a": "Phillip Schofield",
+     "pts": 40
+    },
+    {
+     "a": "Caroline Flack",
+     "pts": 60,
+     "credit": "The Xtra Factor & Love Island"
+    },
+    {
+     "a": "Konnie Huq",
+     "pts": 60,
+     "credit": "hosted The Xtra Factor in 2010!!"
+    },
+    {
+     "a": "Olly Murs",
+     "pts": 60,
+     "credit": "The Xtra Factor"
+    },
+    {
+     "a": "Reggie Yates",
+     "pts": 60
+    },
+    {
+     "a": "Chris Moyles",
+     "pts": 60
+    },
+    {
+     "a": "Laura Whitmore",
+     "pts": 60
+    },
+    {
+     "a": "Gok Wan",
+     "pts": 60
+    },
+    {
+     "a": "Clare Balding",
+     "pts": 60
+    },
+    {
+     "a": "Alan Titchmarsh",
+     "pts": 60
+    },
+    {
+     "a": "Susanna Reid",
+     "pts": 60
+    },
+    {
+     "a": "Ben Shephard",
+     "pts": 60
+    },
+    {
+     "a": "Kate Garraway",
+     "pts": 60
+    },
+    {
+     "a": "Eamonn Holmes",
+     "pts": 60
+    },
+    {
+     "a": "Ruth Langsford",
+     "pts": 60
+    },
+    {
+     "a": "Richard Madeley",
+     "pts": 60
+    },
+    {
+     "a": "Terry Wogan",
+     "pts": 60
+    },
+    {
+     "a": "Noel Edmonds",
+     "pts": 60
+    },
+    {
+     "a": "Cilla Black",
+     "pts": 60
+    },
+    {
+     "a": "Chris Evans",
+     "pts": 60,
+     "credit": "the broadcaster!!"
+    },
+    {
+     "a": "Jamie Oliver",
+     "pts": 60
+    },
+    {
+     "a": "Noel Fielding",
+     "pts": 60
+    },
+    {
+     "a": "Sandi Toksvig",
+     "pts": 60
+    },
+    {
+     "a": "Mel Giedroyc",
+     "pts": 60
+    },
+    {
+     "a": "Sue Perkins",
+     "pts": 60
+    },
+    {
+     "a": "Romesh Ranganathan",
+     "pts": 60
+    },
+    {
+     "a": "Joel Dommett",
+     "pts": 60
+    },
+    {
+     "a": "Roman Kemp",
+     "pts": 60
+    },
+    {
+     "a": "Emma Bunton",
+     "pts": 60
+    },
+    {
+     "a": "Myleene Klass",
+     "pts": 60
+    },
+    {
+     "a": "Jeff Probst",
+     "pts": 60
+    },
+    {
+     "a": "Michael Strahan",
+     "pts": 60
+    },
+    {
+     "a": "Hoda Kotb",
+     "pts": 60
+    },
+    {
+     "a": "Savannah Guthrie",
+     "pts": 60
+    },
+    {
+     "a": "Al Roker",
+     "pts": 60
+    },
+    {
+     "a": "Robin Roberts",
+     "pts": 60
+    },
+    {
+     "a": "Wendy Williams",
+     "pts": 60
+    },
+    {
+     "a": "Andy Cohen",
+     "pts": 60
+    },
+    {
+     "a": "Carson Daly",
+     "pts": 60,
+     "credit": "The Voice!!"
+    },
+    {
+     "a": "Bob Barker",
+     "pts": 60
+    },
+    {
+     "a": "Drew Carey",
+     "pts": 60
+    },
+    {
+     "a": "Pat Sajak",
+     "pts": 60
+    },
+    {
+     "a": "Vanna White",
+     "pts": 60
+    },
+    {
+     "a": "Alex Trebek",
+     "pts": 60
+    },
+    {
+     "a": "Ken Jennings",
+     "pts": 60
+    },
+    {
+     "a": "Seth Meyers",
+     "pts": 60
+    },
+    {
+     "a": "John Oliver",
+     "pts": 60
+    },
+    {
+     "a": "Jon Stewart",
+     "pts": 60
+    },
+    {
+     "a": "Craig Ferguson",
+     "pts": 60
+    },
+    {
+     "a": "Chelsea Handler",
+     "pts": 60
+    },
+    {
+     "a": "Tom Bergeron",
+     "pts": 60
+    },
+    {
+     "a": "Patrick Kielty",
+     "pts": 60,
+     "credit": "The Late Late Show (Ireland)!!"
+    },
+    {
+     "a": "Stacey Dooley",
+     "pts": 60
+    },
+    {
+     "a": "Ross Kemp",
+     "pts": 60
+    },
+    {
+     "a": "Kirstie Allsopp",
+     "pts": 60
+    },
+    {
+     "a": "Phil Spencer",
+     "pts": 60
+    },
+    {
+     "a": "Nick Knowles",
+     "pts": 60
+    },
+    {
+     "a": "Dale Winton",
+     "pts": 60
+    },
+    {
+     "a": "Bradley Walsh",
+     "pts": 60
+    },
+    {
+     "a": "Jeremy Kyle",
+     "pts": 60
+    },
+    {
+     "a": "Jeremy Paxman",
+     "pts": 60
+    },
+    {
+     "a": "Fiona Bruce",
+     "pts": 60
+    },
+    {
+     "a": "Dick Clark",
+     "pts": 60
+    },
+    {
+     "a": "Ryan Tubridy",
+     "pts": 80,
+     "credit": "The Late Late Show (Ireland)!!"
+    },
+    {
+     "a": "Gay Byrne",
+     "pts": 80
+    },
+    {
+     "a": "Angela Scanlon",
+     "pts": 80
+    },
+    {
+     "a": "Amanda Byram",
+     "pts": 80
+    },
+    {
+     "a": "Judy Finnigan",
+     "pts": 80
+    },
+    {
+     "a": "Karl Stefanovic",
+     "pts": 80
+    },
+    {
+     "a": "David Koch",
+     "pts": 80,
+     "aka": [
+      "kochie"
+     ]
+    },
+    {
+     "a": "Kirsty Young",
+     "pts": 80
+    },
+    {
+     "a": "Sarah Beeny",
+     "pts": 80
+    },
+    {
+     "a": "Dick and Dom",
+     "pts": 80,
+     "aka": [
+      "dick & dom"
+     ]
+    },
+    {
+     "a": "Steve Backshall",
+     "pts": 80
+    },
+    {
+     "a": "Chris Packham",
+     "pts": 80
+    },
+    {
+     "a": "Michaela Strachan",
+     "pts": 80
+    },
+    {
+     "a": "Anneka Rice",
+     "pts": 80
+    },
+    {
+     "a": "Kathryn Thomas",
+     "pts": 100
+    },
+    {
+     "a": "Josie Gibson",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Simon Cowell",
+    "Louis Walsh",
+    "Cheryl",
+    "Sharon Osbourne"
+   ]
+  }
+ ]
+}

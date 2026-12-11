@@ -1,0 +1,1097 @@
+{
+ "quiz": 20,
+ "date": "2026-12-28",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a song from Made in the A.M.",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Drag Me Down",
+     "pts": 10
+    },
+    {
+     "a": "Perfect",
+     "pts": 25
+    },
+    {
+     "a": "History",
+     "pts": 25
+    },
+    {
+     "a": "Hey Angel",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "End of the Day",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 40
+    },
+    {
+     "a": "Olivia",
+     "pts": 40
+    },
+    {
+     "a": "What a Feeling",
+     "pts": 40
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 40
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80
+    },
+    {
+     "a": "Wolves",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Home",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a solo song from 2022 or later (any of the boys)",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that came out in {year}!!",
+   "nope": {
+    "Golden": "so close!! 2019",
+    "Watermelon Sugar": "so close!! 2019",
+    "Adore You": "so close!! 2019",
+    "Pillowtalk": "way back in 2016!!",
+    "Slow Hands": "way back in 2017!!",
+    "Walls": "so close!! 2020"
+   },
+   "answers": [
+    {
+     "a": "As It Was",
+     "pts": 10,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Late Night Talking",
+     "pts": 25,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Heaven",
+     "pts": 25,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Music for a Sushi Restaurant",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daylight",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Little Freak",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Cinema",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Keep Driving",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Love of My Life",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "American Girls",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Meltdown",
+     "pts": 40,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "The Show",
+     "pts": 40,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Bigger Than Me",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Lemonade",
+     "pts": 40,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Coming Up Roses",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Dance No More",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "If You Leave Me",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Never Grow Up",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "You Could Start a Cult",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Dinner Party",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Little More Time",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "End of an Era",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Written All Over Your Face",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Face the Music",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Out of My System",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Silver Tongues",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Palaces",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Imposter",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "What I Am",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Alienated",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Stardust",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Sideways",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Die for Me",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Eyes Closed",
+     "pts": 60,
+     "credit": "Zayn · single (2025) · with Jisoo"
+    },
+    {
+     "a": "Teardrops",
+     "pts": 60,
+     "credit": "Liam Payne · single (2024)"
+    },
+    {
+     "a": "Are You Listening Yet?",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Taste Back",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "The Waiting Game",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Pop",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Carla's Song",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Save My Life",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "On a Night Like Tonight",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Science",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Must Be Love",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Tastes So Good",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Monochromatic",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "She Gets It from Her Mother",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Better Man",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Flowers",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Boys Are Fun",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Fighting over Nothing",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Pretty",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Die If I Don't",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "The Greatest",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Lucky Again",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Chicago",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Common People",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Angels Fly",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Saturdays",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "She Is Beauty We Are World Class",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "All This Time",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "That's the Way Love Goes",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "On Fire",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Sunflowers",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lazy",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Last Night",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Broken Bones",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Dark to Light",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Sanity",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Jump the Gun",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lucid",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Dreamin",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Grateful",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "My Woman",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "How It Feels",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Gates of Hell",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Birds on a Cloud",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Concrete Kisses",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "False Starts",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "The Time",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Something in the Water",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Shoot at Will",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Fuchsia Sea",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Nusrat",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Betting Folk",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Used to the Blues",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "5th Element",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Prayers",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Side Effects",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Met Tonight",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Fatal",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Take Turns",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Blooming",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Like I Have You",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Loving the Way I Do",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Breathe",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "Zayn · single (2022) · with Jimi Hendrix"
+    },
+    {
+     "a": "Love Like This",
+     "pts": 80,
+     "credit": "Zayn · single (2023)"
+    },
+    {
+     "a": "Ready, Steady, Go!",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Season 2 Weight Loss",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Paint by Numbers",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Mia",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Loneliest Girl in the World",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Headline",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Holding On to Heartache",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Paradise",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Change",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "High in California",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a famous Olivia",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Olivia we know!!",
+   "nope": {
+    "Olivia": "that's a 1D song!! ♥ (we need a famous person tho)",
+    "Octavia Spencer": "that's OCTAVIA!!",
+    "Olive Oyl": "OLIVE!! so close"
+   },
+   "answers": [
+    {
+     "a": "Olivia Rodrigo",
+     "pts": 10,
+     "aka": [
+      "olivia rodrigo"
+     ],
+     "credit": "\"drivers license\"!!"
+    },
+    {
+     "a": "Olivia Wilde",
+     "pts": 25,
+     "credit": "directed Harry in Don't Worry Darling (and dated him!!)"
+    },
+    {
+     "a": "Olivia Newton-John",
+     "pts": 25,
+     "aka": [
+      "olivia newton john",
+      "onj"
+     ],
+     "credit": "Grease!!"
+    },
+    {
+     "a": "Olivia Colman",
+     "pts": 25,
+     "credit": "The Crown"
+    },
+    {
+     "a": "Olivia Benson",
+     "pts": 40,
+     "credit": "Law & Order: SVU"
+    },
+    {
+     "a": "Olivia Munn",
+     "pts": 40
+    },
+    {
+     "a": "Olivia Culpo",
+     "pts": 40,
+     "credit": "Miss Universe 2012"
+    },
+    {
+     "a": "Olivia Dean",
+     "pts": 40,
+     "credit": "\"Man I Need\""
+    },
+    {
+     "a": "Olivia Dunne",
+     "pts": 40,
+     "aka": [
+      "livvy dunne"
+     ],
+     "credit": "gymnast"
+    },
+    {
+     "a": "Olivia Pope",
+     "pts": 60,
+     "credit": "Scandal"
+    },
+    {
+     "a": "Olivia Holt",
+     "pts": 60
+    },
+    {
+     "a": "Olivia Palermo",
+     "pts": 60
+    },
+    {
+     "a": "Olivia de Havilland",
+     "pts": 60,
+     "credit": "Gone with the Wind"
+    },
+    {
+     "a": "Olivia Cooke",
+     "pts": 60,
+     "credit": "House of the Dragon"
+    },
+    {
+     "a": "Olivia Hussey",
+     "pts": 60,
+     "credit": "Romeo and Juliet (1968)"
+    },
+    {
+     "a": "Olivia Attwood",
+     "pts": 60,
+     "credit": "Love Island"
+    },
+    {
+     "a": "Olivia the pig",
+     "pts": 60,
+     "aka": [
+      "olivia the pig"
+     ],
+     "credit": "the picture books!!"
+    },
+    {
+     "a": "Olivia Jade",
+     "pts": 80
+    },
+    {
+     "a": "Olivia Thirlby",
+     "pts": 80
+    },
+    {
+     "a": "Olivia Williams",
+     "pts": 80
+    },
+    {
+     "a": "Olivia Buckland",
+     "pts": 80,
+     "aka": [
+      "olivia bowen"
+     ],
+     "credit": "Love Island"
+    },
+    {
+     "a": "Olivia Hye",
+     "pts": 100,
+     "credit": "LOONA"
+    },
+    {
+     "a": "Olivia Sanabia",
+     "pts": 100
+    },
+    {
+     "a": "Olivia Ponton",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Olivia",
+    "Octavia Spencer",
+    "Olive Oyl"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a member of the Jonas Brothers, Big Time Rush or the Backstreet Boys",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in any of those bands!!",
+   "nope": {
+    "Frankie Jonas": "the BONUS Jonas!! not in the band",
+    "Kevin": "which Kevin?? (Jonas or Richardson!)",
+    "Nick": "which Nick?? (Jonas or Carter!)",
+    "Justin Timberlake": "NSYNC!!",
+    "Aaron Carter": "Nick's brother!! not a BSB"
+   },
+   "answers": [
+    {
+     "a": "Nick Jonas",
+     "pts": 10,
+     "credit": "Jonas Brothers"
+    },
+    {
+     "a": "Joe Jonas",
+     "pts": 25,
+     "credit": "Jonas Brothers"
+    },
+    {
+     "a": "Nick Carter",
+     "pts": 25,
+     "credit": "Backstreet Boys"
+    },
+    {
+     "a": "Kevin Jonas",
+     "pts": 40,
+     "credit": "Jonas Brothers"
+    },
+    {
+     "a": "Brian Littrell",
+     "pts": 40,
+     "credit": "Backstreet Boys"
+    },
+    {
+     "a": "AJ McLean",
+     "pts": 40,
+     "aka": [
+      "a.j. mclean",
+      "aj"
+     ],
+     "credit": "Backstreet Boys"
+    },
+    {
+     "a": "Howie Dorough",
+     "pts": 40,
+     "aka": [
+      "howie d",
+      "howie"
+     ],
+     "credit": "Backstreet Boys"
+    },
+    {
+     "a": "Kevin Richardson",
+     "pts": 40,
+     "credit": "Backstreet Boys"
+    },
+    {
+     "a": "Kendall Schmidt",
+     "pts": 60,
+     "credit": "Big Time Rush (1D opened for them in 2012!!)"
+    },
+    {
+     "a": "James Maslow",
+     "pts": 60,
+     "credit": "Big Time Rush"
+    },
+    {
+     "a": "Carlos PenaVega",
+     "pts": 60,
+     "aka": [
+      "carlos pena",
+      "carlos penavega",
+      "carlos"
+     ],
+     "credit": "Big Time Rush"
+    },
+    {
+     "a": "Logan Henderson",
+     "pts": 60,
+     "credit": "Big Time Rush"
+    }
+   ],
+   "decoys": [
+    "Frankie Jonas",
+    "Kevin",
+    "Nick",
+    "Justin Timberlake",
+    "Aaron Carter"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a country Harry played on Love On Tour",
+   "pool": "own",
+   "dict": "countries",
+   "why": "no Love On Tour show there!!",
+   "nope": {
+    "Russia": "that show got cancelled :(",
+    "Switzerland": "no Love On Tour stop there!!",
+    "India": "not on Love On Tour!!",
+    "South Africa": "not on Love On Tour!!"
+   },
+   "answers": [
+    {
+     "a": "United States",
+     "pts": 10,
+     "aka": [
+      "usa",
+      "us",
+      "america",
+      "united states of america"
+     ],
+     "credit": "42 shows in 2021 alone!!"
+    },
+    {
+     "a": "United Kingdom",
+     "pts": 25,
+     "aka": [
+      "uk",
+      "britain",
+      "great britain"
+     ]
+    },
+    {
+     "a": "Mexico",
+     "pts": 25
+    },
+    {
+     "a": "England",
+     "pts": 40
+    },
+    {
+     "a": "Canada",
+     "pts": 40
+    },
+    {
+     "a": "Ireland",
+     "pts": 40,
+     "credit": "including Slane Castle!!"
+    },
+    {
+     "a": "Australia",
+     "pts": 40
+    },
+    {
+     "a": "Brazil",
+     "pts": 40
+    },
+    {
+     "a": "Japan",
+     "pts": 40
+    },
+    {
+     "a": "Germany",
+     "pts": 40
+    },
+    {
+     "a": "France",
+     "pts": 40
+    },
+    {
+     "a": "Italy",
+     "pts": 40
+    },
+    {
+     "a": "Spain",
+     "pts": 40
+    },
+    {
+     "a": "Netherlands",
+     "pts": 40,
+     "aka": [
+      "holland"
+     ],
+     "credit": "5 nights in Amsterdam"
+    },
+    {
+     "a": "Scotland",
+     "pts": 40
+    },
+    {
+     "a": "Argentina",
+     "pts": 40
+    },
+    {
+     "a": "Colombia",
+     "pts": 40
+    },
+    {
+     "a": "South Korea",
+     "pts": 40,
+     "aka": [
+      "korea"
+     ]
+    },
+    {
+     "a": "Wales",
+     "pts": 60
+    },
+    {
+     "a": "Peru",
+     "pts": 60
+    },
+    {
+     "a": "Chile",
+     "pts": 60
+    },
+    {
+     "a": "Sweden",
+     "pts": 60
+    },
+    {
+     "a": "Norway",
+     "pts": 60
+    },
+    {
+     "a": "Belgium",
+     "pts": 60
+    },
+    {
+     "a": "Portugal",
+     "pts": 60
+    },
+    {
+     "a": "Austria",
+     "pts": 60
+    },
+    {
+     "a": "Poland",
+     "pts": 60
+    },
+    {
+     "a": "Hungary",
+     "pts": 60
+    },
+    {
+     "a": "Czech Republic",
+     "pts": 60,
+     "aka": [
+      "czechia"
+     ]
+    },
+    {
+     "a": "Denmark",
+     "pts": 60
+    },
+    {
+     "a": "New Zealand",
+     "pts": 60
+    },
+    {
+     "a": "Singapore",
+     "pts": 60
+    },
+    {
+     "a": "Thailand",
+     "pts": 60
+    },
+    {
+     "a": "Philippines",
+     "pts": 60
+    }
+   ],
+   "decoys": [
+    "Russia",
+    "Switzerland",
+    "India",
+    "South Africa"
+   ]
+  }
+ ]
+}

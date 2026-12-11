@@ -1,0 +1,1504 @@
+{
+ "quiz": 18,
+ "date": "2026-12-26",
+ "questions": [
+  {
+   "host": "niall",
+   "prompt": "name a song from Four",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Night Changes",
+     "pts": 10
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 25
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 40
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 40
+    },
+    {
+     "a": "18",
+     "pts": 40
+    },
+    {
+     "a": "Girl Almighty",
+     "pts": 40
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 40
+    },
+    {
+     "a": "No Control",
+     "pts": 40
+    },
+    {
+     "a": "Fireproof",
+     "pts": 40
+    },
+    {
+     "a": "Spaces",
+     "pts": 40
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 40
+    },
+    {
+     "a": "Clouds",
+     "pts": 40
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 40
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a one-word solo song title (any of the boys)",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "more than one word in that one!!",
+   "nope": {
+    "Night Changes": "that's 1D!! (and 2 words)",
+    "Fireproof": "that's 1D!! solo songs only",
+    "Clouds": "that's 1D!! solo songs only",
+    "Spaces": "that's 1D!! solo songs only",
+    "Infinity": "that's 1D!! solo songs only",
+    "Olivia": "that's 1D!! solo songs only"
+   },
+   "answers": [
+    {
+     "a": "Pillowtalk",
+     "pts": 10,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 25,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Golden",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Falling",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Golden",
+     "pts": 25,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Carolina",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Woman",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daylight",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Cinema",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Flicker",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Wrong",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016) · with Kehlani"
+    },
+    {
+     "a": "Walls",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Heaven",
+     "pts": 40,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Lemonade",
+     "pts": 40,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Befour",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "She",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Drunk",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Borderz",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Truth",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Lucozade",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "TiO",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Remember",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Weekend",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Familiar",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2018) · with J Balvin"
+    },
+    {
+     "a": "Polaroid",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2018) · with Jonas Blue and Lennon Stella"
+    },
+    {
+     "a": "Habit",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Fearless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Defenceless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)"
+    },
+    {
+     "a": "Meltdown",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Palaces",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)"
+    },
+    {
+     "a": "Imposter",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Entertainer",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Better",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2020)"
+    },
+    {
+     "a": "Vibez",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Alienated",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Stardust",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Sideways",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Teardrops",
+     "pts": 60,
+     "credit": "Liam Payne · single (2024)"
+    },
+    {
+     "a": "Cherry",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "She",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Pop",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Mirrors",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Blue",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Bright",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Everywhere",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Still",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Science",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Monochromatic",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Flowers",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Pretty",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Chicago",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Saturdays",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Sunflowers",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lazy",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Sanity",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Lucid",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)"
+    },
+    {
+     "a": "Natural",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Common",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Imprint",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Tonight",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Satisfaction",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Scripted",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Rainberry",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Insomnia",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Fingers",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Calamity",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Outside",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Connexion",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Sweat",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Unfuckwitable",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Windowsill",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Devlin"
+    },
+    {
+     "a": "Tightrope",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Dreamin",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Grateful",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Nusrat",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Prayers",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Fatal",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Blooming",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Breathe",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Cruel",
+     "pts": 80,
+     "credit": "Zayn · single (2016) · with Snakehips (their song!)"
+    },
+    {
+     "a": "Rumors",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with Sabrina Claudio (her song!)"
+    },
+    {
+     "a": "Flames",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with R3hab and Jungleboi"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "Zayn · single (2022) · with Jimi Hendrix"
+    },
+    {
+     "a": "Midnight",
+     "pts": 80,
+     "credit": "Liam Payne · single (2020) · with Alesso (his song!)"
+    },
+    {
+     "a": "Sunshine",
+     "pts": 80,
+     "credit": "Liam Payne · single (2021)"
+    },
+    {
+     "a": "Down",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Trouble",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Dress",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Nothing",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Mia",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Headline",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Paradise",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Change",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)"
+    },
+    {
+     "a": "Freedun",
+     "pts": 100,
+     "credit": "Zayn · single (2016) · with M.I.A. (her song!)"
+    },
+    {
+     "a": "Slow",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)"
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a word that rhymes with \"Fire\"",
+   "pool": "own",
+   "why": "doesn't rhyme with fire!!",
+   "nope": {
+    "Bonfire": "that just has FIRE in it, cheeky!!",
+    "Campfire": "that just has FIRE in it, cheeky!!",
+    "Wildfire": "that just has FIRE in it, cheeky!!",
+    "Gunfire": "that just has FIRE in it, cheeky!!",
+    "Ceasefire": "that just has FIRE in it, cheeky!!",
+    "Crossfire": "that just has FIRE in it, cheeky!!",
+    "Spitfire": "that just has FIRE in it, cheeky!!",
+    "Misfire": "that just has FIRE in it, cheeky!!",
+    "Backfire": "that just has FIRE in it, cheeky!!",
+    "Hellfire": "that just has FIRE in it, cheeky!!",
+    "Fireproof": "that just has FIRE in it, cheeky!!",
+    "Firefly": "that just has FIRE in it, cheeky!!",
+    "Firework": "that just has FIRE in it, cheeky!!",
+    "Fireman": "that just has FIRE in it, cheeky!!",
+    "Fireplace": "that just has FIRE in it, cheeky!!",
+    "Fire": "lol, a different word pls!!"
+   },
+   "answers": [
+    {
+     "a": "Liar",
+     "pts": 10
+    },
+    {
+     "a": "Higher",
+     "pts": 25
+    },
+    {
+     "a": "Tire",
+     "pts": 25,
+     "aka": [
+      "tyre"
+     ]
+    },
+    {
+     "a": "Wire",
+     "pts": 25
+    },
+    {
+     "a": "Choir",
+     "pts": 25
+    },
+    {
+     "a": "Desire",
+     "pts": 25
+    },
+    {
+     "a": "Hire",
+     "pts": 40
+    },
+    {
+     "a": "Admire",
+     "pts": 40
+    },
+    {
+     "a": "Inspire",
+     "pts": 40
+    },
+    {
+     "a": "Retire",
+     "pts": 40
+    },
+    {
+     "a": "Entire",
+     "pts": 40
+    },
+    {
+     "a": "Empire",
+     "pts": 40
+    },
+    {
+     "a": "Vampire",
+     "pts": 40,
+     "credit": "Olivia Rodrigo!!"
+    },
+    {
+     "a": "Flyer",
+     "pts": 40,
+     "aka": [
+      "flier"
+     ]
+    },
+    {
+     "a": "Dryer",
+     "pts": 40,
+     "aka": [
+      "drier"
+     ]
+    },
+    {
+     "a": "Buyer",
+     "pts": 40
+    },
+    {
+     "a": "Expire",
+     "pts": 40
+    },
+    {
+     "a": "Require",
+     "pts": 40
+    },
+    {
+     "a": "Dire",
+     "pts": 40
+    },
+    {
+     "a": "Fryer",
+     "pts": 40,
+     "aka": [
+      "air fryer",
+      "frier"
+     ]
+    },
+    {
+     "a": "Acquire",
+     "pts": 60
+    },
+    {
+     "a": "Aspire",
+     "pts": 60
+    },
+    {
+     "a": "Attire",
+     "pts": 60
+    },
+    {
+     "a": "Sapphire",
+     "pts": 60,
+     "credit": "Ed Sheeran (2025)!!"
+    },
+    {
+     "a": "Umpire",
+     "pts": 60
+    },
+    {
+     "a": "Conspire",
+     "pts": 60
+    },
+    {
+     "a": "Perspire",
+     "pts": 60
+    },
+    {
+     "a": "Transpire",
+     "pts": 60
+    },
+    {
+     "a": "Crier",
+     "pts": 60
+    },
+    {
+     "a": "Prior",
+     "pts": 60
+    },
+    {
+     "a": "Friar",
+     "pts": 60
+    },
+    {
+     "a": "Briar",
+     "pts": 60
+    },
+    {
+     "a": "Pyre",
+     "pts": 60
+    },
+    {
+     "a": "Lyre",
+     "pts": 60
+    },
+    {
+     "a": "Mire",
+     "pts": 60
+    },
+    {
+     "a": "Sire",
+     "pts": 60
+    },
+    {
+     "a": "Spire",
+     "pts": 60
+    },
+    {
+     "a": "Squire",
+     "pts": 60
+    },
+    {
+     "a": "Shire",
+     "pts": 60
+    },
+    {
+     "a": "Satire",
+     "pts": 60
+    },
+    {
+     "a": "Mariah",
+     "pts": 60,
+     "credit": "as in Carey!!"
+    },
+    {
+     "a": "Messiah",
+     "pts": 60
+    },
+    {
+     "a": "Haywire",
+     "pts": 60
+    },
+    {
+     "a": "Live wire",
+     "pts": 60
+    },
+    {
+     "a": "Ire",
+     "pts": 60
+    },
+    {
+     "a": "Pariah",
+     "pts": 80
+    },
+    {
+     "a": "Jeremiah",
+     "pts": 80
+    },
+    {
+     "a": "Isaiah",
+     "pts": 80
+    },
+    {
+     "a": "Josiah",
+     "pts": 80
+    },
+    {
+     "a": "Quagmire",
+     "pts": 80
+    },
+    {
+     "a": "Tripwire",
+     "pts": 80
+    },
+    {
+     "a": "Hotwire",
+     "pts": 80
+    },
+    {
+     "a": "Barbed wire",
+     "pts": 80
+    },
+    {
+     "a": "Supplier",
+     "pts": 80
+    },
+    {
+     "a": "Shyer",
+     "pts": 80
+    },
+    {
+     "a": "Slyer",
+     "pts": 80
+    },
+    {
+     "a": "Dyer",
+     "pts": 80
+    },
+    {
+     "a": "Zachariah",
+     "pts": 100
+    },
+    {
+     "a": "Obadiah",
+     "pts": 100
+    },
+    {
+     "a": "Uriah",
+     "pts": 100
+    },
+    {
+     "a": "Hezekiah",
+     "pts": 100
+    },
+    {
+     "a": "Nehemiah",
+     "pts": 100
+    },
+    {
+     "a": "Occupier",
+     "pts": 100
+    },
+    {
+     "a": "Spryer",
+     "pts": 100
+    },
+    {
+     "a": "Wryer",
+     "pts": 100
+    },
+    {
+     "a": "Gyre",
+     "pts": 100
+    },
+    {
+     "a": "Byre",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Bonfire",
+    "Campfire",
+    "Wildfire",
+    "Gunfire",
+    "Ceasefire",
+    "Crossfire",
+    "Spitfire",
+    "Misfire",
+    "Backfire",
+    "Hellfire",
+    "Fireproof",
+    "Firefly",
+    "Firework",
+    "Fireman",
+    "Fireplace",
+    "Fire"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a member of BTS or Blackpink",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in BTS or Blackpink!!",
+   "nope": {
+    "Psy": "Gangnam Style!! not BTS",
+    "Jackson Wang": "GOT7!!",
+    "G-Dragon": "BIGBANG!!",
+    "BTS": "a member pls!!",
+    "Blackpink": "a member pls!!",
+    "Twice": "that's another group!!",
+    "Stray Kids": "that's another group!!",
+    "NewJeans": "that's another group!!"
+   },
+   "answers": [
+    {
+     "a": "Lisa",
+     "pts": 10,
+     "aka": [
+      "lalisa",
+      "lalisa manoban"
+     ],
+     "credit": "Blackpink"
+    },
+    {
+     "a": "Jungkook",
+     "pts": 25,
+     "aka": [
+      "jung kook",
+      "jeon jungkook"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "Rosé",
+     "pts": 25,
+     "aka": [
+      "rose",
+      "roseanne park",
+      "rosie"
+     ],
+     "credit": "Blackpink (\"APT.\"!!)"
+    },
+    {
+     "a": "Jennie",
+     "pts": 25,
+     "aka": [
+      "jennie kim"
+     ],
+     "credit": "Blackpink"
+    },
+    {
+     "a": "Jimin",
+     "pts": 25,
+     "aka": [
+      "park jimin"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "V",
+     "pts": 25,
+     "aka": [
+      "taehyung",
+      "kim taehyung"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "Jisoo",
+     "pts": 40,
+     "aka": [
+      "kim jisoo"
+     ],
+     "credit": "Blackpink"
+    },
+    {
+     "a": "RM",
+     "pts": 40,
+     "aka": [
+      "namjoon",
+      "kim namjoon",
+      "rap monster"
+     ],
+     "credit": "BTS (the leader)"
+    },
+    {
+     "a": "Jin",
+     "pts": 40,
+     "aka": [
+      "seokjin",
+      "kim seokjin"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "Suga",
+     "pts": 40,
+     "aka": [
+      "yoongi",
+      "min yoongi",
+      "agust d"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "J-Hope",
+     "pts": 40,
+     "aka": [
+      "j hope",
+      "jhope",
+      "hoseok",
+      "jung hoseok"
+     ],
+     "credit": "BTS"
+    }
+   ],
+   "decoys": [
+    "Psy",
+    "Jackson Wang",
+    "G-Dragon",
+    "BTS",
+    "Blackpink",
+    "Twice",
+    "Stray Kids",
+    "NewJeans"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name someone who did Carpool Karaoke with James Corden",
+   "pool": "own",
+   "dict": "people",
+   "why": "no Carpool Karaoke with them!!",
+   "nope": {
+    "James Corden": "he's the DRIVER lol"
+   },
+   "answers": [
+    {
+     "a": "One Direction",
+     "pts": 10,
+     "aka": [
+      "1d"
+     ],
+     "credit": "2015!! all four of them"
+    },
+    {
+     "a": "Harry Styles",
+     "pts": 25,
+     "aka": [
+      "harry"
+     ],
+     "credit": "2017 AND 2019"
+    },
+    {
+     "a": "Adele",
+     "pts": 25,
+     "credit": "2016 and 2023"
+    },
+    {
+     "a": "Justin Bieber",
+     "pts": 25,
+     "aka": [
+      "bieber"
+     ],
+     "credit": "three times!! (2015, 2015, 2020)"
+    },
+    {
+     "a": "Niall Horan",
+     "pts": 40,
+     "aka": [
+      "niall"
+     ],
+     "credit": "2020!!"
+    },
+    {
+     "a": "Mariah Carey",
+     "pts": 40,
+     "aka": [
+      "mariah"
+     ],
+     "credit": "2015, the very first one"
+    },
+    {
+     "a": "Michelle Obama",
+     "pts": 40,
+     "credit": "2016"
+    },
+    {
+     "a": "Paul McCartney",
+     "pts": 40,
+     "aka": [
+      "macca"
+     ],
+     "credit": "2018, a trip around Liverpool!!"
+    },
+    {
+     "a": "Ariana Grande",
+     "pts": 40,
+     "aka": [
+      "ariana"
+     ],
+     "credit": "2018"
+    },
+    {
+     "a": "BTS",
+     "pts": 40,
+     "credit": "2020"
+    },
+    {
+     "a": "Blackpink",
+     "pts": 40,
+     "credit": "2023"
+    },
+    {
+     "a": "Selena Gomez",
+     "pts": 40,
+     "credit": "2016"
+    },
+    {
+     "a": "Lady Gaga",
+     "pts": 40,
+     "aka": [
+      "gaga"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Britney Spears",
+     "pts": 40,
+     "aka": [
+      "britney"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Ed Sheeran",
+     "pts": 40,
+     "credit": "2017"
+    },
+    {
+     "a": "Billie Eilish",
+     "pts": 40,
+     "aka": [
+      "billie"
+     ],
+     "credit": "2019"
+    },
+    {
+     "a": "Bruno Mars",
+     "pts": 40,
+     "credit": "2016"
+    },
+    {
+     "a": "Katy Perry",
+     "pts": 40,
+     "credit": "2017"
+    },
+    {
+     "a": "Miley Cyrus",
+     "pts": 40,
+     "credit": "2017"
+    },
+    {
+     "a": "Shawn Mendes",
+     "pts": 40,
+     "credit": "2018"
+    },
+    {
+     "a": "Elton John",
+     "pts": 40,
+     "credit": "2016"
+    },
+    {
+     "a": "Sia",
+     "pts": 60,
+     "credit": "2016"
+    },
+    {
+     "a": "Jennifer Lopez",
+     "pts": 60,
+     "aka": [
+      "j lo",
+      "jlo"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Gwen Stefani",
+     "pts": 60,
+     "credit": "2016"
+    },
+    {
+     "a": "Demi Lovato",
+     "pts": 60,
+     "credit": "2016, with Nick Jonas"
+    },
+    {
+     "a": "Nick Jonas",
+     "pts": 60,
+     "credit": "2016, with Demi"
+    },
+    {
+     "a": "Jonas Brothers",
+     "pts": 60,
+     "credit": "2019"
+    },
+    {
+     "a": "Chris Martin",
+     "pts": 60,
+     "credit": "2016"
+    },
+    {
+     "a": "Kanye West",
+     "pts": 60,
+     "aka": [
+      "kanye",
+      "ye"
+     ],
+     "credit": "2019 (\"Airpool Karaoke\")"
+    },
+    {
+     "a": "Celine Dion",
+     "pts": 60,
+     "credit": "2019"
+    },
+    {
+     "a": "Cardi B",
+     "pts": 60,
+     "credit": "2018"
+    },
+    {
+     "a": "Lizzo",
+     "pts": 60,
+     "credit": "2022"
+    },
+    {
+     "a": "Bad Bunny",
+     "pts": 60,
+     "credit": "2023"
+    },
+    {
+     "a": "Lil Nas X",
+     "pts": 60,
+     "credit": "2023"
+    },
+    {
+     "a": "Nicki Minaj",
+     "pts": 60,
+     "credit": "2022"
+    },
+    {
+     "a": "Camila Cabello",
+     "pts": 60,
+     "credit": "2021 and 2022"
+    },
+    {
+     "a": "Pink",
+     "pts": 60,
+     "aka": [
+      "p!nk"
+     ],
+     "credit": "2017"
+    },
+    {
+     "a": "Kelly Clarkson",
+     "pts": 60,
+     "credit": "2017"
+    },
+    {
+     "a": "Sam Smith",
+     "pts": 60,
+     "credit": "2017"
+    },
+    {
+     "a": "Usher",
+     "pts": 60,
+     "credit": "2017"
+    },
+    {
+     "a": "Foo Fighters",
+     "pts": 60,
+     "credit": "2017"
+    },
+    {
+     "a": "Migos",
+     "pts": 60,
+     "credit": "2018"
+    },
+    {
+     "a": "Barbra Streisand",
+     "pts": 60,
+     "credit": "2018"
+    },
+    {
+     "a": "Michael Bublé",
+     "pts": 60,
+     "aka": [
+      "michael buble"
+     ],
+     "credit": "2018"
+    },
+    {
+     "a": "Christina Aguilera",
+     "pts": 60,
+     "credit": "2018"
+    },
+    {
+     "a": "Adam Levine",
+     "pts": 60,
+     "credit": "2018"
+    },
+    {
+     "a": "Madonna",
+     "pts": 60,
+     "credit": "2016"
+    },
+    {
+     "a": "Red Hot Chili Peppers",
+     "pts": 60,
+     "aka": [
+      "rhcp"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Stevie Wonder",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Rod Stewart",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Iggy Azalea",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Jennifer Hudson",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Jason Derulo",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Carrie Underwood",
+     "pts": 60,
+     "credit": "2015"
+    },
+    {
+     "a": "Lin-Manuel Miranda",
+     "pts": 60,
+     "aka": [
+      "lin manuel miranda"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Meghan Trainor",
+     "pts": 60,
+     "credit": "2020"
+    },
+    {
+     "a": "Chance the Rapper",
+     "pts": 60,
+     "credit": "2019"
+    },
+    {
+     "a": "Take That",
+     "pts": 60,
+     "credit": "2017"
+    },
+    {
+     "a": "Friends",
+     "pts": 60,
+     "aka": [
+      "the cast of friends",
+      "friends cast"
+     ],
+     "credit": "2021, the whole cast!!"
+    },
+    {
+     "a": "Diddy",
+     "pts": 80,
+     "credit": "2023"
+    },
+    {
+     "a": "George Michael",
+     "pts": 80,
+     "credit": "2017 (from a 2011 Red Nose Day recording)"
+    },
+    {
+     "a": "Stephen Curry",
+     "pts": 80,
+     "credit": "2017"
+    },
+    {
+     "a": "Idina Menzel",
+     "pts": 80,
+     "credit": "2021"
+    },
+    {
+     "a": "Billy Porter",
+     "pts": 80,
+     "credit": "2021"
+    },
+    {
+     "a": "Fifth Harmony",
+     "pts": 80,
+     "credit": "2017, crashing Sam Smith's ride"
+    },
+    {
+     "a": "Missy Elliott",
+     "pts": 80,
+     "credit": "2016, with Michelle Obama!!"
+    },
+    {
+     "a": "George Clooney",
+     "pts": 80,
+     "credit": "2016, with Gwen"
+    },
+    {
+     "a": "Julia Roberts",
+     "pts": 80,
+     "credit": "2016, with Gwen"
+    },
+    {
+     "a": "Melissa McCarthy",
+     "pts": 80,
+     "credit": "2018, with Christina"
+    },
+    {
+     "a": "Dr. Phil",
+     "pts": 100,
+     "aka": [
+      "dr phil"
+     ],
+     "credit": "2020, with Meghan Trainor"
+    },
+    {
+     "a": "ASAP Rocky",
+     "pts": 100,
+     "aka": [
+      "a$ap rocky"
+     ],
+     "credit": "2015, with Rod Stewart"
+    },
+    {
+     "a": "Audra McDonald",
+     "pts": 100,
+     "credit": "2016, with Lin-Manuel"
+    },
+    {
+     "a": "Jesse Tyler Ferguson",
+     "pts": 100,
+     "credit": "2016, with Lin-Manuel"
+    },
+    {
+     "a": "Jane Krakowski",
+     "pts": 100,
+     "credit": "2016, with Lin-Manuel"
+    }
+   ],
+   "decoys": [
+    "James Corden"
+   ]
+  }
+ ]
+}

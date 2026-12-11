@@ -1,0 +1,1822 @@
+{
+ "quiz": 12,
+ "date": "2026-12-20",
+ "questions": [
+  {
+   "host": "zayn",
+   "prompt": "name a song from Midnight Memories",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Story of My Life",
+     "pts": 10
+    },
+    {
+     "a": "Best Song Ever",
+     "pts": 25
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 25
+    },
+    {
+     "a": "Diana",
+     "pts": 40
+    },
+    {
+     "a": "You & I",
+     "pts": 40
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 40
+    },
+    {
+     "a": "Strong",
+     "pts": 40
+    },
+    {
+     "a": "Happily",
+     "pts": 40
+    },
+    {
+     "a": "Right Now",
+     "pts": 40
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 40
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 40
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40
+    },
+    {
+     "a": "Something Great",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a 5 Seconds of Summer song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that a 5SOS song??",
+   "dictLine": "that's {by}, not 5SOS!!",
+   "nope": {
+    "Night Changes": "that's 1D!! (5SOS opened for them tho)",
+    "Story of My Life": "that's 1D!! (5SOS opened for them tho)",
+    "Little Things": "that's 1D!! (5SOS opened for them tho)"
+   },
+   "answers": [
+    {
+     "a": "She Looks So Perfect",
+     "pts": 10,
+     "credit": "they opened for 1D (2013–14)!!"
+    },
+    {
+     "a": "Youngblood",
+     "pts": 25
+    },
+    {
+     "a": "Teeth",
+     "pts": 25
+    },
+    {
+     "a": "Amnesia",
+     "pts": 25
+    },
+    {
+     "a": "Good Girls",
+     "pts": 40
+    },
+    {
+     "a": "Don't Stop",
+     "pts": 40
+    },
+    {
+     "a": "Jet Black Heart",
+     "pts": 40
+    },
+    {
+     "a": "Girls Talk Boys",
+     "pts": 40
+    },
+    {
+     "a": "Hey Everybody!",
+     "pts": 40,
+     "aka": [
+      "hey everybody"
+     ]
+    },
+    {
+     "a": "She's Kinda Hot",
+     "pts": 40
+    },
+    {
+     "a": "Want You Back",
+     "pts": 40
+    },
+    {
+     "a": "Easier",
+     "pts": 40
+    },
+    {
+     "a": "No Shame",
+     "pts": 40
+    },
+    {
+     "a": "Old Me",
+     "pts": 40
+    },
+    {
+     "a": "Wildflower",
+     "pts": 40
+    },
+    {
+     "a": "Lie to Me",
+     "pts": 40
+    },
+    {
+     "a": "What I Like About You",
+     "pts": 40
+    },
+    {
+     "a": "Who Do You Love",
+     "pts": 40,
+     "credit": "with The Chainsmokers"
+    },
+    {
+     "a": "Heartbreak Girl",
+     "pts": 40
+    },
+    {
+     "a": "Complete Mess",
+     "pts": 40
+    },
+    {
+     "a": "Valentine",
+     "pts": 40
+    },
+    {
+     "a": "Ghost of You",
+     "pts": 40
+    },
+    {
+     "a": "Try Hard",
+     "pts": 40
+    },
+    {
+     "a": "Out of My Limit",
+     "pts": 40
+    },
+    {
+     "a": "Kiss Me Kiss Me",
+     "pts": 60
+    },
+    {
+     "a": "18",
+     "pts": 60,
+     "credit": "also a 1D song title!!"
+    },
+    {
+     "a": "Everything I Didn't Say",
+     "pts": 60
+    },
+    {
+     "a": "Beside You",
+     "pts": 60
+    },
+    {
+     "a": "End Up Here",
+     "pts": 60
+    },
+    {
+     "a": "Long Way Home",
+     "pts": 60
+    },
+    {
+     "a": "English Love Affair",
+     "pts": 60
+    },
+    {
+     "a": "Money",
+     "pts": 60
+    },
+    {
+     "a": "Permanent Vacation",
+     "pts": 60
+    },
+    {
+     "a": "Catch Fire",
+     "pts": 60
+    },
+    {
+     "a": "Waste the Night",
+     "pts": 60
+    },
+    {
+     "a": "Vapor",
+     "pts": 60
+    },
+    {
+     "a": "Castaway",
+     "pts": 60
+    },
+    {
+     "a": "Fly Away",
+     "pts": 60
+    },
+    {
+     "a": "Invisible",
+     "pts": 60
+    },
+    {
+     "a": "Airplanes",
+     "pts": 60
+    },
+    {
+     "a": "San Francisco",
+     "pts": 60
+    },
+    {
+     "a": "Outer Space/Carry On",
+     "pts": 60,
+     "aka": [
+      "outer space",
+      "carry on"
+     ]
+    },
+    {
+     "a": "Talk Fast",
+     "pts": 60
+    },
+    {
+     "a": "Moving Along",
+     "pts": 60
+    },
+    {
+     "a": "If Walls Could Talk",
+     "pts": 60
+    },
+    {
+     "a": "Better Man",
+     "pts": 60
+    },
+    {
+     "a": "More",
+     "pts": 60
+    },
+    {
+     "a": "Why Won't You Love Me",
+     "pts": 60
+    },
+    {
+     "a": "Woke Up in Japan",
+     "pts": 60
+    },
+    {
+     "a": "Empty Wallets",
+     "pts": 60
+    },
+    {
+     "a": "Red Desert",
+     "pts": 60
+    },
+    {
+     "a": "Best Years",
+     "pts": 60
+    },
+    {
+     "a": "Not in the Same Way",
+     "pts": 60
+    },
+    {
+     "a": "Lover of Mine",
+     "pts": 60
+    },
+    {
+     "a": "Thin White Lies",
+     "pts": 60
+    },
+    {
+     "a": "Lonely Heart",
+     "pts": 60
+    },
+    {
+     "a": "High",
+     "pts": 60
+    },
+    {
+     "a": "Easy for You to Say",
+     "pts": 60
+    },
+    {
+     "a": "Bad Omens",
+     "pts": 60
+    },
+    {
+     "a": "Me Myself & I",
+     "pts": 60,
+     "aka": [
+      "me myself and i"
+     ]
+    },
+    {
+     "a": "Take My Hand",
+     "pts": 60
+    },
+    {
+     "a": "Carousel",
+     "pts": 60
+    },
+    {
+     "a": "Older",
+     "pts": 60
+    },
+    {
+     "a": "Haze",
+     "pts": 60
+    },
+    {
+     "a": "You Don't Go to Parties",
+     "pts": 60
+    },
+    {
+     "a": "Blender",
+     "pts": 60
+    },
+    {
+     "a": "Caramel",
+     "pts": 60
+    },
+    {
+     "a": "Best Friends",
+     "pts": 60
+    },
+    {
+     "a": "Bleach",
+     "pts": 60
+    },
+    {
+     "a": "Red Line",
+     "pts": 60
+    },
+    {
+     "a": "Everyone's a Star!",
+     "pts": 60,
+     "aka": [
+      "everyones a star"
+     ]
+    },
+    {
+     "a": "Not OK",
+     "pts": 60
+    },
+    {
+     "a": "Telephone Busy",
+     "pts": 60
+    },
+    {
+     "a": "Boyband",
+     "pts": 60,
+     "credit": "lol, relatable"
+    },
+    {
+     "a": "Lighter",
+     "pts": 60,
+     "credit": "with Galantis"
+    },
+    {
+     "a": "Mrs All American",
+     "pts": 80
+    },
+    {
+     "a": "Lost Boy",
+     "pts": 80
+    },
+    {
+     "a": "Social Casualty",
+     "pts": 80
+    },
+    {
+     "a": "Never Be",
+     "pts": 80
+    },
+    {
+     "a": "Voodoo Doll",
+     "pts": 80
+    },
+    {
+     "a": "Safety Pin",
+     "pts": 80
+    },
+    {
+     "a": "The Girl Who Cried Wolf",
+     "pts": 80
+    },
+    {
+     "a": "Broken Home",
+     "pts": 80
+    },
+    {
+     "a": "Monster Among Men",
+     "pts": 80
+    },
+    {
+     "a": "Meet You There",
+     "pts": 80
+    },
+    {
+     "a": "Babylon",
+     "pts": 80
+    },
+    {
+     "a": "Kill My Time",
+     "pts": 80
+    },
+    {
+     "a": "Moodswings",
+     "pts": 80
+    },
+    {
+     "a": "Flatline",
+     "pts": 80
+    },
+    {
+     "a": "Emotions",
+     "pts": 80
+    },
+    {
+     "a": "Bloodhound",
+     "pts": 80
+    },
+    {
+     "a": "Tears!",
+     "pts": 80
+    },
+    {
+     "a": "No. 1 Obsession",
+     "pts": 80
+    },
+    {
+     "a": "I'm Scared I'll Never Sleep Again",
+     "pts": 80
+    },
+    {
+     "a": "Istillfeelthesame",
+     "pts": 80
+    },
+    {
+     "a": "Ghost",
+     "pts": 80
+    },
+    {
+     "a": "Sick of Myself",
+     "pts": 80
+    },
+    {
+     "a": "Evolve",
+     "pts": 80
+    },
+    {
+     "a": "The Rocks",
+     "pts": 80
+    },
+    {
+     "a": "Jawbreaker",
+     "pts": 80
+    },
+    {
+     "a": "Heartache on the Big Screen",
+     "pts": 100
+    },
+    {
+     "a": "The Only Reason",
+     "pts": 100
+    },
+    {
+     "a": "Rejects",
+     "pts": 100
+    },
+    {
+     "a": "Disconnected",
+     "pts": 100
+    },
+    {
+     "a": "Wherever You Are",
+     "pts": 100
+    },
+    {
+     "a": "Wrapped Around Your Finger",
+     "pts": 100
+    },
+    {
+     "a": "Daylight",
+     "pts": 100
+    },
+    {
+     "a": "Just Saying",
+     "pts": 100
+    },
+    {
+     "a": "Greenlight",
+     "pts": 100
+    },
+    {
+     "a": "Tomorrow Never Dies",
+     "pts": 100
+    },
+    {
+     "a": "Independence Day",
+     "pts": 100
+    },
+    {
+     "a": "Close as Strangers",
+     "pts": 100
+    },
+    {
+     "a": "The Space Between a Rock and a Hard Place",
+     "pts": 100
+    },
+    {
+     "a": "Story of Another Us",
+     "pts": 100
+    },
+    {
+     "a": "Lost in Reality",
+     "pts": 100
+    },
+    {
+     "a": "Over and Out",
+     "pts": 100
+    },
+    {
+     "a": "Broken Pieces",
+     "pts": 100
+    },
+    {
+     "a": "When You Walk Away",
+     "pts": 100
+    },
+    {
+     "a": "Best Friend",
+     "pts": 100
+    },
+    {
+     "a": "Midnight",
+     "pts": 100
+    },
+    {
+     "a": "Start Over",
+     "pts": 100
+    },
+    {
+     "a": "Wishful Dreaming",
+     "pts": 100
+    },
+    {
+     "a": "Chest",
+     "pts": 100
+    },
+    {
+     "a": "I'll Find You",
+     "pts": 100
+    },
+    {
+     "a": "Cool Dad",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Night Changes",
+    "Story of My Life",
+    "Little Things"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a Coachella headliner",
+   "pool": "own",
+   "dict": "people",
+   "why": "never headlined Coachella!!",
+   "nope": {
+    "Lizzo": "she joined Harry's set!! not a headliner",
+    "Shania Twain": "she joined Harry's set!! not a headliner",
+    "Daft Punk": "a LEGENDARY set (2006), but not a headliner!!",
+    "One Direction": "never played Coachella :(",
+    "Taylor Swift": "never played Coachella!!"
+   },
+   "answers": [
+    {
+     "a": "Harry Styles",
+     "pts": 10,
+     "aka": [
+      "harry"
+     ],
+     "credit": "HARRY!! (2022)"
+    },
+    {
+     "a": "Beyoncé",
+     "pts": 25,
+     "aka": [
+      "beyonce",
+      "beychella"
+     ],
+     "credit": "2018"
+    },
+    {
+     "a": "Lady Gaga",
+     "pts": 25,
+     "aka": [
+      "gaga"
+     ],
+     "credit": "2017 and 2025"
+    },
+    {
+     "a": "Ariana Grande",
+     "pts": 25,
+     "aka": [
+      "ariana"
+     ],
+     "credit": "2019"
+    },
+    {
+     "a": "Billie Eilish",
+     "pts": 25,
+     "aka": [
+      "billie"
+     ],
+     "credit": "2022"
+    },
+    {
+     "a": "Sabrina Carpenter",
+     "pts": 25,
+     "aka": [
+      "sabrina"
+     ],
+     "credit": "2026"
+    },
+    {
+     "a": "Justin Bieber",
+     "pts": 40,
+     "aka": [
+      "bieber"
+     ],
+     "credit": "2026"
+    },
+    {
+     "a": "Kendrick Lamar",
+     "pts": 40,
+     "aka": [
+      "kendrick"
+     ],
+     "credit": "2017"
+    },
+    {
+     "a": "The Weeknd",
+     "pts": 40,
+     "aka": [
+      "weeknd"
+     ],
+     "credit": "2018 and 2022"
+    },
+    {
+     "a": "Drake",
+     "pts": 40,
+     "credit": "2015"
+    },
+    {
+     "a": "Bad Bunny",
+     "pts": 40,
+     "credit": "2023"
+    },
+    {
+     "a": "Blackpink",
+     "pts": 40,
+     "aka": [
+      "black pink"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "Coldplay",
+     "pts": 40,
+     "credit": "2005"
+    },
+    {
+     "a": "Eminem",
+     "pts": 40,
+     "credit": "2018"
+    },
+    {
+     "a": "Tyler, the Creator",
+     "pts": 40,
+     "aka": [
+      "tyler the creator"
+     ],
+     "credit": "2024"
+    },
+    {
+     "a": "Lana Del Rey",
+     "pts": 40,
+     "aka": [
+      "lana"
+     ],
+     "credit": "2024"
+    },
+    {
+     "a": "Doja Cat",
+     "pts": 40,
+     "credit": "2024"
+    },
+    {
+     "a": "Post Malone",
+     "pts": 40,
+     "credit": "2025"
+    },
+    {
+     "a": "Kanye West",
+     "pts": 40,
+     "aka": [
+      "kanye",
+      "ye"
+     ],
+     "credit": "2011"
+    },
+    {
+     "a": "Paul McCartney",
+     "pts": 40,
+     "credit": "2009"
+    },
+    {
+     "a": "Frank Ocean",
+     "pts": 60,
+     "credit": "2023"
+    },
+    {
+     "a": "Karol G",
+     "pts": 60,
+     "credit": "2026"
+    },
+    {
+     "a": "No Doubt",
+     "pts": 60,
+     "credit": "2024"
+    },
+    {
+     "a": "Green Day",
+     "pts": 60,
+     "credit": "2025"
+    },
+    {
+     "a": "Travis Scott",
+     "pts": 60,
+     "credit": "2025"
+    },
+    {
+     "a": "Blink-182",
+     "pts": 60,
+     "aka": [
+      "blink 182"
+     ],
+     "credit": "2023"
+    },
+    {
+     "a": "Swedish House Mafia",
+     "pts": 60,
+     "credit": "2022"
+    },
+    {
+     "a": "Childish Gambino",
+     "pts": 60,
+     "credit": "2019"
+    },
+    {
+     "a": "Tame Impala",
+     "pts": 60,
+     "credit": "2019"
+    },
+    {
+     "a": "Radiohead",
+     "pts": 60,
+     "credit": "2004, 2012 and 2017"
+    },
+    {
+     "a": "Jay-Z",
+     "pts": 60,
+     "aka": [
+      "jay z"
+     ],
+     "credit": "2010"
+    },
+    {
+     "a": "Prince",
+     "pts": 60,
+     "credit": "2008"
+    },
+    {
+     "a": "The Cure",
+     "pts": 60,
+     "credit": "2004 and 2009"
+    },
+    {
+     "a": "Red Hot Chili Peppers",
+     "pts": 60,
+     "aka": [
+      "rhcp"
+     ],
+     "credit": "2003, 2007 and 2013"
+    },
+    {
+     "a": "The Killers",
+     "pts": 60,
+     "credit": "2009"
+    },
+    {
+     "a": "Gorillaz",
+     "pts": 60,
+     "credit": "2010"
+    },
+    {
+     "a": "The Strokes",
+     "pts": 60,
+     "credit": "2011"
+    },
+    {
+     "a": "Dr. Dre",
+     "pts": 60,
+     "aka": [
+      "dr dre"
+     ],
+     "credit": "2012, with Snoop"
+    },
+    {
+     "a": "Snoop Dogg",
+     "pts": 60,
+     "aka": [
+      "snoop"
+     ],
+     "credit": "2012, with Dre"
+    },
+    {
+     "a": "Outkast",
+     "pts": 60,
+     "credit": "2014"
+    },
+    {
+     "a": "AC/DC",
+     "pts": 60,
+     "aka": [
+      "acdc"
+     ],
+     "credit": "2015"
+    },
+    {
+     "a": "Guns N' Roses",
+     "pts": 60,
+     "aka": [
+      "guns n roses",
+      "gnr"
+     ],
+     "credit": "2016"
+    },
+    {
+     "a": "Calvin Harris",
+     "pts": 60,
+     "credit": "2016 and 2023"
+    },
+    {
+     "a": "Rage Against the Machine",
+     "pts": 60,
+     "aka": [
+      "ratm"
+     ],
+     "credit": "1999 and 2007"
+    },
+    {
+     "a": "Oasis",
+     "pts": 60,
+     "credit": "2002"
+    },
+    {
+     "a": "Beastie Boys",
+     "pts": 60,
+     "credit": "2003"
+    },
+    {
+     "a": "Nine Inch Nails",
+     "pts": 60,
+     "aka": [
+      "nin"
+     ],
+     "credit": "2005"
+    },
+    {
+     "a": "Dua Lipa",
+     "pts": 60,
+     "credit": "announced for 2027!!"
+    },
+    {
+     "a": "SZA",
+     "pts": 60,
+     "credit": "announced for 2027!!"
+    },
+    {
+     "a": "Arcade Fire",
+     "pts": 80,
+     "credit": "2011 and 2014"
+    },
+    {
+     "a": "Muse",
+     "pts": 80,
+     "credit": "2010 and 2014"
+    },
+    {
+     "a": "Kings of Leon",
+     "pts": 80,
+     "credit": "2011"
+    },
+    {
+     "a": "The Black Keys",
+     "pts": 80,
+     "credit": "2012"
+    },
+    {
+     "a": "The Stone Roses",
+     "pts": 80,
+     "credit": "2013"
+    },
+    {
+     "a": "Blur",
+     "pts": 80,
+     "credit": "2013"
+    },
+    {
+     "a": "Phoenix",
+     "pts": 80,
+     "credit": "2013"
+    },
+    {
+     "a": "Jack White",
+     "pts": 80,
+     "credit": "2015"
+    },
+    {
+     "a": "LCD Soundsystem",
+     "pts": 80,
+     "credit": "2016"
+    },
+    {
+     "a": "Beck",
+     "pts": 80,
+     "credit": "1999"
+    },
+    {
+     "a": "Tool",
+     "pts": 80,
+     "credit": "1999 and 2006"
+    },
+    {
+     "a": "Björk",
+     "pts": 80,
+     "aka": [
+      "bjork"
+     ],
+     "credit": "2002 and 2007"
+    },
+    {
+     "a": "Depeche Mode",
+     "pts": 80,
+     "credit": "2006"
+    },
+    {
+     "a": "Jack Johnson",
+     "pts": 80,
+     "credit": "2008"
+    },
+    {
+     "a": "Roger Waters",
+     "pts": 80,
+     "credit": "2008"
+    },
+    {
+     "a": "Jane's Addiction",
+     "pts": 100,
+     "aka": [
+      "janes addiction"
+     ],
+     "credit": "2001"
+    },
+    {
+     "a": "Portishead",
+     "pts": 100,
+     "credit": "2008"
+    },
+    {
+     "a": "Anyma",
+     "pts": 100,
+     "credit": "2026"
+    }
+   ],
+   "decoys": [
+    "Lizzo",
+    "Shania Twain",
+    "Daft Punk",
+    "One Direction",
+    "Taylor Swift"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a famous Liam (not Payne!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Liam we know!!",
+   "nope": {
+    "Liam Payne": "we said NOT Payne!! ♥",
+    "Liam": "first AND last name pls!!",
+    "Liam James Payne": "we said NOT Payne!! ♥"
+   },
+   "answers": [
+    {
+     "a": "Liam Neeson",
+     "pts": 10,
+     "aka": [
+      "neeson"
+     ],
+     "credit": "\"I will find you...\""
+    },
+    {
+     "a": "Liam Hemsworth",
+     "pts": 25,
+     "credit": "Miley's ex!!"
+    },
+    {
+     "a": "Liam Gallagher",
+     "pts": 25,
+     "credit": "Oasis!! (Louis's favourite band)"
+    },
+    {
+     "a": "Liam Cunningham",
+     "pts": 60,
+     "credit": "Game of Thrones"
+    },
+    {
+     "a": "Liam Lawson",
+     "pts": 60,
+     "credit": "F1"
+    },
+    {
+     "a": "Liam Howlett",
+     "pts": 60,
+     "credit": "The Prodigy"
+    },
+    {
+     "a": "Liam Charles",
+     "pts": 60,
+     "credit": "Bake Off!!"
+    },
+    {
+     "a": "Liam Delap",
+     "pts": 60,
+     "credit": "footballer"
+    },
+    {
+     "a": "Liam Aiken",
+     "pts": 80,
+     "credit": "A Series of Unfortunate Events"
+    },
+    {
+     "a": "Liam James",
+     "pts": 80,
+     "credit": "The Way Way Back"
+    },
+    {
+     "a": "Liam McIntyre",
+     "pts": 80,
+     "credit": "Spartacus"
+    },
+    {
+     "a": "Liam Fox",
+     "pts": 80,
+     "credit": "politician"
+    },
+    {
+     "a": "Liam Brady",
+     "pts": 80,
+     "credit": "footballer"
+    },
+    {
+     "a": "Liam Livingstone",
+     "pts": 80,
+     "credit": "cricketer"
+    },
+    {
+     "a": "Liam Rosenior",
+     "pts": 80,
+     "credit": "football manager"
+    },
+    {
+     "a": "Liam Byrne",
+     "pts": 100,
+     "credit": "politician"
+    },
+    {
+     "a": "Liam Fray",
+     "pts": 100,
+     "credit": "The Courteeners"
+    },
+    {
+     "a": "Liam Clancy",
+     "pts": 100,
+     "credit": "folk singer"
+    },
+    {
+     "a": "Liam Finn",
+     "pts": 100,
+     "credit": "musician"
+    },
+    {
+     "a": "Liam Kyle Sullivan",
+     "pts": 100,
+     "credit": "\"Shoes\"!!"
+    },
+    {
+     "a": "Liam Plunkett",
+     "pts": 100,
+     "credit": "cricketer"
+    },
+    {
+     "a": "Liam Williams",
+     "pts": 100,
+     "credit": "rugby"
+    },
+    {
+     "a": "Liam Tancock",
+     "pts": 100,
+     "credit": "swimmer"
+    },
+    {
+     "a": "Liam Hendriks",
+     "pts": 100,
+     "credit": "baseball"
+    },
+    {
+     "a": "Liam Cooper",
+     "pts": 100,
+     "credit": "footballer"
+    },
+    {
+     "a": "Liam Dunbar",
+     "pts": 100,
+     "credit": "Teen Wolf"
+    }
+   ],
+   "decoys": [
+    "Liam Payne",
+    "Liam",
+    "Liam James Payne"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a British band",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a British band!!",
+   "nope": {
+    "One Direction": "lol nope, pick another!!",
+    "U2": "Irish!! (so close)",
+    "The Cranberries": "Irish!!",
+    "Westlife": "Irish!!",
+    "Boyzone": "Irish!!",
+    "The Script": "Irish!!",
+    "Inhaler": "Irish!!",
+    "Kodaline": "Irish!!",
+    "Maroon 5": "American!!",
+    "Imagine Dragons": "American!!",
+    "Jonas Brothers": "American!!",
+    "Backstreet Boys": "American!!",
+    "NSYNC": "American!!",
+    "5 Seconds of Summer": "Australian!!",
+    "ABBA": "Swedish!!",
+    "BTS": "Korean!!",
+    "Blackpink": "Korean!!"
+   },
+   "answers": [
+    {
+     "a": "The Beatles",
+     "pts": 10,
+     "aka": [
+      "beatles"
+     ]
+    },
+    {
+     "a": "Coldplay",
+     "pts": 25
+    },
+    {
+     "a": "Queen",
+     "pts": 25
+    },
+    {
+     "a": "Oasis",
+     "pts": 25,
+     "credit": "Louis's favourite!!"
+    },
+    {
+     "a": "The Rolling Stones",
+     "pts": 25,
+     "aka": [
+      "rolling stones",
+      "the stones"
+     ]
+    },
+    {
+     "a": "Arctic Monkeys",
+     "pts": 25
+    },
+    {
+     "a": "Radiohead",
+     "pts": 40
+    },
+    {
+     "a": "Muse",
+     "pts": 40
+    },
+    {
+     "a": "Blur",
+     "pts": 40
+    },
+    {
+     "a": "The 1975",
+     "pts": 40,
+     "aka": [
+      "1975"
+     ]
+    },
+    {
+     "a": "Little Mix",
+     "pts": 40
+    },
+    {
+     "a": "Spice Girls",
+     "pts": 40,
+     "aka": [
+      "the spice girls"
+     ]
+    },
+    {
+     "a": "Take That",
+     "pts": 40
+    },
+    {
+     "a": "The Who",
+     "pts": 40
+    },
+    {
+     "a": "Led Zeppelin",
+     "pts": 40
+    },
+    {
+     "a": "Pink Floyd",
+     "pts": 40
+    },
+    {
+     "a": "Black Sabbath",
+     "pts": 40
+    },
+    {
+     "a": "McFly",
+     "pts": 40,
+     "credit": "they wrote songs with 1D!!"
+    },
+    {
+     "a": "The Wanted",
+     "pts": 40
+    },
+    {
+     "a": "Mumford & Sons",
+     "pts": 40,
+     "aka": [
+      "mumford and sons"
+     ]
+    },
+    {
+     "a": "Florence + the Machine",
+     "pts": 40,
+     "aka": [
+      "florence and the machine"
+     ]
+    },
+    {
+     "a": "Bastille",
+     "pts": 40
+    },
+    {
+     "a": "The Police",
+     "pts": 40
+    },
+    {
+     "a": "Duran Duran",
+     "pts": 40
+    },
+    {
+     "a": "Gorillaz",
+     "pts": 40
+    },
+    {
+     "a": "The Kinks",
+     "pts": 60,
+     "aka": [
+      "kinks"
+     ]
+    },
+    {
+     "a": "The Clash",
+     "pts": 60
+    },
+    {
+     "a": "Sex Pistols",
+     "pts": 60,
+     "aka": [
+      "the sex pistols"
+     ]
+    },
+    {
+     "a": "The Smiths",
+     "pts": 60
+    },
+    {
+     "a": "The Cure",
+     "pts": 60
+    },
+    {
+     "a": "Joy Division",
+     "pts": 60
+    },
+    {
+     "a": "New Order",
+     "pts": 60
+    },
+    {
+     "a": "Depeche Mode",
+     "pts": 60
+    },
+    {
+     "a": "Wham!",
+     "pts": 60
+    },
+    {
+     "a": "Bee Gees",
+     "pts": 60,
+     "aka": [
+      "the bee gees"
+     ]
+    },
+    {
+     "a": "Dire Straits",
+     "pts": 60
+    },
+    {
+     "a": "Def Leppard",
+     "pts": 60
+    },
+    {
+     "a": "Iron Maiden",
+     "pts": 60
+    },
+    {
+     "a": "Deep Purple",
+     "pts": 60
+    },
+    {
+     "a": "Genesis",
+     "pts": 60
+    },
+    {
+     "a": "Keane",
+     "pts": 60
+    },
+    {
+     "a": "Snow Patrol",
+     "pts": 60,
+     "credit": "Northern Irish, and wrote with 1D!!"
+    },
+    {
+     "a": "Kaiser Chiefs",
+     "pts": 60
+    },
+    {
+     "a": "Franz Ferdinand",
+     "pts": 60
+    },
+    {
+     "a": "Kasabian",
+     "pts": 60
+    },
+    {
+     "a": "The Libertines",
+     "pts": 60
+    },
+    {
+     "a": "Stereophonics",
+     "pts": 60
+    },
+    {
+     "a": "Manic Street Preachers",
+     "pts": 60,
+     "aka": [
+      "manics"
+     ]
+    },
+    {
+     "a": "Pulp",
+     "pts": 60
+    },
+    {
+     "a": "The Verve",
+     "pts": 60
+    },
+    {
+     "a": "The Stone Roses",
+     "pts": 60
+    },
+    {
+     "a": "Massive Attack",
+     "pts": 60
+    },
+    {
+     "a": "Bring Me the Horizon",
+     "pts": 60,
+     "aka": [
+      "bmth"
+     ]
+    },
+    {
+     "a": "Biffy Clyro",
+     "pts": 60
+    },
+    {
+     "a": "Royal Blood",
+     "pts": 60
+    },
+    {
+     "a": "Wolf Alice",
+     "pts": 60
+    },
+    {
+     "a": "The Vamps",
+     "pts": 60
+    },
+    {
+     "a": "Busted",
+     "pts": 60
+    },
+    {
+     "a": "JLS",
+     "pts": 60
+    },
+    {
+     "a": "Girls Aloud",
+     "pts": 60
+    },
+    {
+     "a": "Sugababes",
+     "pts": 60
+    },
+    {
+     "a": "Glass Animals",
+     "pts": 60
+    },
+    {
+     "a": "Rudimental",
+     "pts": 60
+    },
+    {
+     "a": "Clean Bandit",
+     "pts": 60
+    },
+    {
+     "a": "alt-J",
+     "pts": 60,
+     "aka": [
+      "alt j"
+     ]
+    },
+    {
+     "a": "Foals",
+     "pts": 60
+    },
+    {
+     "a": "Catfish and the Bottlemen",
+     "pts": 60
+    },
+    {
+     "a": "Wet Leg",
+     "pts": 60,
+     "credit": "opened for Harry!!"
+    },
+    {
+     "a": "Madness",
+     "pts": 60
+    },
+    {
+     "a": "Status Quo",
+     "pts": 60
+    },
+    {
+     "a": "Simply Red",
+     "pts": 60
+    },
+    {
+     "a": "Tears for Fears",
+     "pts": 60
+    },
+    {
+     "a": "Culture Club",
+     "pts": 60
+    },
+    {
+     "a": "Pet Shop Boys",
+     "pts": 60
+    },
+    {
+     "a": "Eurythmics",
+     "pts": 60
+    },
+    {
+     "a": "Bananarama",
+     "pts": 60
+    },
+    {
+     "a": "Steps",
+     "pts": 60
+    },
+    {
+     "a": "S Club 7",
+     "pts": 60
+    },
+    {
+     "a": "Blue",
+     "pts": 60
+    },
+    {
+     "a": "Elbow",
+     "pts": 60
+    },
+    {
+     "a": "Travis",
+     "pts": 60
+    },
+    {
+     "a": "Placebo",
+     "pts": 60
+    },
+    {
+     "a": "Electric Light Orchestra",
+     "pts": 60,
+     "aka": [
+      "elo"
+     ]
+    },
+    {
+     "a": "The Prodigy",
+     "pts": 60
+    },
+    {
+     "a": "The Jam",
+     "pts": 60
+    },
+    {
+     "a": "Fleetwood Mac",
+     "pts": 60,
+     "credit": "started out British!!"
+    },
+    {
+     "a": "Supergrass",
+     "pts": 80
+    },
+    {
+     "a": "Suede",
+     "pts": 80
+    },
+    {
+     "a": "Happy Mondays",
+     "pts": 80
+    },
+    {
+     "a": "The Charlatans",
+     "pts": 80
+    },
+    {
+     "a": "Primal Scream",
+     "pts": 80
+    },
+    {
+     "a": "Portishead",
+     "pts": 80
+    },
+    {
+     "a": "Years & Years",
+     "pts": 80,
+     "aka": [
+      "years and years"
+     ]
+    },
+    {
+     "a": "London Grammar",
+     "pts": 80
+    },
+    {
+     "a": "Two Door Cinema Club",
+     "pts": 80
+    },
+    {
+     "a": "The Courteeners",
+     "pts": 80
+    },
+    {
+     "a": "UB40",
+     "pts": 80
+    },
+    {
+     "a": "Spandau Ballet",
+     "pts": 80
+    },
+    {
+     "a": "Erasure",
+     "pts": 80
+    },
+    {
+     "a": "Five",
+     "pts": 80,
+     "aka": [
+      "5ive"
+     ]
+    },
+    {
+     "a": "East 17",
+     "pts": 80
+    },
+    {
+     "a": "Bombay Bicycle Club",
+     "pts": 80
+    },
+    {
+     "a": "The Kooks",
+     "pts": 80
+    },
+    {
+     "a": "Editors",
+     "pts": 80
+    },
+    {
+     "a": "The Maccabees",
+     "pts": 80
+    },
+    {
+     "a": "Doves",
+     "pts": 80
+    },
+    {
+     "a": "Embrace",
+     "pts": 80
+    },
+    {
+     "a": "Ocean Colour Scene",
+     "pts": 80
+    },
+    {
+     "a": "Space",
+     "pts": 80
+    },
+    {
+     "a": "Sleeper",
+     "pts": 80
+    },
+    {
+     "a": "Echo & the Bunnymen",
+     "pts": 80,
+     "aka": [
+      "echo and the bunnymen"
+     ]
+    },
+    {
+     "a": "Simple Minds",
+     "pts": 80
+    },
+    {
+     "a": "Big Country",
+     "pts": 80
+    },
+    {
+     "a": "The Darkness",
+     "pts": 80
+    },
+    {
+     "a": "Feeder",
+     "pts": 80
+    },
+    {
+     "a": "Hard-Fi",
+     "pts": 80
+    },
+    {
+     "a": "Razorlight",
+     "pts": 80
+    },
+    {
+     "a": "The Fratellis",
+     "pts": 80
+    },
+    {
+     "a": "Blossoms",
+     "pts": 80
+    },
+    {
+     "a": "The Snuts",
+     "pts": 80
+    },
+    {
+     "a": "Sports Team",
+     "pts": 80
+    },
+    {
+     "a": "Inspiral Carpets",
+     "pts": 100
+    },
+    {
+     "a": "James",
+     "pts": 100
+    },
+    {
+     "a": "Shed Seven",
+     "pts": 100
+    },
+    {
+     "a": "Cast",
+     "pts": 100
+    },
+    {
+     "a": "The La's",
+     "pts": 100,
+     "aka": [
+      "the las"
+     ]
+    }
+   ],
+   "decoys": [
+    "One Direction",
+    "U2",
+    "The Cranberries",
+    "Westlife",
+    "Boyzone",
+    "The Script",
+    "Inhaler",
+    "Kodaline",
+    "Maroon 5",
+    "Imagine Dragons",
+    "Jonas Brothers",
+    "Backstreet Boys",
+    "NSYNC",
+    "5 Seconds of Summer",
+    "ABBA",
+    "BTS",
+    "Blackpink"
+   ]
+  }
+ ]
+}

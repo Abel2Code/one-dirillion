@@ -1,0 +1,2618 @@
+{
+ "quiz": 9,
+ "date": "2026-12-17",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a 1D song with a ONE-word title",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's {words} words!!",
+   "answers": [
+    {
+     "a": "History",
+     "pts": 10
+    },
+    {
+     "a": "Perfect",
+     "pts": 25
+    },
+    {
+     "a": "Moments",
+     "pts": 40
+    },
+    {
+     "a": "Diana",
+     "pts": 40
+    },
+    {
+     "a": "Strong",
+     "pts": 40
+    },
+    {
+     "a": "Happily",
+     "pts": 40
+    },
+    {
+     "a": "18",
+     "pts": 40
+    },
+    {
+     "a": "Fireproof",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "Olivia",
+     "pts": 40
+    },
+    {
+     "a": "Taken",
+     "pts": 60
+    },
+    {
+     "a": "Spaces",
+     "pts": 60
+    },
+    {
+     "a": "Clouds",
+     "pts": 60
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Wolves",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Magic",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    },
+    {
+     "a": "Home",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name an Ed Sheeran song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that an Ed Sheeran song??",
+   "dictLine": "that's {by}, not Ed!!",
+   "nope": {
+    "Little Things": "Ed WROTE it, but 1D sang it!! so close",
+    "Moments": "Ed WROTE it, but 1D sang it!! so close",
+    "Over Again": "Ed co-wrote it, but 1D sang it!! so close",
+    "Love Yourself": "Ed co-wrote it, but it's Bieber's!!",
+    "Night Changes": "that's 1D!! not Ed"
+   },
+   "answers": [
+    {
+     "a": "Shape of You",
+     "pts": 10
+    },
+    {
+     "a": "Perfect",
+     "pts": 25
+    },
+    {
+     "a": "Thinking Out Loud",
+     "pts": 25
+    },
+    {
+     "a": "Photograph",
+     "pts": 25
+    },
+    {
+     "a": "The A Team",
+     "pts": 25,
+     "aka": [
+      "a team"
+     ]
+    },
+    {
+     "a": "Castle on the Hill",
+     "pts": 25
+    },
+    {
+     "a": "Bad Habits",
+     "pts": 25
+    },
+    {
+     "a": "Shivers",
+     "pts": 40
+    },
+    {
+     "a": "Galway Girl",
+     "pts": 40
+    },
+    {
+     "a": "Happier",
+     "pts": 40
+    },
+    {
+     "a": "Lego House",
+     "pts": 40
+    },
+    {
+     "a": "Sing",
+     "pts": 40
+    },
+    {
+     "a": "Don't",
+     "pts": 40
+    },
+    {
+     "a": "Give Me Love",
+     "pts": 40
+    },
+    {
+     "a": "I See Fire",
+     "pts": 40
+    },
+    {
+     "a": "Supermarket Flowers",
+     "pts": 40
+    },
+    {
+     "a": "Dive",
+     "pts": 40
+    },
+    {
+     "a": "Kiss Me",
+     "pts": 40
+    },
+    {
+     "a": "Tenerife Sea",
+     "pts": 40
+    },
+    {
+     "a": "Afire Love",
+     "pts": 40
+    },
+    {
+     "a": "Eyes Closed",
+     "pts": 40
+    },
+    {
+     "a": "I Don't Care",
+     "pts": 40,
+     "credit": "with Justin Bieber"
+    },
+    {
+     "a": "Beautiful People",
+     "pts": 40
+    },
+    {
+     "a": "South of the Border",
+     "pts": 40
+    },
+    {
+     "a": "Everything Has Changed",
+     "pts": 40,
+     "credit": "with Taylor Swift"
+    },
+    {
+     "a": "Overpass Graffiti",
+     "pts": 40
+    },
+    {
+     "a": "2step",
+     "pts": 40,
+     "aka": [
+      "2 step",
+      "two step"
+     ]
+    },
+    {
+     "a": "Merry Christmas",
+     "pts": 40,
+     "credit": "with Elton John"
+    },
+    {
+     "a": "Azizam",
+     "pts": 40
+    },
+    {
+     "a": "Bloodstream",
+     "pts": 40
+    },
+    {
+     "a": "Drunk",
+     "pts": 40
+    },
+    {
+     "a": "Small Bump",
+     "pts": 40
+    },
+    {
+     "a": "You Need Me, I Don't Need You",
+     "pts": 40,
+     "aka": [
+      "you need me i dont need you"
+     ]
+    },
+    {
+     "a": "Celestial",
+     "pts": 40
+    },
+    {
+     "a": "Wake Me Up",
+     "pts": 60
+    },
+    {
+     "a": "U.N.I.",
+     "pts": 60,
+     "aka": [
+      "uni"
+     ]
+    },
+    {
+     "a": "Grade 8",
+     "pts": 60
+    },
+    {
+     "a": "This",
+     "pts": 60
+    },
+    {
+     "a": "The City",
+     "pts": 60
+    },
+    {
+     "a": "One",
+     "pts": 60
+    },
+    {
+     "a": "I'm a Mess",
+     "pts": 60
+    },
+    {
+     "a": "Nina",
+     "pts": 60
+    },
+    {
+     "a": "Runaway",
+     "pts": 60
+    },
+    {
+     "a": "The Man",
+     "pts": 60
+    },
+    {
+     "a": "All of the Stars",
+     "pts": 60
+    },
+    {
+     "a": "Take It Back",
+     "pts": 60
+    },
+    {
+     "a": "Eraser",
+     "pts": 60
+    },
+    {
+     "a": "New Man",
+     "pts": 60
+    },
+    {
+     "a": "Hearts Don't Break Around Here",
+     "pts": 60
+    },
+    {
+     "a": "What Do I Know?",
+     "pts": 60
+    },
+    {
+     "a": "How Would You Feel (Paean)",
+     "pts": 60,
+     "aka": [
+      "how would you feel"
+     ]
+    },
+    {
+     "a": "Barcelona",
+     "pts": 60
+    },
+    {
+     "a": "Nancy Mulligan",
+     "pts": 60
+    },
+    {
+     "a": "Bibia Be Ye Ye",
+     "pts": 60
+    },
+    {
+     "a": "Save Myself",
+     "pts": 60
+    },
+    {
+     "a": "Cross Me",
+     "pts": 60
+    },
+    {
+     "a": "Take Me Back to London",
+     "pts": 60
+    },
+    {
+     "a": "Best Part of Me",
+     "pts": 60
+    },
+    {
+     "a": "Antisocial",
+     "pts": 60
+    },
+    {
+     "a": "Remember the Name",
+     "pts": 60
+    },
+    {
+     "a": "Blow",
+     "pts": 60
+    },
+    {
+     "a": "Tides",
+     "pts": 60
+    },
+    {
+     "a": "First Times",
+     "pts": 60
+    },
+    {
+     "a": "The Joker and the Queen",
+     "pts": 60
+    },
+    {
+     "a": "Leave Your Life",
+     "pts": 60
+    },
+    {
+     "a": "Collide",
+     "pts": 60
+    },
+    {
+     "a": "Visiting Hours",
+     "pts": 60
+    },
+    {
+     "a": "Love in Slow Motion",
+     "pts": 60
+    },
+    {
+     "a": "Boat",
+     "pts": 60
+    },
+    {
+     "a": "Salt Water",
+     "pts": 60
+    },
+    {
+     "a": "Life Goes On",
+     "pts": 60
+    },
+    {
+     "a": "Old Phone",
+     "pts": 60
+    },
+    {
+     "a": "Sapphire",
+     "pts": 60
+    },
+    {
+     "a": "A Little More",
+     "pts": 60
+    },
+    {
+     "a": "Camera",
+     "pts": 60
+    },
+    {
+     "a": "End Game",
+     "pts": 60,
+     "credit": "Taylor Swift's, with Ed & Future"
+    },
+    {
+     "a": "River",
+     "pts": 60,
+     "credit": "Eminem's, with Ed"
+    },
+    {
+     "a": "Peru",
+     "pts": 60,
+     "credit": "with Fireboy DML"
+    },
+    {
+     "a": "Lay It All on Me",
+     "pts": 60,
+     "credit": "with Rudimental"
+    },
+    {
+     "a": "Little Bird",
+     "pts": 80
+    },
+    {
+     "a": "Gold Rush",
+     "pts": 80
+    },
+    {
+     "a": "Autumn Leaves",
+     "pts": 80
+    },
+    {
+     "a": "Sunburn",
+     "pts": 80
+    },
+    {
+     "a": "The Parting Glass",
+     "pts": 80
+    },
+    {
+     "a": "Shirtsleeves",
+     "pts": 80
+    },
+    {
+     "a": "Even My Dad Does Sometimes",
+     "pts": 80
+    },
+    {
+     "a": "English Rose",
+     "pts": 80
+    },
+    {
+     "a": "Feels",
+     "pts": 80
+    },
+    {
+     "a": "Put It All on Me",
+     "pts": 80
+    },
+    {
+     "a": "Nothing on You",
+     "pts": 80
+    },
+    {
+     "a": "I Don't Want Your Money",
+     "pts": 80
+    },
+    {
+     "a": "1000 Nights",
+     "pts": 80,
+     "aka": [
+      "one thousand nights"
+     ]
+    },
+    {
+     "a": "Way to Break My Heart",
+     "pts": 80
+    },
+    {
+     "a": "Stop the Rain",
+     "pts": 80
+    },
+    {
+     "a": "Sandman",
+     "pts": 80
+    },
+    {
+     "a": "Be Right Now",
+     "pts": 80
+    },
+    {
+     "a": "Afterglow",
+     "pts": 80
+    },
+    {
+     "a": "Dusty",
+     "pts": 80
+    },
+    {
+     "a": "End of Youth",
+     "pts": 80
+    },
+    {
+     "a": "Colourblind",
+     "pts": 80,
+     "aka": [
+      "colorblind"
+     ]
+    },
+    {
+     "a": "Curtains",
+     "pts": 80
+    },
+    {
+     "a": "Borderline",
+     "pts": 80
+    },
+    {
+     "a": "Spark",
+     "pts": 80
+    },
+    {
+     "a": "Vega",
+     "pts": 80
+    },
+    {
+     "a": "Sycamore",
+     "pts": 80
+    },
+    {
+     "a": "No Strings",
+     "pts": 80
+    },
+    {
+     "a": "The Hills of Aberfeldy",
+     "pts": 80
+    },
+    {
+     "a": "Magical",
+     "pts": 80
+    },
+    {
+     "a": "England",
+     "pts": 80
+    },
+    {
+     "a": "Amazing",
+     "pts": 80
+    },
+    {
+     "a": "Plastic Bag",
+     "pts": 80
+    },
+    {
+     "a": "American Town",
+     "pts": 80
+    },
+    {
+     "a": "That's on Me",
+     "pts": 80
+    },
+    {
+     "a": "Punchline",
+     "pts": 80
+    },
+    {
+     "a": "Opening",
+     "pts": 80
+    },
+    {
+     "a": "Symmetry",
+     "pts": 80
+    },
+    {
+     "a": "In Other Words",
+     "pts": 80
+    },
+    {
+     "a": "Slowly",
+     "pts": 80
+    },
+    {
+     "a": "Don't Look Down",
+     "pts": 80
+    },
+    {
+     "a": "The Vow",
+     "pts": 80
+    },
+    {
+     "a": "For Always",
+     "pts": 80
+    },
+    {
+     "a": "Heaven",
+     "pts": 80
+    },
+    {
+     "a": "Run",
+     "pts": 80,
+     "credit": "Taylor Swift's, with Ed"
+    },
+    {
+     "a": "Fire on Fire",
+     "pts": 80
+    },
+    {
+     "a": "Touch and Go",
+     "pts": 100
+    },
+    {
+     "a": "Make It Rain",
+     "pts": 100
+    },
+    {
+     "a": "Penguins",
+     "pts": 100
+    },
+    {
+     "a": "One Life",
+     "pts": 100
+    },
+    {
+     "a": "Welcome to the World",
+     "pts": 100
+    },
+    {
+     "a": "Wildflowers",
+     "pts": 100
+    },
+    {
+     "a": "Stoned",
+     "pts": 100
+    },
+    {
+     "a": "Toughest",
+     "pts": 100
+    },
+    {
+     "a": "Moving",
+     "pts": 100
+    },
+    {
+     "a": "When Will I Be Alright",
+     "pts": 100
+    },
+    {
+     "a": "The Day I Was Born",
+     "pts": 100
+    },
+    {
+     "a": "Head > Heels",
+     "pts": 100,
+     "aka": [
+      "head over heels"
+     ]
+    },
+    {
+     "a": "Problems",
+     "pts": 100
+    },
+    {
+     "a": "War Game",
+     "pts": 100
+    },
+    {
+     "a": "Regrets",
+     "pts": 100
+    },
+    {
+     "a": "Skeletons",
+     "pts": 100
+    },
+    {
+     "a": "Technicolour",
+     "pts": 100
+    },
+    {
+     "a": "Spiral",
+     "pts": 100
+    },
+    {
+     "a": "I Don't Wanna Go to Bed",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Little Things",
+    "Moments",
+    "Over Again",
+    "Love Yourself",
+    "Night Changes"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name ANYONE who's been on The X Factor UK (contestant, judge or host)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not on The X Factor UK that we know of!!",
+   "nope": {
+    "Louis": "which Louis?? Tomlinson or Walsh!!",
+    "Paula Abdul": "that's X Factor USA!!",
+    "L.A. Reid": "that's X Factor USA!!",
+    "Demi Lovato": "that's X Factor USA!!",
+    "Britney Spears": "that's X Factor USA!!",
+    "Fifth Harmony": "that's X Factor USA!!",
+    "Ed Sheeran": "nope!! he auditioned for Britannia High instead",
+    "Adele": "nope, never on the show!!"
+   },
+   "answers": [
+    {
+     "a": "Simon Cowell",
+     "pts": 10,
+     "aka": [
+      "simon",
+      "cowell"
+     ],
+     "credit": "judge, and he signed 1D!!"
+    },
+    {
+     "a": "Harry Styles",
+     "pts": 25,
+     "aka": [
+      "harry"
+     ],
+     "credit": "1D (2010)!!"
+    },
+    {
+     "a": "Niall Horan",
+     "pts": 25,
+     "aka": [
+      "niall"
+     ],
+     "credit": "1D (2010)!!"
+    },
+    {
+     "a": "Louis Tomlinson",
+     "pts": 25,
+     "credit": "1D (2010), and a judge in 2018!!"
+    },
+    {
+     "a": "Liam Payne",
+     "pts": 25,
+     "aka": [
+      "liam"
+     ],
+     "credit": "1D (2010), and solo in 2008!!"
+    },
+    {
+     "a": "Zayn Malik",
+     "pts": 25,
+     "aka": [
+      "zayn"
+     ],
+     "credit": "1D (2010)!!"
+    },
+    {
+     "a": "One Direction",
+     "pts": 25,
+     "aka": [
+      "1d"
+     ],
+     "credit": "3rd in 2010 (lol)"
+    },
+    {
+     "a": "Cheryl",
+     "pts": 25,
+     "aka": [
+      "cheryl cole",
+      "cheryl tweedy",
+      "cheryl fernandez-versini"
+     ],
+     "credit": "judge in 1D's year!!"
+    },
+    {
+     "a": "Louis Walsh",
+     "pts": 25,
+     "credit": "judge in 1D's year!!"
+    },
+    {
+     "a": "Dermot O'Leary",
+     "pts": 25,
+     "aka": [
+      "dermot"
+     ],
+     "credit": "host in 1D's year!!"
+    },
+    {
+     "a": "Leona Lewis",
+     "pts": 25,
+     "credit": "won it!! in 2006"
+    },
+    {
+     "a": "Olly Murs",
+     "pts": 25,
+     "credit": "runner-up in 2009"
+    },
+    {
+     "a": "Little Mix",
+     "pts": 25,
+     "credit": "won it!! in 2011"
+    },
+    {
+     "a": "Dannii Minogue",
+     "pts": 40,
+     "aka": [
+      "dannii",
+      "danni minogue"
+     ],
+     "credit": "judge in 1D's year!!"
+    },
+    {
+     "a": "Sharon Osbourne",
+     "pts": 40,
+     "credit": "judge"
+    },
+    {
+     "a": "Gary Barlow",
+     "pts": 40,
+     "credit": "judge"
+    },
+    {
+     "a": "Nicole Scherzinger",
+     "pts": 40,
+     "credit": "judge (and helped make 1D at bootcamp!!)"
+    },
+    {
+     "a": "Tulisa",
+     "pts": 40,
+     "aka": [
+      "tulisa contostavlos"
+     ],
+     "credit": "judge"
+    },
+    {
+     "a": "Kelly Rowland",
+     "pts": 40,
+     "credit": "judge"
+    },
+    {
+     "a": "Mel B",
+     "pts": 40,
+     "aka": [
+      "melanie brown",
+      "scary spice"
+     ],
+     "credit": "judge"
+    },
+    {
+     "a": "Rita Ora",
+     "pts": 40,
+     "credit": "judge"
+    },
+    {
+     "a": "Robbie Williams",
+     "pts": 40,
+     "credit": "judge"
+    },
+    {
+     "a": "Nick Grimshaw",
+     "pts": 40,
+     "aka": [
+      "grimmy"
+     ],
+     "credit": "judge"
+    },
+    {
+     "a": "Caroline Flack",
+     "pts": 40,
+     "credit": "host"
+    },
+    {
+     "a": "Shayne Ward",
+     "pts": 40,
+     "credit": "won it!! in 2005"
+    },
+    {
+     "a": "Alexandra Burke",
+     "pts": 40,
+     "credit": "won it!! in 2008"
+    },
+    {
+     "a": "JLS",
+     "pts": 40,
+     "credit": "runner-up in 2008"
+    },
+    {
+     "a": "Joe McElderry",
+     "pts": 40,
+     "credit": "won it!! in 2009"
+    },
+    {
+     "a": "Stacey Solomon",
+     "pts": 40,
+     "credit": "3rd in 2009"
+    },
+    {
+     "a": "John & Edward",
+     "pts": 40,
+     "credit": "6th in 2009",
+     "aka": [
+      "jedward",
+      "john and edward"
+     ]
+    },
+    {
+     "a": "Matt Cardle",
+     "pts": 40,
+     "credit": "won it!! in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Rebecca Ferguson",
+     "pts": 40,
+     "credit": "runner-up in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Cher Lloyd",
+     "pts": 40,
+     "credit": "4th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "James Arthur",
+     "pts": 40,
+     "credit": "won it!! in 2012"
+    },
+    {
+     "a": "Union J",
+     "pts": 40,
+     "credit": "4th in 2012"
+    },
+    {
+     "a": "Rylan Clark",
+     "pts": 40,
+     "credit": "5th in 2012",
+     "aka": [
+      "rylan",
+      "rylan clark-neal"
+     ]
+    },
+    {
+     "a": "Ella Henderson",
+     "pts": 40,
+     "credit": "6th in 2012"
+    },
+    {
+     "a": "Fleur East",
+     "pts": 40,
+     "credit": "runner-up in 2014"
+    },
+    {
+     "a": "Ayda Field",
+     "pts": 60,
+     "credit": "judge"
+    },
+    {
+     "a": "Kate Thornton",
+     "pts": 60,
+     "credit": "host"
+    },
+    {
+     "a": "Megan McKenna",
+     "pts": 60,
+     "credit": "won The X Factor: Celebrity (2019)"
+    },
+    {
+     "a": "Steve Brookstein",
+     "pts": 60,
+     "credit": "won it!! in 2004"
+    },
+    {
+     "a": "G4",
+     "pts": 60,
+     "credit": "runner-up in 2004"
+    },
+    {
+     "a": "Andy Abraham",
+     "pts": 60,
+     "credit": "runner-up in 2005"
+    },
+    {
+     "a": "Ray Quinn",
+     "pts": 60,
+     "credit": "runner-up in 2006"
+    },
+    {
+     "a": "Leon Jackson",
+     "pts": 60,
+     "credit": "won it!! in 2007"
+    },
+    {
+     "a": "Rhydian Roberts",
+     "pts": 60,
+     "credit": "runner-up in 2007"
+    },
+    {
+     "a": "Same Difference",
+     "pts": 60,
+     "credit": "3rd in 2007"
+    },
+    {
+     "a": "Eoghan Quigg",
+     "pts": 60,
+     "credit": "3rd in 2008"
+    },
+    {
+     "a": "Diana Vickers",
+     "pts": 60,
+     "credit": "4th in 2008"
+    },
+    {
+     "a": "Ruth Lorenzo",
+     "pts": 60,
+     "credit": "5th in 2008"
+    },
+    {
+     "a": "Danyl Johnson",
+     "pts": 60,
+     "credit": "4th in 2009"
+    },
+    {
+     "a": "Lloyd Daniels",
+     "pts": 60,
+     "credit": "5th in 2009"
+    },
+    {
+     "a": "Lucie Jones",
+     "pts": 60,
+     "credit": "8th in 2009"
+    },
+    {
+     "a": "Mary Byrne",
+     "pts": 60,
+     "credit": "5th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Wagner",
+     "pts": 60,
+     "credit": "6th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Katie Waissel",
+     "pts": 60,
+     "credit": "7th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Paije Richardson",
+     "pts": 60,
+     "credit": "8th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Aiden Grimshaw",
+     "pts": 60,
+     "credit": "9th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Treyc Cohen",
+     "pts": 60,
+     "credit": "10th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Belle Amie",
+     "pts": 60,
+     "credit": "11th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "John Adeleye",
+     "pts": 60,
+     "credit": "12th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Diva Fever",
+     "pts": 60,
+     "credit": "13th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Storm Lee",
+     "pts": 60,
+     "credit": "14th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "F.Y.D.",
+     "pts": 60,
+     "credit": "15th in 2010 (1D's year!!)",
+     "aka": [
+      "fyd"
+     ]
+    },
+    {
+     "a": "Nicolo Festa",
+     "pts": 60,
+     "credit": "16th in 2010 (1D's year!!)"
+    },
+    {
+     "a": "Marcus Collins",
+     "pts": 60,
+     "credit": "runner-up in 2011"
+    },
+    {
+     "a": "Amelia Lily",
+     "pts": 60,
+     "credit": "3rd in 2011"
+    },
+    {
+     "a": "Misha B",
+     "pts": 60,
+     "credit": "4th in 2011",
+     "aka": [
+      "misha b"
+     ]
+    },
+    {
+     "a": "Janet Devlin",
+     "pts": 60,
+     "credit": "5th in 2011"
+    },
+    {
+     "a": "Kitty Brucknell",
+     "pts": 60,
+     "credit": "7th in 2011"
+    },
+    {
+     "a": "Frankie Cocozza",
+     "pts": 60,
+     "credit": "8th in 2011",
+     "aka": [
+      "frankie cocozza"
+     ]
+    },
+    {
+     "a": "Johnny Robinson",
+     "pts": 60,
+     "credit": "9th in 2011"
+    },
+    {
+     "a": "Jahméne Douglas",
+     "pts": 60,
+     "credit": "runner-up in 2012",
+     "aka": [
+      "jahmene douglas",
+      "jahmene"
+     ]
+    },
+    {
+     "a": "Christopher Maloney",
+     "pts": 60,
+     "credit": "3rd in 2012"
+    },
+    {
+     "a": "District3",
+     "pts": 60,
+     "credit": "7th in 2012"
+    },
+    {
+     "a": "Lucy Spraggan",
+     "pts": 60,
+     "credit": "9th in 2012"
+    },
+    {
+     "a": "Sam Bailey",
+     "pts": 60,
+     "credit": "won it!! in 2013"
+    },
+    {
+     "a": "Nicholas McDonald",
+     "pts": 60,
+     "credit": "runner-up in 2013"
+    },
+    {
+     "a": "Luke Friend",
+     "pts": 60,
+     "credit": "3rd in 2013"
+    },
+    {
+     "a": "Tamera Foster",
+     "pts": 60,
+     "credit": "5th in 2013"
+    },
+    {
+     "a": "Sam Callahan",
+     "pts": 60,
+     "credit": "7th in 2013"
+    },
+    {
+     "a": "Ben Haenow",
+     "pts": 60,
+     "credit": "won it!! in 2014"
+    },
+    {
+     "a": "Andrea Faustini",
+     "pts": 60,
+     "credit": "3rd in 2014"
+    },
+    {
+     "a": "Stereo Kicks",
+     "pts": 60,
+     "credit": "5th in 2014"
+    },
+    {
+     "a": "Jake Quickenden",
+     "pts": 60,
+     "credit": "12th in 2014"
+    },
+    {
+     "a": "Louisa Johnson",
+     "pts": 60,
+     "credit": "won it!! in 2015"
+    },
+    {
+     "a": "Reggie 'n' Bollie",
+     "pts": 60,
+     "credit": "runner-up in 2015",
+     "aka": [
+      "reggie and bollie",
+      "reggie n bollie"
+     ]
+    },
+    {
+     "a": "Matt Terry",
+     "pts": 60,
+     "credit": "won it!! in 2016"
+    },
+    {
+     "a": "Saara Aalto",
+     "pts": 60,
+     "credit": "runner-up in 2016"
+    },
+    {
+     "a": "Honey G",
+     "pts": 60,
+     "credit": "5th in 2016",
+     "aka": [
+      "honey g"
+     ]
+    },
+    {
+     "a": "Rak-Su",
+     "pts": 60,
+     "credit": "won it!! in 2017",
+     "aka": [
+      "raksu",
+      "rak su"
+     ]
+    },
+    {
+     "a": "Grace Davies",
+     "pts": 60,
+     "credit": "runner-up in 2017"
+    },
+    {
+     "a": "Dalton Harris",
+     "pts": 60,
+     "credit": "won it!! in 2018"
+    },
+    {
+     "a": "RLY",
+     "pts": 80,
+     "aka": [
+      "real like you"
+     ],
+     "credit": "won The X Factor: The Band (2019)"
+    },
+    {
+     "a": "Niki Evans",
+     "pts": 80,
+     "credit": "4th in 2007"
+    },
+    {
+     "a": "Hope",
+     "pts": 80,
+     "credit": "5th in 2007"
+    },
+    {
+     "a": "Beverley Trotman",
+     "pts": 80,
+     "credit": "6th in 2007"
+    },
+    {
+     "a": "Alisha Bennett",
+     "pts": 80,
+     "credit": "7th in 2007"
+    },
+    {
+     "a": "Andy Williams",
+     "pts": 80,
+     "credit": "8th in 2007"
+    },
+    {
+     "a": "Futureproof",
+     "pts": 80,
+     "credit": "9th in 2007"
+    },
+    {
+     "a": "Emily Nakanda",
+     "pts": 80,
+     "credit": "10th in 2007"
+    },
+    {
+     "a": "Daniel de Bourg",
+     "pts": 80,
+     "credit": "11th in 2007"
+    },
+    {
+     "a": "Kimberley Southwick",
+     "pts": 80,
+     "credit": "12th in 2007"
+    },
+    {
+     "a": "Rachel Hylton",
+     "pts": 80,
+     "credit": "6th in 2008"
+    },
+    {
+     "a": "Daniel Evans",
+     "pts": 80,
+     "credit": "7th in 2008"
+    },
+    {
+     "a": "Laura White",
+     "pts": 80,
+     "credit": "8th in 2008"
+    },
+    {
+     "a": "Austin Drage",
+     "pts": 80,
+     "credit": "9th in 2008"
+    },
+    {
+     "a": "Scott Bruton",
+     "pts": 80,
+     "credit": "10th in 2008"
+    },
+    {
+     "a": "Girlband",
+     "pts": 80,
+     "credit": "11th in 2008"
+    },
+    {
+     "a": "Bad Lashes",
+     "pts": 80,
+     "credit": "12th in 2008"
+    },
+    {
+     "a": "Jamie Archer",
+     "pts": 80,
+     "credit": "7th in 2009"
+    },
+    {
+     "a": "Rachel Adedeji",
+     "pts": 80,
+     "credit": "9th in 2009"
+    },
+    {
+     "a": "Miss Frank",
+     "pts": 80,
+     "credit": "10th in 2009"
+    },
+    {
+     "a": "Rikki Loney",
+     "pts": 80,
+     "credit": "11th in 2009"
+    },
+    {
+     "a": "Kandy Rain",
+     "pts": 80,
+     "credit": "12th in 2009"
+    },
+    {
+     "a": "Craig Colton",
+     "pts": 80,
+     "credit": "6th in 2011"
+    },
+    {
+     "a": "The Risk",
+     "pts": 80,
+     "credit": "10th in 2011"
+    },
+    {
+     "a": "Sophie Habibis",
+     "pts": 80,
+     "credit": "11th in 2011"
+    },
+    {
+     "a": "Sami Brookes",
+     "pts": 80,
+     "credit": "12th in 2011"
+    },
+    {
+     "a": "Nu Vibe",
+     "pts": 80,
+     "credit": "13th in 2011"
+    },
+    {
+     "a": "2 Shoes",
+     "pts": 80,
+     "credit": "14th in 2011"
+    },
+    {
+     "a": "James Michael",
+     "pts": 80,
+     "credit": "14th in 2011"
+    },
+    {
+     "a": "Jonjo Kerr",
+     "pts": 80,
+     "credit": "14th in 2011"
+    },
+    {
+     "a": "Kye Sones",
+     "pts": 80,
+     "credit": "8th in 2012"
+    },
+    {
+     "a": "Jade Ellis",
+     "pts": 80,
+     "credit": "10th in 2012"
+    },
+    {
+     "a": "MK1",
+     "pts": 80,
+     "credit": "11th in 2012"
+    },
+    {
+     "a": "Melanie Masson",
+     "pts": 80,
+     "credit": "12th in 2012"
+    },
+    {
+     "a": "Carolynne Poole",
+     "pts": 80,
+     "credit": "13th in 2012"
+    },
+    {
+     "a": "Rough Copy",
+     "pts": 80,
+     "credit": "4th in 2013"
+    },
+    {
+     "a": "Hannah Barrett",
+     "pts": 80,
+     "credit": "6th in 2013"
+    },
+    {
+     "a": "Abi Alton",
+     "pts": 80,
+     "credit": "8th in 2013"
+    },
+    {
+     "a": "Kingsland Road",
+     "pts": 80,
+     "credit": "9th in 2013"
+    },
+    {
+     "a": "Miss Dynamix",
+     "pts": 80,
+     "credit": "10th in 2013"
+    },
+    {
+     "a": "Shelley Smith",
+     "pts": 80,
+     "credit": "11th in 2013"
+    },
+    {
+     "a": "Lorna Simpson",
+     "pts": 80,
+     "credit": "12th in 2013"
+    },
+    {
+     "a": "Lauren Platt",
+     "pts": 80,
+     "credit": "4th in 2014"
+    },
+    {
+     "a": "Stevi Ritchie",
+     "pts": 80,
+     "credit": "6th in 2014"
+    },
+    {
+     "a": "Only The Young",
+     "pts": 80,
+     "credit": "7th in 2014"
+    },
+    {
+     "a": "Jay James",
+     "pts": 80,
+     "credit": "8th in 2014"
+    },
+    {
+     "a": "Paul Akister",
+     "pts": 80,
+     "credit": "9th in 2014"
+    },
+    {
+     "a": "Lola Saunders",
+     "pts": 80,
+     "credit": "10th in 2014"
+    },
+    {
+     "a": "Jack Walton",
+     "pts": 80,
+     "credit": "11th in 2014"
+    },
+    {
+     "a": "Chloe Jasmine",
+     "pts": 80,
+     "credit": "13th in 2014"
+    },
+    {
+     "a": "Stephanie Nala",
+     "pts": 80,
+     "credit": "14th in 2014"
+    },
+    {
+     "a": "Overload Generation",
+     "pts": 80,
+     "credit": "15th in 2014"
+    },
+    {
+     "a": "Blonde Electra",
+     "pts": 80,
+     "credit": "16th in 2014"
+    },
+    {
+     "a": "Ché Chesterman",
+     "pts": 80,
+     "credit": "3rd in 2015",
+     "aka": [
+      "che chesterman"
+     ]
+    },
+    {
+     "a": "Lauren Murray",
+     "pts": 80,
+     "credit": "4th in 2015"
+    },
+    {
+     "a": "4th Impact",
+     "pts": 80,
+     "credit": "5th in 2015",
+     "aka": [
+      "fourth impact"
+     ]
+    },
+    {
+     "a": "Anton Stephans",
+     "pts": 80,
+     "credit": "6th in 2015"
+    },
+    {
+     "a": "Mason Noise",
+     "pts": 80,
+     "credit": "7th in 2015"
+    },
+    {
+     "a": "Monica Michael",
+     "pts": 80,
+     "credit": "8th in 2015"
+    },
+    {
+     "a": "Max Stone",
+     "pts": 80,
+     "credit": "9th in 2015"
+    },
+    {
+     "a": "Seann Miley Moore",
+     "pts": 80,
+     "credit": "10th in 2015"
+    },
+    {
+     "a": "Kiera Weathers",
+     "pts": 80,
+     "credit": "11th in 2015"
+    },
+    {
+     "a": "Alien Uncovered",
+     "pts": 80,
+     "credit": "12th in 2015"
+    },
+    {
+     "a": "Bupsi",
+     "pts": 80,
+     "credit": "13th in 2015"
+    },
+    {
+     "a": "5 After Midnight",
+     "pts": 80,
+     "credit": "3rd in 2016"
+    },
+    {
+     "a": "Emily Middlemas",
+     "pts": 80,
+     "credit": "4th in 2016"
+    },
+    {
+     "a": "Ryan Lawrie",
+     "pts": 80,
+     "credit": "6th in 2016"
+    },
+    {
+     "a": "Sam Lavery",
+     "pts": 80,
+     "credit": "7th in 2016"
+    },
+    {
+     "a": "Four of Diamonds",
+     "pts": 80,
+     "credit": "8th in 2016"
+    },
+    {
+     "a": "Gifty Louise",
+     "pts": 80,
+     "credit": "9th in 2016"
+    },
+    {
+     "a": "Relley C",
+     "pts": 80,
+     "credit": "10th in 2016"
+    },
+    {
+     "a": "Freddy Parker",
+     "pts": 80,
+     "credit": "11th in 2016"
+    },
+    {
+     "a": "Bratavio",
+     "pts": 80,
+     "credit": "12th in 2016"
+    },
+    {
+     "a": "Brooks Way",
+     "pts": 80,
+     "credit": "13th in 2016"
+    },
+    {
+     "a": "Kevin Davy White",
+     "pts": 80,
+     "credit": "3rd in 2017"
+    },
+    {
+     "a": "Lloyd Macey",
+     "pts": 80,
+     "credit": "4th in 2017"
+    },
+    {
+     "a": "The Cutkelvins",
+     "pts": 80,
+     "credit": "5th in 2017"
+    },
+    {
+     "a": "Matt Linnen",
+     "pts": 80,
+     "credit": "6th in 2017"
+    },
+    {
+     "a": "Holly Tandy",
+     "pts": 80,
+     "credit": "7th in 2017"
+    },
+    {
+     "a": "Rai-Elle Williams",
+     "pts": 80,
+     "credit": "8th in 2017"
+    },
+    {
+     "a": "Sean & Conor Price",
+     "pts": 80,
+     "credit": "9th in 2017"
+    },
+    {
+     "a": "Sam Black",
+     "pts": 80,
+     "credit": "10th in 2017"
+    },
+    {
+     "a": "Alisah Bonaobra",
+     "pts": 80,
+     "credit": "11th in 2017"
+    },
+    {
+     "a": "Jack & Joel",
+     "pts": 80,
+     "credit": "12th in 2017"
+    },
+    {
+     "a": "Tracy Leanne Jefford",
+     "pts": 80,
+     "credit": "13th in 2017"
+    },
+    {
+     "a": "Leon Mallett",
+     "pts": 80,
+     "credit": "14th in 2017"
+    },
+    {
+     "a": "Talia Dean",
+     "pts": 80,
+     "credit": "15th in 2017"
+    },
+    {
+     "a": "Spencer Sutherland",
+     "pts": 80,
+     "credit": "16th in 2017"
+    },
+    {
+     "a": "Scarlett Lee",
+     "pts": 80,
+     "credit": "runner-up in 2018"
+    },
+    {
+     "a": "Anthony Russell",
+     "pts": 80,
+     "credit": "3rd in 2018"
+    },
+    {
+     "a": "Acacia & Aaliyah",
+     "pts": 80,
+     "credit": "4th in 2018"
+    },
+    {
+     "a": "Brendan Murray",
+     "pts": 80,
+     "credit": "5th in 2018"
+    },
+    {
+     "a": "Danny Tetley",
+     "pts": 80,
+     "credit": "6th in 2018"
+    },
+    {
+     "a": "Shan Ako",
+     "pts": 80,
+     "credit": "7th in 2018"
+    },
+    {
+     "a": "Bella Penfold",
+     "pts": 80,
+     "credit": "8th in 2018"
+    },
+    {
+     "a": "Giovanni Spano",
+     "pts": 80,
+     "credit": "9th in 2018"
+    },
+    {
+     "a": "Misunderstood",
+     "pts": 80,
+     "credit": "10th in 2018"
+    },
+    {
+     "a": "Molly Scott",
+     "pts": 80,
+     "credit": "11th in 2018"
+    },
+    {
+     "a": "United Vibe",
+     "pts": 80,
+     "credit": "12th in 2018"
+    },
+    {
+     "a": "LMA Choir",
+     "pts": 80,
+     "credit": "13th in 2018"
+    },
+    {
+     "a": "Janice Robinson",
+     "pts": 80,
+     "credit": "14th in 2018"
+    },
+    {
+     "a": "Armstrong Martins",
+     "pts": 80,
+     "credit": "15th in 2018"
+    },
+    {
+     "a": "Olatunji Yearwood",
+     "pts": 80,
+     "credit": "16th in 2018"
+    },
+    {
+     "a": "Tabby Callaghan",
+     "pts": 100,
+     "credit": "3rd in 2004"
+    },
+    {
+     "a": "Rowetta Satchell",
+     "pts": 100,
+     "credit": "4th in 2004"
+    },
+    {
+     "a": "Cassie Compton",
+     "pts": 100,
+     "credit": "5th in 2004"
+    },
+    {
+     "a": "Voices with Soul",
+     "pts": 100,
+     "credit": "6th in 2004"
+    },
+    {
+     "a": "2 to Go",
+     "pts": 100,
+     "credit": "7th in 2004"
+    },
+    {
+     "a": "Verity Keays",
+     "pts": 100,
+     "credit": "8th in 2004"
+    },
+    {
+     "a": "Roberta Howett",
+     "pts": 100,
+     "credit": "9th in 2004"
+    },
+    {
+     "a": "Journey South",
+     "pts": 100,
+     "credit": "3rd in 2005"
+    },
+    {
+     "a": "Brenda Edwards",
+     "pts": 100,
+     "credit": "4th in 2005"
+    },
+    {
+     "a": "Chico Slimani",
+     "pts": 100,
+     "credit": "5th in 2005"
+    },
+    {
+     "a": "The Conway Sisters",
+     "pts": 100,
+     "credit": "6th in 2005"
+    },
+    {
+     "a": "Nicholas Dorsett",
+     "pts": 100,
+     "credit": "7th in 2005"
+    },
+    {
+     "a": "Maria Lawson",
+     "pts": 100,
+     "credit": "8th in 2005"
+    },
+    {
+     "a": "Chenai Zinyuku",
+     "pts": 100,
+     "credit": "9th in 2005"
+    },
+    {
+     "a": "Phillip Magee",
+     "pts": 100,
+     "credit": "10th in 2005"
+    },
+    {
+     "a": "4Tune",
+     "pts": 100,
+     "credit": "11th in 2005"
+    },
+    {
+     "a": "Addictiv Ladies",
+     "pts": 100,
+     "credit": "12th in 2005"
+    },
+    {
+     "a": "Ben Mills",
+     "pts": 100,
+     "credit": "3rd in 2006"
+    },
+    {
+     "a": "The MacDonald Brothers",
+     "pts": 100,
+     "credit": "4th in 2006"
+    },
+    {
+     "a": "Eton Road",
+     "pts": 100,
+     "credit": "5th in 2006"
+    },
+    {
+     "a": "Robert Allen",
+     "pts": 100,
+     "credit": "6th in 2006"
+    },
+    {
+     "a": "Nikitta Angus",
+     "pts": 100,
+     "credit": "7th in 2006"
+    },
+    {
+     "a": "Ashley McKenzie",
+     "pts": 100,
+     "credit": "8th in 2006"
+    },
+    {
+     "a": "Kerry McGregor",
+     "pts": 100,
+     "credit": "9th in 2006"
+    },
+    {
+     "a": "Dionne Mitchell",
+     "pts": 100,
+     "credit": "10th in 2006"
+    },
+    {
+     "a": "4Sure",
+     "pts": 100,
+     "credit": "11th in 2006"
+    },
+    {
+     "a": "The Unconventionals",
+     "pts": 100,
+     "credit": "12th in 2006"
+    }
+   ],
+   "decoys": [
+    "Louis",
+    "Paula Abdul",
+    "L.A. Reid",
+    "Demi Lovato",
+    "Britney Spears",
+    "Fifth Harmony",
+    "Ed Sheeran",
+    "Adele"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a movie or TV show one of the boys was in",
+   "pool": "own",
+   "why": "hmm... none of the boys were in that!!",
+   "nope": {
+    "Kraven the Hunter": "that's just his song in it!! (Sign of the Times)",
+    "Happy Together": "Harry produced it, he's not in it!!",
+    "The Late Late Show": "talk shows get their own day!!",
+    "Ellen": "talk shows get their own day!!",
+    "The Ellen DeGeneres Show": "talk shows get their own day!!",
+    "The Tonight Show": "talk shows get their own day!!",
+    "Carpool Karaoke": "talk shows get their own day!!",
+    "Doctor Who": "not yet!! (petition for Harry as the Doctor)"
+   },
+   "answers": [
+    {
+     "a": "The X Factor",
+     "pts": 10,
+     "aka": [
+      "x factor",
+      "the x factor uk"
+     ],
+     "credit": "where it all began (2010)"
+    },
+    {
+     "a": "This Is Us",
+     "pts": 25,
+     "aka": [
+      "one direction this is us",
+      "1d this is us"
+     ],
+     "credit": "1D's movie (2013)"
+    },
+    {
+     "a": "Dunkirk",
+     "pts": 25,
+     "credit": "Harry, 2017"
+    },
+    {
+     "a": "Don't Worry Darling",
+     "pts": 25,
+     "aka": [
+      "dont worry darling"
+     ],
+     "credit": "Harry, 2022"
+    },
+    {
+     "a": "My Policeman",
+     "pts": 40,
+     "credit": "Harry, 2022"
+    },
+    {
+     "a": "Eternals",
+     "pts": 40,
+     "credit": "Harry, as Eros (2021)"
+    },
+    {
+     "a": "iCarly",
+     "pts": 40,
+     "aka": [
+      "icarly igo one direction"
+     ],
+     "credit": "\"iGo One Direction\" (2012)"
+    },
+    {
+     "a": "Saturday Night Live",
+     "pts": 40,
+     "aka": [
+      "snl"
+     ],
+     "credit": "1D in 2012–14, and Harry hosted (2019, 2026)"
+    },
+    {
+     "a": "The Voice",
+     "pts": 40,
+     "aka": [
+      "the voice us"
+     ],
+     "credit": "Niall was a coach!!"
+    },
+    {
+     "a": "Sesame Street",
+     "pts": 60,
+     "credit": "\"What Makes U Useful\" (2014)"
+    },
+    {
+     "a": "Family Guy",
+     "pts": 60,
+     "credit": "Louis and Liam voiced themselves (2016)"
+    },
+    {
+     "a": "Ron's Gone Wrong",
+     "pts": 60,
+     "aka": [
+      "rons gone wrong"
+     ],
+     "credit": "Liam (voice cameo, 2021)"
+    },
+    {
+     "a": "10 Lives",
+     "pts": 60,
+     "aka": [
+      "ten lives"
+     ],
+     "credit": "Zayn (voice, 2024)"
+    },
+    {
+     "a": "Where We Are: The Concert Film",
+     "pts": 60,
+     "aka": [
+      "where we are concert film",
+      "where we are"
+     ],
+     "credit": "1D, 2014"
+    },
+    {
+     "a": "America's Got Talent",
+     "pts": 60,
+     "aka": [
+      "agt",
+      "americas got talent"
+     ],
+     "credit": "Louis guest-judged (2016)"
+    },
+    {
+     "a": "All of Those Voices",
+     "pts": 60,
+     "credit": "Louis's documentary (2023)"
+    },
+    {
+     "a": "Building the Band",
+     "pts": 60,
+     "credit": "Liam (Netflix, 2025)"
+    },
+    {
+     "a": "One Night in Manchester",
+     "pts": 60,
+     "aka": [
+      "harry styles one night in manchester"
+     ],
+     "credit": "Harry (Netflix, 2026)"
+    },
+    {
+     "a": "A Year in the Making",
+     "pts": 80,
+     "aka": [
+      "one direction a year in the making"
+     ],
+     "credit": "1D (2011)"
+    },
+    {
+     "a": "Up All Night: The Live Tour",
+     "pts": 80,
+     "aka": [
+      "up all night the live tour"
+     ],
+     "credit": "1D (2012)"
+    },
+    {
+     "a": "One Direction: The TV Special",
+     "pts": 80,
+     "aka": [
+      "the tv special"
+     ],
+     "credit": "NBC, 2014"
+    },
+    {
+     "a": "Waterloo Road",
+     "pts": 80,
+     "credit": "Louis was an extra!! (2006)"
+    },
+    {
+     "a": "Fat Friends",
+     "pts": 80,
+     "credit": "Louis was an extra!! (2005)"
+    },
+    {
+     "a": "The Voice Australia",
+     "pts": 80,
+     "credit": "Niall was a mentor (2018)"
+    },
+    {
+     "a": "Celebrity Gogglebox",
+     "pts": 80,
+     "aka": [
+      "gogglebox"
+     ],
+     "credit": "Niall (2016), Louis & Liam (2018)"
+    },
+    {
+     "a": "Homecoming: The Road to Mullingar",
+     "pts": 80,
+     "aka": [
+      "the road to mullingar",
+      "homecoming"
+     ],
+     "credit": "Niall (2022)"
+    },
+    {
+     "a": "Jonas Brothers Family Roast",
+     "pts": 80,
+     "aka": [
+      "jonas brothers roast"
+     ],
+     "credit": "Niall (2021)"
+    },
+    {
+     "a": "Harry Styles: Behind the Album",
+     "pts": 80,
+     "aka": [
+      "behind the album"
+     ],
+     "credit": "Harry (2017)"
+    },
+    {
+     "a": "If I Had You",
+     "pts": 100,
+     "credit": "Louis, as an extra (2006 TV film)"
+    },
+    {
+     "a": "Straight Talking",
+     "pts": 100,
+     "aka": [
+      "ant middleton and liam payne straight talking"
+     ],
+     "credit": "Liam (2019)"
+    },
+    {
+     "a": "One Night Only in New York",
+     "pts": 100,
+     "credit": "Harry (Apple Music, 2022)"
+    }
+   ],
+   "decoys": [
+    "Kraven the Hunter",
+    "Happy Together",
+    "The Late Late Show",
+    "Ellen",
+    "The Ellen DeGeneres Show",
+    "The Tonight Show",
+    "Carpool Karaoke",
+    "Doctor Who"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a fashion brand",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a fashion brand we know!!",
+   "nope": {
+    "Harry Styles": "he's an icon, not a brand!! (ok fine, he's both)",
+    "Fenty": "Fenty Beauty is makeup!! but Savage X Fenty... ok, try that"
+   },
+   "answers": [
+    {
+     "a": "Gucci",
+     "pts": 10,
+     "credit": "Harry was the face of it!! (+ his HA HA HA collab)"
+    },
+    {
+     "a": "Chanel",
+     "pts": 25
+    },
+    {
+     "a": "Louis Vuitton",
+     "pts": 25,
+     "aka": [
+      "lv"
+     ],
+     "credit": "a LOUIS!!"
+    },
+    {
+     "a": "Prada",
+     "pts": 25
+    },
+    {
+     "a": "Dior",
+     "pts": 25,
+     "aka": [
+      "christian dior"
+     ]
+    },
+    {
+     "a": "Nike",
+     "pts": 25
+    },
+    {
+     "a": "Versace",
+     "pts": 40,
+     "credit": "Zayn designed a Versus Versace line!!"
+    },
+    {
+     "a": "Zara",
+     "pts": 40
+    },
+    {
+     "a": "H&M",
+     "pts": 40,
+     "aka": [
+      "h and m",
+      "hm"
+     ]
+    },
+    {
+     "a": "Balenciaga",
+     "pts": 40
+    },
+    {
+     "a": "Burberry",
+     "pts": 40
+    },
+    {
+     "a": "Adidas",
+     "pts": 40
+    },
+    {
+     "a": "Calvin Klein",
+     "pts": 40,
+     "aka": [
+      "ck"
+     ]
+    },
+    {
+     "a": "Ralph Lauren",
+     "pts": 40,
+     "aka": [
+      "polo ralph lauren",
+      "polo"
+     ]
+    },
+    {
+     "a": "Hermès",
+     "pts": 40,
+     "aka": [
+      "hermes"
+     ]
+    },
+    {
+     "a": "Fendi",
+     "pts": 40
+    },
+    {
+     "a": "Givenchy",
+     "pts": 40
+    },
+    {
+     "a": "Saint Laurent",
+     "pts": 40,
+     "aka": [
+      "ysl",
+      "yves saint laurent"
+     ]
+    },
+    {
+     "a": "Tommy Hilfiger",
+     "pts": 40,
+     "aka": [
+      "tommy"
+     ]
+    },
+    {
+     "a": "Valentino",
+     "pts": 40
+    },
+    {
+     "a": "Armani",
+     "pts": 40,
+     "aka": [
+      "giorgio armani",
+      "emporio armani"
+     ]
+    },
+    {
+     "a": "Dolce & Gabbana",
+     "pts": 40,
+     "aka": [
+      "dolce and gabbana",
+      "d&g",
+      "dolce gabbana"
+     ]
+    },
+    {
+     "a": "Supreme",
+     "pts": 60
+    },
+    {
+     "a": "Off-White",
+     "pts": 60,
+     "aka": [
+      "off white"
+     ]
+    },
+    {
+     "a": "Michael Kors",
+     "pts": 60
+    },
+    {
+     "a": "Coach",
+     "pts": 60
+    },
+    {
+     "a": "Kate Spade",
+     "pts": 60
+    },
+    {
+     "a": "Topshop",
+     "pts": 60
+    },
+    {
+     "a": "Primark",
+     "pts": 60
+    },
+    {
+     "a": "Uniqlo",
+     "pts": 60
+    },
+    {
+     "a": "Gap",
+     "pts": 60
+    },
+    {
+     "a": "Levi's",
+     "pts": 60,
+     "aka": [
+      "levis"
+     ]
+    },
+    {
+     "a": "Converse",
+     "pts": 60
+    },
+    {
+     "a": "Vans",
+     "pts": 60
+    },
+    {
+     "a": "Puma",
+     "pts": 60
+    },
+    {
+     "a": "Lacoste",
+     "pts": 60
+    },
+    {
+     "a": "Moschino",
+     "pts": 60
+    },
+    {
+     "a": "Balmain",
+     "pts": 60
+    },
+    {
+     "a": "Alexander McQueen",
+     "pts": 60,
+     "aka": [
+      "mcqueen"
+     ]
+    },
+    {
+     "a": "Vivienne Westwood",
+     "pts": 60,
+     "credit": "a VIVIENNE!!"
+    },
+    {
+     "a": "Stella McCartney",
+     "pts": 60
+    },
+    {
+     "a": "Victoria Beckham",
+     "pts": 60
+    },
+    {
+     "a": "Miu Miu",
+     "pts": 60
+    },
+    {
+     "a": "Bottega Veneta",
+     "pts": 60,
+     "aka": [
+      "bottega"
+     ]
+    },
+    {
+     "a": "Loewe",
+     "pts": 60
+    },
+    {
+     "a": "Celine",
+     "pts": 60
+    },
+    {
+     "a": "Marc Jacobs",
+     "pts": 60
+    },
+    {
+     "a": "Tom Ford",
+     "pts": 60
+    },
+    {
+     "a": "Diesel",
+     "pts": 60
+    },
+    {
+     "a": "Guess",
+     "pts": 60
+    },
+    {
+     "a": "Abercrombie & Fitch",
+     "pts": 60,
+     "aka": [
+      "abercrombie",
+      "abercrombie and fitch"
+     ]
+    },
+    {
+     "a": "Hollister",
+     "pts": 60
+    },
+    {
+     "a": "American Eagle",
+     "pts": 60
+    },
+    {
+     "a": "Urban Outfitters",
+     "pts": 60
+    },
+    {
+     "a": "ASOS",
+     "pts": 60
+    },
+    {
+     "a": "Shein",
+     "pts": 60
+    },
+    {
+     "a": "Hugo Boss",
+     "pts": 60,
+     "aka": [
+      "boss"
+     ]
+    },
+    {
+     "a": "Dr. Martens",
+     "pts": 60,
+     "aka": [
+      "doc martens",
+      "dr martens"
+     ]
+    },
+    {
+     "a": "Timberland",
+     "pts": 60
+    },
+    {
+     "a": "Reebok",
+     "pts": 60
+    },
+    {
+     "a": "New Balance",
+     "pts": 60
+    },
+    {
+     "a": "Lululemon",
+     "pts": 60
+    },
+    {
+     "a": "Skims",
+     "pts": 60
+    },
+    {
+     "a": "Jacquemus",
+     "pts": 80
+    },
+    {
+     "a": "Paul Smith",
+     "pts": 80
+    },
+    {
+     "a": "Ted Baker",
+     "pts": 80
+    },
+    {
+     "a": "Mulberry",
+     "pts": 80
+    },
+    {
+     "a": "Comme des Garçons",
+     "pts": 80,
+     "aka": [
+      "comme des garcons",
+      "cdg"
+     ]
+    },
+    {
+     "a": "Maison Margiela",
+     "pts": 80,
+     "aka": [
+      "margiela"
+     ]
+    },
+    {
+     "a": "Rick Owens",
+     "pts": 80
+    },
+    {
+     "a": "Oscar de la Renta",
+     "pts": 80
+    },
+    {
+     "a": "Carolina Herrera",
+     "pts": 80
+    },
+    {
+     "a": "Moncler",
+     "pts": 80
+    },
+    {
+     "a": "Stone Island",
+     "pts": 80
+    },
+    {
+     "a": "Golden Goose",
+     "pts": 80
+    },
+    {
+     "a": "Brandy Melville",
+     "pts": 80
+    },
+    {
+     "a": "Fashion Nova",
+     "pts": 80
+    },
+    {
+     "a": "JW Anderson",
+     "pts": 80,
+     "aka": [
+      "j.w. anderson"
+     ],
+     "credit": "made Harry's famous patchwork cardigan!!"
+    },
+    {
+     "a": "Pleasing",
+     "pts": 80,
+     "credit": "HARRY'S OWN BRAND ♥"
+    },
+    {
+     "a": "Giuseppe Zanotti",
+     "pts": 80,
+     "credit": "Zayn designed shoes with them!!"
+    },
+    {
+     "a": "Harris Reed",
+     "pts": 100,
+     "credit": "designed Harry's iconic looks!!"
+    }
+   ],
+   "decoys": [
+    "Harry Styles",
+    "Fenty"
+   ]
+  }
+ ]
+}

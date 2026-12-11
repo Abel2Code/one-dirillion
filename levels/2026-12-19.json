@@ -1,0 +1,1057 @@
+{
+ "quiz": 11,
+ "date": "2026-12-19",
+ "questions": [
+  {
+   "host": "louis",
+   "prompt": "name a 1D single",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that wasn't a single!!",
+   "nope": {
+    "Fireproof": "a free download, not a single!! (so close)"
+   },
+   "answers": [
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 10,
+     "credit": "single, 2011 · Up All Night"
+    },
+    {
+     "a": "Best Song Ever",
+     "pts": 25,
+     "credit": "single, 2013 · Midnight Memories"
+    },
+    {
+     "a": "Story of My Life",
+     "pts": 25,
+     "credit": "single, 2013 · Midnight Memories"
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25,
+     "credit": "single, 2014 · Four"
+    },
+    {
+     "a": "Drag Me Down",
+     "pts": 25,
+     "credit": "single, 2015 · Made in the A.M."
+    },
+    {
+     "a": "One Thing",
+     "pts": 40,
+     "credit": "single, 2012 · Up All Night"
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 40,
+     "credit": "single, 2012 · Take Me Home"
+    },
+    {
+     "a": "Kiss You",
+     "pts": 40,
+     "credit": "single, 2013 · Take Me Home"
+    },
+    {
+     "a": "Little Things",
+     "pts": 40,
+     "credit": "single, 2012 · Take Me Home"
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 40,
+     "credit": "single, 2014 · Midnight Memories"
+    },
+    {
+     "a": "You & I",
+     "pts": 40,
+     "credit": "single, 2014 · Midnight Memories"
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40,
+     "credit": "single, 2013 · Midnight Memories"
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 40,
+     "credit": "single, 2014 · Four"
+    },
+    {
+     "a": "Perfect",
+     "pts": 40,
+     "credit": "single, 2015 · Made in the A.M."
+    },
+    {
+     "a": "History",
+     "pts": 40,
+     "credit": "single, 2015 · Made in the A.M."
+    },
+    {
+     "a": "Gotta Be You",
+     "pts": 60,
+     "credit": "single, 2011 · Up All Night"
+    },
+    {
+     "a": "More Than This",
+     "pts": 60,
+     "credit": "single, 2012 · Up All Night"
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a solo song with a featured artist (by OR featuring one of the boys)",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "no featured artist on that one!!",
+   "answers": [
+    {
+     "a": "Dusk Till Dawn",
+     "pts": 10,
+     "credit": "Zayn · Icarus Falls (2017) · with Sia"
+    },
+    {
+     "a": "Strip That Down",
+     "pts": 25,
+     "credit": "Liam Payne · LP1 (2017) · with Quavo"
+    },
+    {
+     "a": "I Don't Wanna Live Forever",
+     "pts": 25,
+     "credit": "Zayn · single (2016) · with Taylor Swift ~ i dont want to live forever; idwlf"
+    },
+    {
+     "a": "Seeing Blind",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017) · with Maren Morris"
+    },
+    {
+     "a": "Wrong",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016) · with Kehlani"
+    },
+    {
+     "a": "For You",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2018) · with Rita Ora"
+    },
+    {
+     "a": "Familiar",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2018) · with J Balvin"
+    },
+    {
+     "a": "Polaroid",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2018) · with Jonas Blue and Lennon Stella"
+    },
+    {
+     "a": "Get Low",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017) · with Zedd"
+    },
+    {
+     "a": "Back to You",
+     "pts": 40,
+     "credit": "Louis Tomlinson · single (2017) · with Bebe Rexha and Digital Farm Animals"
+    },
+    {
+     "a": "Still Got Time",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2017) · with PartyNextDoor"
+    },
+    {
+     "a": "A Whole New World",
+     "pts": 40,
+     "credit": "Zayn · single (2019) · with Zhavia Ward"
+    },
+    {
+     "a": "Stack It Up",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019) · with A Boogie wit da Hoodie"
+    },
+    {
+     "a": "Live Forever",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019) · with Cheat Codes"
+    },
+    {
+     "a": "Our Song",
+     "pts": 60,
+     "credit": "Niall Horan · single (2021) · with Anne-Marie"
+    },
+    {
+     "a": "No Candle No Light",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Nicki Minaj"
+    },
+    {
+     "a": "Too Much",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Timbaland"
+    },
+    {
+     "a": "Eyes Closed",
+     "pts": 60,
+     "credit": "Zayn · single (2025) · with Jisoo"
+    },
+    {
+     "a": "First Time",
+     "pts": 60,
+     "credit": "Liam Payne · First Time (2018) · with French Montana"
+    },
+    {
+     "a": "Naughty List",
+     "pts": 60,
+     "credit": "Liam Payne · single (2020) · with Dixie D'Amelio"
+    },
+    {
+     "a": "What a Time",
+     "pts": 80,
+     "credit": "Niall Horan · single (2019) · with Julia Michaels (her song!)"
+    },
+    {
+     "a": "Moral of the Story",
+     "pts": 80,
+     "credit": "Niall Horan · single (2020) · with Ashe (her song!)"
+    },
+    {
+     "a": "When Love's Around",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Syd"
+    },
+    {
+     "a": "Windowsill",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Devlin"
+    },
+    {
+     "a": "Cruel",
+     "pts": 80,
+     "credit": "Zayn · single (2016) · with Snakehips (their song!)"
+    },
+    {
+     "a": "Rumors",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with Sabrina Claudio (her song!)"
+    },
+    {
+     "a": "Flames",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with R3hab and Jungleboi"
+    },
+    {
+     "a": "To Begin Again",
+     "pts": 80,
+     "credit": "Zayn · single (2021) · with Ingrid Michaelson"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "Zayn · single (2022) · with Jimi Hendrix"
+    },
+    {
+     "a": "Midnight",
+     "pts": 80,
+     "credit": "Liam Payne · single (2020) · with Alesso (his song!)"
+    },
+    {
+     "a": "Just Hold On",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2016) · with Steve Aoki"
+    },
+    {
+     "a": "Freedun",
+     "pts": 100,
+     "credit": "Zayn · single (2016) · with M.I.A. (her song!)"
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name an opening act on Love On Tour",
+   "pool": "own",
+   "dict": "people",
+   "why": "didn't open for Harry on Love On Tour!!",
+   "nope": {
+    "Lizzo": "she joined him on stage (Coachella 2022)!! not an opener",
+    "Shania Twain": "a Coachella duet!! not an opener",
+    "Stevie Nicks": "she joined him on stage!! not an opener",
+    "Lizzy McAlpine": "that's Niall's duet!!",
+    "Jack Harlow": "nope!!"
+   },
+   "answers": [
+    {
+     "a": "Mitski",
+     "pts": 10
+    },
+    {
+     "a": "Wet Leg",
+     "pts": 25
+    },
+    {
+     "a": "Jessie Ware",
+     "pts": 25
+    },
+    {
+     "a": "Arlo Parks",
+     "pts": 25
+    },
+    {
+     "a": "Jenny Lewis",
+     "pts": 40
+    },
+    {
+     "a": "Wolf Alice",
+     "pts": 40
+    },
+    {
+     "a": "Blood Orange",
+     "pts": 40
+    },
+    {
+     "a": "Koffee",
+     "pts": 40
+    },
+    {
+     "a": "Inhaler",
+     "pts": 40
+    },
+    {
+     "a": "Orville Peck",
+     "pts": 40
+    },
+    {
+     "a": "Madison Cunningham",
+     "pts": 60
+    },
+    {
+     "a": "Madi Diaz",
+     "pts": 60
+    },
+    {
+     "a": "Gabriels",
+     "pts": 60
+    },
+    {
+     "a": "Ben Harper",
+     "pts": 60
+    },
+    {
+     "a": "Annie Mac",
+     "pts": 60
+    },
+    {
+     "a": "Mitch Rowland",
+     "pts": 60,
+     "credit": "Harry's own guitarist!!"
+    },
+    {
+     "a": "Ny Oh",
+     "pts": 80,
+     "credit": "she plays in Harry's band!!"
+    },
+    {
+     "a": "Kamila Govorčin",
+     "pts": 100,
+     "aka": [
+      "dj kamila",
+      "kamila govorcin"
+     ]
+    },
+    {
+     "a": "Anita B Queen",
+     "pts": 100
+    },
+    {
+     "a": "Ariza",
+     "pts": 100
+    },
+    {
+     "a": "Elin",
+     "pts": 100
+    },
+    {
+     "a": "Pauli the PSM",
+     "pts": 100
+    },
+    {
+     "a": "Yaffra",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Lizzo",
+    "Shania Twain",
+    "Stevie Nicks",
+    "Lizzy McAlpine",
+    "Jack Harlow"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a member of Girls Aloud, the Spice Girls or the Pussycat Dolls",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in Girls Aloud, the Spice Girls or the Pussycat Dolls!!",
+   "nope": {
+    "Victoria": "which one?? (try her last name!)",
+    "Mel": "which Mel?? B or C!!",
+    "Perrie Edwards": "that's Little Mix!!",
+    "Jesy Nelson": "that's Little Mix!!",
+    "Beyoncé": "that's Destiny's Child!!",
+    "Kelly Rowland": "that's Destiny's Child!! (and an X Factor judge)"
+   },
+   "answers": [
+    {
+     "a": "Victoria Beckham",
+     "pts": 10,
+     "aka": [
+      "posh spice",
+      "posh",
+      "victoria adams"
+     ],
+     "credit": "Spice Girls"
+    },
+    {
+     "a": "Mel B",
+     "pts": 25,
+     "aka": [
+      "scary spice",
+      "scary",
+      "melanie brown"
+     ],
+     "credit": "Spice Girls"
+    },
+    {
+     "a": "Emma Bunton",
+     "pts": 25,
+     "aka": [
+      "baby spice",
+      "emma"
+     ],
+     "credit": "Spice Girls"
+    },
+    {
+     "a": "Geri Halliwell",
+     "pts": 25,
+     "aka": [
+      "ginger spice",
+      "ginger",
+      "geri",
+      "geri horner"
+     ],
+     "credit": "Spice Girls"
+    },
+    {
+     "a": "Mel C",
+     "pts": 25,
+     "aka": [
+      "sporty spice",
+      "sporty",
+      "melanie c",
+      "melanie chisholm"
+     ],
+     "credit": "Spice Girls"
+    },
+    {
+     "a": "Cheryl",
+     "pts": 25,
+     "aka": [
+      "cheryl cole",
+      "cheryl tweedy",
+      "cheryl fernandez-versini"
+     ],
+     "credit": "Girls Aloud · an X Factor judge in 1D's year!!"
+    },
+    {
+     "a": "Nicole Scherzinger",
+     "pts": 25,
+     "aka": [
+      "nicole"
+     ],
+     "credit": "Pussycat Dolls · helped put 1D together at bootcamp!!"
+    },
+    {
+     "a": "Nadine Coyle",
+     "pts": 40,
+     "aka": [
+      "nadine"
+     ],
+     "credit": "Girls Aloud"
+    },
+    {
+     "a": "Nicola Roberts",
+     "pts": 40,
+     "aka": [
+      "nicola"
+     ],
+     "credit": "Girls Aloud"
+    },
+    {
+     "a": "Kimberley Walsh",
+     "pts": 40,
+     "aka": [
+      "kimberley"
+     ],
+     "credit": "Girls Aloud"
+    },
+    {
+     "a": "Sarah Harding",
+     "pts": 40,
+     "credit": "Girls Aloud"
+    },
+    {
+     "a": "Kimberly Wyatt",
+     "pts": 60,
+     "credit": "Pussycat Dolls"
+    },
+    {
+     "a": "Ashley Roberts",
+     "pts": 60,
+     "credit": "Pussycat Dolls"
+    },
+    {
+     "a": "Melody Thornton",
+     "pts": 60,
+     "aka": [
+      "melody"
+     ],
+     "credit": "Pussycat Dolls"
+    },
+    {
+     "a": "Jessica Sutta",
+     "pts": 60,
+     "credit": "Pussycat Dolls"
+    },
+    {
+     "a": "Carmit Bachar",
+     "pts": 80,
+     "aka": [
+      "carmit"
+     ],
+     "credit": "Pussycat Dolls"
+    },
+    {
+     "a": "Robin Antin",
+     "pts": 80,
+     "credit": "founded the Pussycat Dolls"
+    }
+   ],
+   "decoys": [
+    "Victoria",
+    "Mel",
+    "Perrie Edwards",
+    "Jesy Nelson",
+    "Beyoncé",
+    "Kelly Rowland"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name an artist who's won the Grammy for Album of the Year",
+   "pool": "own",
+   "dict": "people",
+   "why": "never won Album of the Year!!",
+   "nope": {
+    "Kendrick Lamar": "never won Album of the Year (yet)!!",
+    "Kanye West": "never won Album of the Year!!",
+    "Eminem": "never won Album of the Year!!",
+    "Lady Gaga": "nominated, never won Album of the Year!!",
+    "Rihanna": "never won Album of the Year!!",
+    "Ariana Grande": "never won Album of the Year!!",
+    "Olivia Rodrigo": "nominated, never won Album of the Year!!",
+    "Ed Sheeran": "never won Album of the Year!!",
+    "One Direction": "1D never got a Grammy nod :(",
+    "Drake": "never won Album of the Year!!"
+   },
+   "answers": [
+    {
+     "a": "Taylor Swift",
+     "pts": 10,
+     "aka": [
+      "taylor",
+      "fearless",
+      "1989",
+      "folklore",
+      "midnights"
+     ],
+     "credit": "Fearless (2010), 1989 (2016), Folklore (2021), Midnights (2024)"
+    },
+    {
+     "a": "Harry Styles",
+     "pts": 25,
+     "aka": [
+      "harry",
+      "harrys house",
+      "harry's house"
+     ],
+     "credit": "Harry's House (2023)!!"
+    },
+    {
+     "a": "Adele",
+     "pts": 25,
+     "aka": [
+      "21",
+      "25"
+     ],
+     "credit": "21 (2012), 25 (2017)"
+    },
+    {
+     "a": "Billie Eilish",
+     "pts": 25,
+     "aka": [
+      "billie",
+      "when we all fall asleep where do we go"
+     ],
+     "credit": "When We All Fall Asleep... (2020)"
+    },
+    {
+     "a": "Michael Jackson",
+     "pts": 25,
+     "aka": [
+      "thriller"
+     ],
+     "credit": "Thriller (1984)"
+    },
+    {
+     "a": "The Beatles",
+     "pts": 25,
+     "aka": [
+      "sgt peppers lonely hearts club band",
+      "sgt pepper"
+     ],
+     "credit": "Sgt. Pepper's (1968)"
+    },
+    {
+     "a": "Beyoncé",
+     "pts": 40,
+     "aka": [
+      "beyonce",
+      "cowboy carter"
+     ],
+     "credit": "Cowboy Carter (2025)"
+    },
+    {
+     "a": "Bruno Mars",
+     "pts": 40,
+     "aka": [
+      "24k magic"
+     ],
+     "credit": "24K Magic (2018)"
+    },
+    {
+     "a": "Bad Bunny",
+     "pts": 40,
+     "aka": [
+      "debi tirar mas fotos"
+     ],
+     "credit": "Debí Tirar Más Fotos (2026)"
+    },
+    {
+     "a": "Kacey Musgraves",
+     "pts": 40,
+     "aka": [
+      "golden hour"
+     ],
+     "credit": "Golden Hour (2019)"
+    },
+    {
+     "a": "Jon Batiste",
+     "pts": 40,
+     "aka": [
+      "we are"
+     ],
+     "credit": "We Are (2022)"
+    },
+    {
+     "a": "Daft Punk",
+     "pts": 40,
+     "aka": [
+      "random access memories"
+     ],
+     "credit": "Random Access Memories (2014)"
+    },
+    {
+     "a": "Norah Jones",
+     "pts": 40,
+     "aka": [
+      "come away with me"
+     ],
+     "credit": "Come Away with Me (2003)"
+    },
+    {
+     "a": "Stevie Wonder",
+     "pts": 40,
+     "aka": [
+      "songs in the key of life",
+      "innervisions"
+     ],
+     "credit": "3 times in the '70s!!"
+    },
+    {
+     "a": "Fleetwood Mac",
+     "pts": 40,
+     "aka": [
+      "rumours"
+     ],
+     "credit": "Rumours (1978)"
+    },
+    {
+     "a": "Whitney Houston",
+     "pts": 40,
+     "aka": [
+      "the bodyguard"
+     ],
+     "credit": "The Bodyguard (1994)"
+    },
+    {
+     "a": "Celine Dion",
+     "pts": 40,
+     "aka": [
+      "falling into you"
+     ],
+     "credit": "Falling into You (1997)"
+    },
+    {
+     "a": "Alanis Morissette",
+     "pts": 40,
+     "aka": [
+      "jagged little pill"
+     ],
+     "credit": "Jagged Little Pill (1996)"
+    },
+    {
+     "a": "Lauryn Hill",
+     "pts": 40,
+     "aka": [
+      "the miseducation of lauryn hill"
+     ],
+     "credit": "The Miseducation of Lauryn Hill (1999)"
+    },
+    {
+     "a": "U2",
+     "pts": 40,
+     "aka": [
+      "the joshua tree",
+      "how to dismantle an atomic bomb"
+     ],
+     "credit": "The Joshua Tree (1988), How to Dismantle an Atomic Bomb (2006)"
+    },
+    {
+     "a": "George Michael",
+     "pts": 40,
+     "aka": [
+      "faith"
+     ],
+     "credit": "Faith (1989)"
+    },
+    {
+     "a": "Mumford & Sons",
+     "pts": 60,
+     "aka": [
+      "mumford and sons",
+      "babel"
+     ],
+     "credit": "Babel (2013)"
+    },
+    {
+     "a": "Arcade Fire",
+     "pts": 60,
+     "aka": [
+      "the suburbs"
+     ],
+     "credit": "The Suburbs (2011)"
+    },
+    {
+     "a": "Beck",
+     "pts": 60,
+     "aka": [
+      "morning phase"
+     ],
+     "credit": "Morning Phase (2015)"
+    },
+    {
+     "a": "OutKast",
+     "pts": 60,
+     "aka": [
+      "speakerboxxx the love below"
+     ],
+     "credit": "Speakerboxxx/The Love Below (2004)"
+    },
+    {
+     "a": "The Chicks",
+     "pts": 60,
+     "aka": [
+      "dixie chicks",
+      "taking the long way"
+     ],
+     "credit": "Taking the Long Way (2007)"
+    },
+    {
+     "a": "Santana",
+     "pts": 60,
+     "aka": [
+      "supernatural"
+     ],
+     "credit": "Supernatural (2000)"
+    },
+    {
+     "a": "Steely Dan",
+     "pts": 60,
+     "aka": [
+      "two against nature"
+     ],
+     "credit": "Two Against Nature (2001)"
+    },
+    {
+     "a": "Ray Charles",
+     "pts": 60,
+     "aka": [
+      "genius loves company"
+     ],
+     "credit": "Genius Loves Company (2005)"
+    },
+    {
+     "a": "Bob Dylan",
+     "pts": 60,
+     "aka": [
+      "time out of mind"
+     ],
+     "credit": "Time Out of Mind (1998)"
+    },
+    {
+     "a": "Eric Clapton",
+     "pts": 60,
+     "aka": [
+      "unplugged"
+     ],
+     "credit": "Unplugged (1993)"
+    },
+    {
+     "a": "Phil Collins",
+     "pts": 60,
+     "aka": [
+      "no jacket required"
+     ],
+     "credit": "No Jacket Required (1986)"
+    },
+    {
+     "a": "Paul Simon",
+     "pts": 60,
+     "aka": [
+      "graceland"
+     ],
+     "credit": "Graceland (1987)"
+    },
+    {
+     "a": "Simon & Garfunkel",
+     "pts": 60,
+     "aka": [
+      "simon and garfunkel",
+      "bridge over troubled water"
+     ],
+     "credit": "Bridge over Troubled Water (1971)"
+    },
+    {
+     "a": "Lionel Richie",
+     "pts": 60,
+     "aka": [
+      "cant slow down"
+     ],
+     "credit": "Can't Slow Down (1985)"
+    },
+    {
+     "a": "Billy Joel",
+     "pts": 60,
+     "aka": [
+      "52nd street"
+     ],
+     "credit": "52nd Street (1980)"
+    },
+    {
+     "a": "Frank Sinatra",
+     "pts": 60,
+     "aka": [
+      "sinatra"
+     ],
+     "credit": "3 times!!"
+    },
+    {
+     "a": "Carole King",
+     "pts": 60,
+     "aka": [
+      "tapestry"
+     ],
+     "credit": "Tapestry (1972)"
+    },
+    {
+     "a": "John Lennon",
+     "pts": 60,
+     "aka": [
+      "yoko ono",
+      "john lennon and yoko ono",
+      "double fantasy"
+     ],
+     "credit": "Double Fantasy, with Yoko Ono (1982)"
+    },
+    {
+     "a": "Barbra Streisand",
+     "pts": 60,
+     "aka": [
+      "the barbra streisand album"
+     ],
+     "credit": "The Barbra Streisand Album (1964)"
+    },
+    {
+     "a": "Toto",
+     "pts": 60,
+     "aka": [
+      "toto iv"
+     ],
+     "credit": "Toto IV (1983)"
+    },
+    {
+     "a": "Bonnie Raitt",
+     "pts": 60,
+     "aka": [
+      "nick of time"
+     ],
+     "credit": "Nick of Time (1990)"
+    },
+    {
+     "a": "Natalie Cole",
+     "pts": 60,
+     "aka": [
+      "unforgettable with love"
+     ],
+     "credit": "Unforgettable... with Love (1992)"
+    },
+    {
+     "a": "Bee Gees",
+     "pts": 60,
+     "aka": [
+      "saturday night fever"
+     ],
+     "credit": "the Saturday Night Fever soundtrack (1979)"
+    },
+    {
+     "a": "Herbie Hancock",
+     "pts": 80,
+     "aka": [
+      "river the joni letters"
+     ],
+     "credit": "River: The Joni Letters (2008)"
+    },
+    {
+     "a": "Robert Plant",
+     "pts": 80,
+     "aka": [
+      "alison krauss",
+      "raising sand"
+     ],
+     "credit": "Raising Sand, with Alison Krauss (2009)"
+    },
+    {
+     "a": "Quincy Jones",
+     "pts": 80,
+     "aka": [
+      "back on the block"
+     ],
+     "credit": "Back on the Block (1991)"
+    },
+    {
+     "a": "Tony Bennett",
+     "pts": 80,
+     "aka": [
+      "mtv unplugged"
+     ],
+     "credit": "MTV Unplugged (1995)"
+    },
+    {
+     "a": "Christopher Cross",
+     "pts": 80,
+     "credit": "Christopher Cross (1981)"
+    },
+    {
+     "a": "George Harrison",
+     "pts": 80,
+     "aka": [
+      "the concert for bangladesh"
+     ],
+     "credit": "The Concert for Bangladesh (1973)"
+    },
+    {
+     "a": "Glen Campbell",
+     "pts": 80,
+     "aka": [
+      "by the time i get to phoenix"
+     ],
+     "credit": "By the Time I Get to Phoenix (1969)"
+    },
+    {
+     "a": "Judy Garland",
+     "pts": 80,
+     "aka": [
+      "judy at carnegie hall"
+     ],
+     "credit": "Judy at Carnegie Hall (1962)"
+    },
+    {
+     "a": "Blood, Sweat & Tears",
+     "pts": 80,
+     "aka": [
+      "blood sweat and tears"
+     ],
+     "credit": "Blood, Sweat & Tears (1970)"
+    },
+    {
+     "a": "Henry Mancini",
+     "pts": 100,
+     "aka": [
+      "the music from peter gunn"
+     ],
+     "credit": "The Music from Peter Gunn (1959)"
+    },
+    {
+     "a": "Stan Getz",
+     "pts": 100,
+     "aka": [
+      "joao gilberto",
+      "getz gilberto"
+     ],
+     "credit": "Getz/Gilberto (1965)"
+    },
+    {
+     "a": "Bob Newhart",
+     "pts": 100,
+     "aka": [
+      "the button-down mind of bob newhart"
+     ],
+     "credit": "a COMEDY album!! (1961)"
+    },
+    {
+     "a": "Vaughn Meader",
+     "pts": 100,
+     "aka": [
+      "the first family"
+     ],
+     "credit": "a comedy album!! (1963)"
+    }
+   ],
+   "decoys": [
+    "Kendrick Lamar",
+    "Kanye West",
+    "Eminem",
+    "Lady Gaga",
+    "Rihanna",
+    "Ariana Grande",
+    "Olivia Rodrigo",
+    "Ed Sheeran",
+    "One Direction",
+    "Drake"
+   ]
+  }
+ ]
+}

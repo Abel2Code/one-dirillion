@@ -1,0 +1,1159 @@
+{
+ "quiz": 13,
+ "date": "2026-12-21",
+ "questions": [
+  {
+   "host": "louis",
+   "prompt": "name a 1D song with 4 or more words in the title",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "only {words} word(s) in that one!!",
+   "answers": [
+    {
+     "a": "Story of My Life",
+     "pts": 10
+    },
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 25
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 40
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 40
+    },
+    {
+     "a": "They Don't Know About Us",
+     "pts": 40
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 40
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 40
+    },
+    {
+     "a": "End of the Day",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a solo song that came out in 2017 (any of the boys)",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that came out in {year}!!",
+   "nope": {
+    "I Don't Wanna Live Forever": "so close!! December 2016",
+    "This Town": "so close!! 2016"
+   },
+   "answers": [
+    {
+     "a": "Sign of the Times",
+     "pts": 10,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Slow Hands",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Strip That Down",
+     "pts": 25,
+     "credit": "Liam Payne · LP1 (2017) · with Quavo"
+    },
+    {
+     "a": "Dusk Till Dawn",
+     "pts": 25,
+     "credit": "Zayn · Icarus Falls (2017) · with Sia"
+    },
+    {
+     "a": "Two Ghosts",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Sweet Creature",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Too Much to Ask",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Get Low",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017) · with Zedd"
+    },
+    {
+     "a": "Bedroom Floor",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017)"
+    },
+    {
+     "a": "Back to You",
+     "pts": 40,
+     "credit": "Louis Tomlinson · single (2017) · with Bebe Rexha and Digital Farm Animals"
+    },
+    {
+     "a": "Still Got Time",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2017) · with PartyNextDoor"
+    },
+    {
+     "a": "On the Loose",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Seeing Blind",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017) · with Maren Morris"
+    },
+    {
+     "a": "Paper Houses",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Since We're Alone",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Flicker",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Fire Away",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "You and Me",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Meet Me in the Hallway",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Carolina",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Only Angel",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Ever Since New York",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Woman",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "From the Dining Table",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "On My Own",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Mirrors",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "The Tide",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Just Like You",
+     "pts": 80,
+     "credit": "Louis Tomlinson · single (2017)"
+    },
+    {
+     "a": "Miss You",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2017)"
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name an Irish musician or band",
+   "pool": "own",
+   "dict": "people",
+   "why": "not Irish!! (that we know of)",
+   "nope": {
+    "Ed Sheeran": "English!! (his granddad was Irish tho)",
+    "Lewis Capaldi": "Scottish!!",
+    "Harry Styles": "English!!",
+    "Louis Tomlinson": "English!!",
+    "Snow White": "lol",
+    "Coldplay": "English!!",
+    "The Beatles": "English!! (Irish roots tho)"
+   },
+   "answers": [
+    {
+     "a": "U2",
+     "pts": 10
+    },
+    {
+     "a": "Niall Horan",
+     "pts": 25,
+     "aka": [
+      "niall"
+     ],
+     "credit": "NIALL!! ♥"
+    },
+    {
+     "a": "Bono",
+     "pts": 25
+    },
+    {
+     "a": "Hozier",
+     "pts": 25
+    },
+    {
+     "a": "Westlife",
+     "pts": 25
+    },
+    {
+     "a": "The Script",
+     "pts": 25
+    },
+    {
+     "a": "The Cranberries",
+     "pts": 25,
+     "aka": [
+      "cranberries"
+     ]
+    },
+    {
+     "a": "Enya",
+     "pts": 40
+    },
+    {
+     "a": "Sinéad O'Connor",
+     "pts": 40,
+     "aka": [
+      "sinead oconnor",
+      "sinead o'connor"
+     ]
+    },
+    {
+     "a": "Dolores O'Riordan",
+     "pts": 40,
+     "aka": [
+      "dolores oriordan"
+     ]
+    },
+    {
+     "a": "Boyzone",
+     "pts": 40
+    },
+    {
+     "a": "Ronan Keating",
+     "pts": 40
+    },
+    {
+     "a": "Van Morrison",
+     "pts": 40,
+     "credit": "Northern Irish"
+    },
+    {
+     "a": "Thin Lizzy",
+     "pts": 40
+    },
+    {
+     "a": "The Corrs",
+     "pts": 40,
+     "aka": [
+      "corrs"
+     ]
+    },
+    {
+     "a": "Snow Patrol",
+     "pts": 40,
+     "credit": "Northern Irish, and wrote with 1D!!"
+    },
+    {
+     "a": "Jedward",
+     "pts": 40
+    },
+    {
+     "a": "Dermot Kennedy",
+     "pts": 40
+    },
+    {
+     "a": "The Pogues",
+     "pts": 40,
+     "aka": [
+      "pogues"
+     ]
+    },
+    {
+     "a": "Phil Lynott",
+     "pts": 60
+    },
+    {
+     "a": "Andrea Corr",
+     "pts": 60
+    },
+    {
+     "a": "Gary Lightbody",
+     "pts": 60,
+     "credit": "Snow Patrol, and co-wrote with 1D!!"
+    },
+    {
+     "a": "Damien Rice",
+     "pts": 60
+    },
+    {
+     "a": "Glen Hansard",
+     "pts": 60
+    },
+    {
+     "a": "Kodaline",
+     "pts": 60
+    },
+    {
+     "a": "Picture This",
+     "pts": 60
+    },
+    {
+     "a": "CMAT",
+     "pts": 60
+    },
+    {
+     "a": "Fontaines D.C.",
+     "pts": 60,
+     "aka": [
+      "fontaines dc"
+     ]
+    },
+    {
+     "a": "Inhaler",
+     "pts": 60,
+     "credit": "opened for Harry!! (Bono's son's band)"
+    },
+    {
+     "a": "Shane MacGowan",
+     "pts": 60
+    },
+    {
+     "a": "The Dubliners",
+     "pts": 60,
+     "aka": [
+      "dubliners"
+     ]
+    },
+    {
+     "a": "Rory Gallagher",
+     "pts": 60
+    },
+    {
+     "a": "Chris de Burgh",
+     "pts": 60
+    },
+    {
+     "a": "Daniel O'Donnell",
+     "pts": 60,
+     "aka": [
+      "daniel odonnell"
+     ]
+    },
+    {
+     "a": "Nicky Byrne",
+     "pts": 60
+    },
+    {
+     "a": "Shane Filan",
+     "pts": 60
+    },
+    {
+     "a": "Brian McFadden",
+     "pts": 60
+    },
+    {
+     "a": "Stephen Gately",
+     "pts": 60
+    },
+    {
+     "a": "Samantha Mumba",
+     "pts": 60
+    },
+    {
+     "a": "Imelda May",
+     "pts": 60
+    },
+    {
+     "a": "Ash",
+     "pts": 60,
+     "credit": "Northern Irish"
+    },
+    {
+     "a": "The Undertones",
+     "pts": 60,
+     "credit": "Northern Irish"
+    },
+    {
+     "a": "Two Door Cinema Club",
+     "pts": 60,
+     "credit": "Northern Irish"
+    },
+    {
+     "a": "Bressie",
+     "pts": 60,
+     "aka": [
+      "niall breslin"
+     ],
+     "credit": "from Mullingar, like Niall!!"
+    },
+    {
+     "a": "Mary Byrne",
+     "pts": 60,
+     "credit": "X Factor 2010, with 1D!!"
+    },
+    {
+     "a": "Bob Geldof",
+     "pts": 60
+    },
+    {
+     "a": "The Boomtown Rats",
+     "pts": 60,
+     "aka": [
+      "boomtown rats"
+     ]
+    },
+    {
+     "a": "Celtic Woman",
+     "pts": 60
+    },
+    {
+     "a": "Mark Feehily",
+     "pts": 60
+    },
+    {
+     "a": "Kian Egan",
+     "pts": 60
+    },
+    {
+     "a": "Luke Kelly",
+     "pts": 80
+    },
+    {
+     "a": "Christy Moore",
+     "pts": 80
+    },
+    {
+     "a": "Gilbert O'Sullivan",
+     "pts": 80,
+     "aka": [
+      "gilbert osullivan"
+     ]
+    },
+    {
+     "a": "Keith Duffy",
+     "pts": 80
+    },
+    {
+     "a": "Mikey Graham",
+     "pts": 80
+    },
+    {
+     "a": "Shane Lynch",
+     "pts": 80
+    },
+    {
+     "a": "Bell X1",
+     "pts": 80
+    },
+    {
+     "a": "The Frames",
+     "pts": 80
+    },
+    {
+     "a": "Foy Vance",
+     "pts": 80,
+     "credit": "Northern Irish"
+    },
+    {
+     "a": "The Blizzards",
+     "pts": 80,
+     "credit": "Bressie's band, from Mullingar!!"
+    },
+    {
+     "a": "Clannad",
+     "pts": 80
+    },
+    {
+     "a": "Mundy",
+     "pts": 80
+    },
+    {
+     "a": "Hothouse Flowers",
+     "pts": 80
+    },
+    {
+     "a": "Rea Garvey",
+     "pts": 80
+    },
+    {
+     "a": "Gavin James",
+     "pts": 80
+    },
+    {
+     "a": "The Coronas",
+     "pts": 80
+    },
+    {
+     "a": "Dana",
+     "pts": 80,
+     "credit": "won Eurovision 1970"
+    },
+    {
+     "a": "Johnny Logan",
+     "pts": 80,
+     "credit": "won Eurovision twice!!"
+    },
+    {
+     "a": "Bambie Thug",
+     "pts": 80
+    },
+    {
+     "a": "The Wolfe Tones",
+     "pts": 80
+    },
+    {
+     "a": "Elijah Hewson",
+     "pts": 80,
+     "credit": "Inhaler"
+    },
+    {
+     "a": "Moya Brennan",
+     "pts": 100
+    },
+    {
+     "a": "Hudson Taylor",
+     "pts": 100
+    },
+    {
+     "a": "Walking on Cars",
+     "pts": 100
+    },
+    {
+     "a": "Wild Youth",
+     "pts": 100
+    },
+    {
+     "a": "Brooke Scullion",
+     "pts": 100
+    },
+    {
+     "a": "Aslan",
+     "pts": 100
+    },
+    {
+     "a": "The Saw Doctors",
+     "pts": 100
+    },
+    {
+     "a": "Bill Whelan",
+     "pts": 100,
+     "credit": "wrote Riverdance!!"
+    }
+   ],
+   "decoys": [
+    "Ed Sheeran",
+    "Lewis Capaldi",
+    "Harry Styles",
+    "Louis Tomlinson",
+    "Snow White",
+    "Coldplay",
+    "The Beatles"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a talk show 1D went on",
+   "pool": "own",
+   "why": "hmm... no 1D appearance there that we know of!!",
+   "nope": {
+    "Saturday Night Live": "SNL's a sketch show!! not a talk show",
+    "SNL": "SNL's a sketch show!! not a talk show",
+    "The X Factor": "that's a talent show!!",
+    "Sesame Street": "not a talk show!! (but iconic)",
+    "iCarly": "a sitcom!! not a talk show",
+    "This Morning": "no 1D appearance found!!",
+    "The Oprah Winfrey Show": "nope!! Oprah ended in 2011",
+    "The Kelly Clarkson Show": "that started after 1D went on break!!"
+   },
+   "answers": [
+    {
+     "a": "The Ellen DeGeneres Show",
+     "pts": 10,
+     "aka": [
+      "ellen",
+      "the ellen show",
+      "ellen degeneres"
+     ],
+     "credit": "2012, 2014, 2015"
+    },
+    {
+     "a": "The Tonight Show",
+     "pts": 25,
+     "aka": [
+      "jimmy fallon",
+      "tonight show",
+      "fallon",
+      "the tonight show starring jimmy fallon"
+     ],
+     "credit": "2014 (Santa Claus Is Coming to Town on classroom instruments!!)"
+    },
+    {
+     "a": "The Late Late Show with James Corden",
+     "pts": 25,
+     "aka": [
+      "james corden",
+      "corden",
+      "carpool karaoke",
+      "late late show"
+     ],
+     "credit": "2015, with Carpool Karaoke!!"
+    },
+    {
+     "a": "Good Morning America",
+     "pts": 25,
+     "aka": [
+      "gma"
+     ],
+     "credit": "2013 and 2015"
+    },
+    {
+     "a": "Today",
+     "pts": 25,
+     "aka": [
+      "the today show",
+      "today show"
+     ],
+     "credit": "2012, 2013, 2014"
+    },
+    {
+     "a": "Jimmy Kimmel Live!",
+     "pts": 40,
+     "aka": [
+      "jimmy kimmel",
+      "kimmel",
+      "jimmy kimmel live"
+     ],
+     "credit": "2015"
+    },
+    {
+     "a": "Late Show with David Letterman",
+     "pts": 40,
+     "aka": [
+      "letterman",
+      "david letterman",
+      "the late show"
+     ],
+     "credit": "2012"
+    },
+    {
+     "a": "Alan Carr: Chatty Man",
+     "pts": 40,
+     "aka": [
+      "chatty man",
+      "alan carr"
+     ],
+     "credit": "2011, 2012, 2015"
+    },
+    {
+     "a": "The Graham Norton Show",
+     "pts": 40,
+     "aka": [
+      "graham norton"
+     ],
+     "credit": "2014"
+    },
+    {
+     "a": "The Jonathan Ross Show",
+     "pts": 60,
+     "aka": [
+      "jonathan ross"
+     ],
+     "credit": "2013 and 2015"
+    },
+    {
+     "a": "Loose Women",
+     "pts": 60,
+     "credit": "2012 and 2015"
+    },
+    {
+     "a": "Saturday Night Takeaway",
+     "pts": 60,
+     "aka": [
+      "ant and dec",
+      "ant & dec",
+      "ant and decs saturday night takeaway"
+     ],
+     "credit": "2013 and 2014"
+    },
+    {
+     "a": "The Xtra Factor",
+     "pts": 60,
+     "aka": [
+      "xtra factor"
+     ],
+     "credit": "2010!!"
+    },
+    {
+     "a": "The Late Late Show (Ireland)",
+     "pts": 60,
+     "aka": [
+      "rte late late show",
+      "late late show ireland",
+      "the late late show rte"
+     ],
+     "credit": "2011 and 2012"
+    },
+    {
+     "a": "Sunrise",
+     "pts": 80,
+     "credit": "Sydney, 2012"
+    },
+    {
+     "a": "Chris Moyles' Quiz Night",
+     "pts": 80,
+     "aka": [
+      "chris moyles quiz night"
+     ],
+     "credit": "2011"
+    },
+    {
+     "a": "Surprise Surprise",
+     "pts": 80,
+     "credit": "2015"
+    },
+    {
+     "a": "12 Again",
+     "pts": 100,
+     "aka": [
+      "twelve again"
+     ],
+     "credit": "2012"
+    }
+   ],
+   "decoys": [
+    "Saturday Night Live",
+    "SNL",
+    "The X Factor",
+    "Sesame Street",
+    "iCarly",
+    "This Morning",
+    "The Oprah Winfrey Show",
+    "The Kelly Clarkson Show"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a famous drummer",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a famous drummer we know!!",
+   "nope": {
+    "Ed Sheeran": "guitar guy!!",
+    "Niall Horan": "he plays GUITAR!!",
+    "Louis Tomlinson": "nope!! (sorry Louis)"
+   },
+   "answers": [
+    {
+     "a": "Ringo Starr",
+     "pts": 10,
+     "aka": [
+      "ringo"
+     ]
+    },
+    {
+     "a": "Travis Barker",
+     "pts": 25
+    },
+    {
+     "a": "Dave Grohl",
+     "pts": 25
+    },
+    {
+     "a": "Phil Collins",
+     "pts": 25
+    },
+    {
+     "a": "Taylor Hawkins",
+     "pts": 40
+    },
+    {
+     "a": "Lars Ulrich",
+     "pts": 40
+    },
+    {
+     "a": "Neil Peart",
+     "pts": 40
+    },
+    {
+     "a": "John Bonham",
+     "pts": 40
+    },
+    {
+     "a": "Keith Moon",
+     "pts": 40
+    },
+    {
+     "a": "Charlie Watts",
+     "pts": 40
+    },
+    {
+     "a": "Roger Taylor",
+     "pts": 40,
+     "credit": "Queen"
+    },
+    {
+     "a": "Josh Dun",
+     "pts": 40,
+     "credit": "twenty one pilots"
+    },
+    {
+     "a": "Ashton Irwin",
+     "pts": 40,
+     "credit": "5SOS!!"
+    },
+    {
+     "a": "Harry Judd",
+     "pts": 40,
+     "credit": "McFly"
+    },
+    {
+     "a": "Josh Devine",
+     "pts": 40,
+     "credit": "1D's own drummer!!"
+    },
+    {
+     "a": "Questlove",
+     "pts": 40
+    },
+    {
+     "a": "Sheila E.",
+     "pts": 40,
+     "aka": [
+      "sheila e"
+     ]
+    },
+    {
+     "a": "Karen Carpenter",
+     "pts": 40
+    },
+    {
+     "a": "Tommy Lee",
+     "pts": 40
+    },
+    {
+     "a": "Chad Smith",
+     "pts": 40
+    },
+    {
+     "a": "Meg White",
+     "pts": 40
+    },
+    {
+     "a": "Mick Fleetwood",
+     "pts": 40,
+     "credit": "Fleetwood Mac"
+    },
+    {
+     "a": "Anderson .Paak",
+     "pts": 40,
+     "aka": [
+      "anderson paak"
+     ]
+    },
+    {
+     "a": "Animal",
+     "pts": 40,
+     "credit": "the Muppet!!"
+    },
+    {
+     "a": "Stewart Copeland",
+     "pts": 60
+    },
+    {
+     "a": "Ginger Baker",
+     "pts": 60
+    },
+    {
+     "a": "Buddy Rich",
+     "pts": 60
+    },
+    {
+     "a": "Larry Mullen Jr.",
+     "pts": 60,
+     "aka": [
+      "larry mullen",
+      "larry mullen jr"
+     ]
+    },
+    {
+     "a": "Danny Carey",
+     "pts": 60
+    },
+    {
+     "a": "Joey Jordison",
+     "pts": 60
+    },
+    {
+     "a": "Dave Lombardo",
+     "pts": 60
+    },
+    {
+     "a": "Matt Helders",
+     "pts": 60,
+     "credit": "Arctic Monkeys"
+    },
+    {
+     "a": "Gene Krupa",
+     "pts": 60
+    },
+    {
+     "a": "Nick Mason",
+     "pts": 60,
+     "credit": "Pink Floyd"
+    },
+    {
+     "a": "Alex Van Halen",
+     "pts": 60
+    },
+    {
+     "a": "Pete Best",
+     "pts": 60,
+     "credit": "the original Beatles drummer!!"
+    },
+    {
+     "a": "Rick Allen",
+     "pts": 60,
+     "credit": "Def Leppard"
+    },
+    {
+     "a": "Dominic Howard",
+     "pts": 60,
+     "credit": "Muse"
+    },
+    {
+     "a": "Will Champion",
+     "pts": 60,
+     "credit": "Coldplay"
+    },
+    {
+     "a": "George Daniel",
+     "pts": 60,
+     "credit": "The 1975"
+    },
+    {
+     "a": "Tré Cool",
+     "pts": 60,
+     "aka": [
+      "tre cool"
+     ],
+     "credit": "Green Day"
+    },
+    {
+     "a": "Mike Portnoy",
+     "pts": 60
+    },
+    {
+     "a": "Sarah Jones",
+     "pts": 60,
+     "credit": "Harry's drummer!!"
+    },
+    {
+     "a": "Matt Flynn",
+     "pts": 80,
+     "credit": "Maroon 5"
+    },
+    {
+     "a": "Tony Allen",
+     "pts": 80
+    },
+    {
+     "a": "Max Roach",
+     "pts": 80
+    },
+    {
+     "a": "Art Blakey",
+     "pts": 80
+    },
+    {
+     "a": "Elvin Jones",
+     "pts": 80
+    },
+    {
+     "a": "Tony Williams",
+     "pts": 80
+    },
+    {
+     "a": "Steve Gadd",
+     "pts": 80
+    },
+    {
+     "a": "Bernard Purdie",
+     "pts": 80
+    },
+    {
+     "a": "Clyde Stubblefield",
+     "pts": 80
+    },
+    {
+     "a": "John Densmore",
+     "pts": 80,
+     "credit": "The Doors"
+    },
+    {
+     "a": "Mitch Mitchell",
+     "pts": 80
+    },
+    {
+     "a": "Bill Ward",
+     "pts": 80,
+     "credit": "Black Sabbath"
+    },
+    {
+     "a": "Ian Paice",
+     "pts": 80,
+     "credit": "Deep Purple"
+    },
+    {
+     "a": "Topper Headon",
+     "pts": 80,
+     "credit": "The Clash"
+    },
+    {
+     "a": "Phil Selway",
+     "pts": 80,
+     "credit": "Radiohead"
+    },
+    {
+     "a": "Ben Thatcher",
+     "pts": 80,
+     "credit": "Royal Blood"
+    },
+    {
+     "a": "Jon Fishman",
+     "pts": 80
+    },
+    {
+     "a": "Abe Cunningham",
+     "pts": 80
+    },
+    {
+     "a": "Patrick Wilson",
+     "pts": 80,
+     "credit": "Weezer"
+    },
+    {
+     "a": "Jimmy Chamberlin",
+     "pts": 80
+    },
+    {
+     "a": "Matt Cameron",
+     "pts": 80
+    },
+    {
+     "a": "Cindy Blackman",
+     "pts": 80,
+     "aka": [
+      "cindy blackman santana"
+     ]
+    },
+    {
+     "a": "Phil Rudd",
+     "pts": 80,
+     "credit": "AC/DC"
+    },
+    {
+     "a": "Jason Bonham",
+     "pts": 80
+    },
+    {
+     "a": "Joey Kramer",
+     "pts": 80,
+     "credit": "Aerosmith"
+    },
+    {
+     "a": "Carter Beauford",
+     "pts": 80
+    },
+    {
+     "a": "Chris Frantz",
+     "pts": 80
+    }
+   ],
+   "decoys": [
+    "Ed Sheeran",
+    "Niall Horan",
+    "Louis Tomlinson"
+   ]
+  }
+ ]
+}

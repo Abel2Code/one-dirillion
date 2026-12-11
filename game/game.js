@@ -9,7 +9,7 @@
 
   /* ================= rules and copy ================= */
   const SECS = 30, STREAK_AT = 60, KEY = 'onedirillion.v1';
-  const PLAY_AHEAD = true;   // false locks quizzes until their day (next » still shows them, with a countdown)
+  const PLAY_AHEAD = false;   // false locks quizzes until their day (next » still shows them, with a countdown)
   const TIERS = [
     { pts: 10,  name: 'Heard It at a Wedding', say: ['ok ok,', ''],          emo: '🩶' },
     { pts: 25,  name: 'Radio Listener',        say: ['nice!', '!'],          emo: '💚' },

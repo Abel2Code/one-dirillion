@@ -1,0 +1,1565 @@
+{
+ "quiz": 21,
+ "date": "2026-12-29",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a song 1D sang on The X Factor",
+   "pool": "own",
+   "dict": "songs",
+   "why": "they didn't sing that on the show!!",
+   "dictLine": "good song, but 1D didn't sing it on The X Factor!!",
+   "answers": [
+    {
+     "a": "Torn",
+     "pts": 10,
+     "credit": "the five together, at judges' houses AND the final"
+    },
+    {
+     "a": "Viva la Vida",
+     "pts": 25,
+     "credit": "live show, week 1"
+    },
+    {
+     "a": "Isn't She Lovely",
+     "pts": 25,
+     "credit": "Harry's solo audition (Stevie Wonder)"
+    },
+    {
+     "a": "Hey There Delilah",
+     "pts": 40,
+     "credit": "Louis's solo audition (Plain White T's)"
+    },
+    {
+     "a": "Summer of '69",
+     "pts": 40,
+     "credit": "quarter-final",
+     "aka": [
+      "summer of 69"
+     ]
+    },
+    {
+     "a": "Chasing Cars",
+     "pts": 40,
+     "credit": "semi-final"
+    },
+    {
+     "a": "So Sick",
+     "pts": 40,
+     "credit": "Niall's solo audition (Ne-Yo)"
+    },
+    {
+     "a": "Cry Me a River",
+     "pts": 60,
+     "credit": "Liam's solo audition (Michael Bublé's version)"
+    },
+    {
+     "a": "Let Me Love You",
+     "pts": 60,
+     "credit": "Zayn's solo audition (Mario)"
+    },
+    {
+     "a": "Your Song",
+     "pts": 60,
+     "credit": "the final"
+    },
+    {
+     "a": "Only Girl (In the World)",
+     "pts": 60,
+     "credit": "semi-final",
+     "aka": [
+      "only girl"
+     ]
+    },
+    {
+     "a": "Kids in America",
+     "pts": 60,
+     "credit": "live show, week 5"
+    },
+    {
+     "a": "Total Eclipse of the Heart",
+     "pts": 60,
+     "credit": "live show, week 4"
+    },
+    {
+     "a": "My Life Would Suck Without You",
+     "pts": 80,
+     "credit": "live show, week 2"
+    },
+    {
+     "a": "She's the One",
+     "pts": 80,
+     "credit": "the final, with Robbie Williams!!"
+    },
+    {
+     "a": "All You Need Is Love",
+     "pts": 80,
+     "credit": "Beatles week"
+    },
+    {
+     "a": "Hey, Soul Sister",
+     "pts": 80,
+     "credit": "Harry's first try at his audition (Train)"
+    },
+    {
+     "a": "Nobody Knows",
+     "pts": 100,
+     "credit": "live show, week 3"
+    },
+    {
+     "a": "You Are So Beautiful",
+     "pts": 100,
+     "credit": "quarter-final"
+    },
+    {
+     "a": "Something About the Way You Look Tonight",
+     "pts": 100,
+     "credit": "Elton John week"
+    },
+    {
+     "a": "Heroes",
+     "pts": 100,
+     "credit": "the finalists' charity single"
+    },
+    {
+     "a": "Elvis Ain't Dead",
+     "pts": 100,
+     "credit": "Louis's first try at his audition (Scouting for Girls)"
+    },
+    {
+     "a": "Fly Me to the Moon",
+     "pts": 100,
+     "credit": "Liam's FIRST audition, back in 2008 (Frank Sinatra)"
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name an Oasis song (Louis's favourite band!!)",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that an Oasis song??",
+   "dictLine": "that's {by}, not Oasis!!",
+   "nope": {
+    "Wall of Glass": "that's Liam Gallagher SOLO!!",
+    "For What It's Worth": "that's Liam Gallagher SOLO!!",
+    "Dead in the Water": "that's Noel SOLO!!",
+    "AKA... What a Life!": "that's Noel SOLO!!",
+    "Bitter Sweet Symphony": "that's The Verve!! (classic mix-up)",
+    "Parklife": "that's Blur!! (the RIVALS lol)",
+    "Song 2": "that's Blur!! (the RIVALS lol)",
+    "Common People": "that's Pulp!! (Louis covered it tho)"
+   },
+   "answers": [
+    {
+     "a": "Wonderwall",
+     "pts": 10
+    },
+    {
+     "a": "Don't Look Back in Anger",
+     "pts": 25,
+     "aka": [
+      "dont look back in anger"
+     ]
+    },
+    {
+     "a": "Champagne Supernova",
+     "pts": 25
+    },
+    {
+     "a": "Live Forever",
+     "pts": 25,
+     "credit": "also the name of a LIAM song!!"
+    },
+    {
+     "a": "Stop Crying Your Heart Out",
+     "pts": 40
+    },
+    {
+     "a": "Supersonic",
+     "pts": 40
+    },
+    {
+     "a": "Some Might Say",
+     "pts": 40
+    },
+    {
+     "a": "Whatever",
+     "pts": 40
+    },
+    {
+     "a": "Cigarettes & Alcohol",
+     "pts": 40,
+     "aka": [
+      "cigarettes and alcohol"
+     ]
+    },
+    {
+     "a": "Rock 'n' Roll Star",
+     "pts": 40,
+     "aka": [
+      "rock n roll star",
+      "rock and roll star"
+     ]
+    },
+    {
+     "a": "Roll with It",
+     "pts": 40
+    },
+    {
+     "a": "Morning Glory",
+     "pts": 40
+    },
+    {
+     "a": "Half the World Away",
+     "pts": 40,
+     "credit": "The Royle Family theme!!"
+    },
+    {
+     "a": "Stand by Me",
+     "pts": 40
+    },
+    {
+     "a": "Little by Little",
+     "pts": 40
+    },
+    {
+     "a": "The Masterplan",
+     "pts": 40,
+     "aka": [
+      "masterplan"
+     ]
+    },
+    {
+     "a": "Slide Away",
+     "pts": 40
+    },
+    {
+     "a": "Acquiesce",
+     "pts": 40
+    },
+    {
+     "a": "D'You Know What I Mean?",
+     "pts": 40,
+     "aka": [
+      "do you know what i mean",
+      "dyou know what i mean"
+     ]
+    },
+    {
+     "a": "Talk Tonight",
+     "pts": 60
+    },
+    {
+     "a": "Shakermaker",
+     "pts": 60
+    },
+    {
+     "a": "All Around the World",
+     "pts": 60
+    },
+    {
+     "a": "Go Let It Out",
+     "pts": 60
+    },
+    {
+     "a": "Who Feels Love?",
+     "pts": 60
+    },
+    {
+     "a": "Sunday Morning Call",
+     "pts": 60
+    },
+    {
+     "a": "The Hindu Times",
+     "pts": 60
+    },
+    {
+     "a": "Songbird",
+     "pts": 60
+    },
+    {
+     "a": "Lyla",
+     "pts": 60
+    },
+    {
+     "a": "The Importance of Being Idle",
+     "pts": 60
+    },
+    {
+     "a": "Let There Be Love",
+     "pts": 60
+    },
+    {
+     "a": "Falling Down",
+     "pts": 60
+    },
+    {
+     "a": "The Shock of the Lightning",
+     "pts": 60
+    },
+    {
+     "a": "I'm Outta Time",
+     "pts": 60,
+     "aka": [
+      "im outta time"
+     ]
+    },
+    {
+     "a": "She's Electric",
+     "pts": 60,
+     "aka": [
+      "shes electric"
+     ]
+    },
+    {
+     "a": "Married with Children",
+     "pts": 80
+    },
+    {
+     "a": "Columbia",
+     "pts": 80
+    },
+    {
+     "a": "Up in the Sky",
+     "pts": 80
+    },
+    {
+     "a": "Digsy's Dinner",
+     "pts": 80,
+     "aka": [
+      "digsys dinner"
+     ]
+    },
+    {
+     "a": "Bring It On Down",
+     "pts": 80
+    },
+    {
+     "a": "Hey Now!",
+     "pts": 80
+    },
+    {
+     "a": "Cast No Shadow",
+     "pts": 80
+    },
+    {
+     "a": "Hello",
+     "pts": 80
+    },
+    {
+     "a": "Magic Pie",
+     "pts": 80
+    },
+    {
+     "a": "Be Here Now",
+     "pts": 80
+    },
+    {
+     "a": "My Big Mouth",
+     "pts": 80
+    },
+    {
+     "a": "Fade In-Out",
+     "pts": 80
+    },
+    {
+     "a": "Don't Go Away",
+     "pts": 80
+    },
+    {
+     "a": "Gas Panic!",
+     "pts": 80
+    },
+    {
+     "a": "Where Did It All Go Wrong?",
+     "pts": 80
+    },
+    {
+     "a": "Force of Nature",
+     "pts": 80
+    },
+    {
+     "a": "Turn Up the Sun",
+     "pts": 80
+    },
+    {
+     "a": "Mucky Fingers",
+     "pts": 80
+    },
+    {
+     "a": "Fade Away",
+     "pts": 80
+    },
+    {
+     "a": "Listen Up",
+     "pts": 80
+    },
+    {
+     "a": "Rockin' Chair",
+     "pts": 80,
+     "aka": [
+      "rocking chair"
+     ]
+    },
+    {
+     "a": "I Am the Walrus",
+     "pts": 80,
+     "credit": "their Beatles cover!!"
+    },
+    {
+     "a": "Stay Young",
+     "pts": 80
+    },
+    {
+     "a": "Little James",
+     "pts": 100,
+     "credit": "the first song Liam wrote!!"
+    },
+    {
+     "a": "It's Gettin' Better (Man!!)",
+     "pts": 100,
+     "aka": [
+      "its gettin better man"
+     ]
+    },
+    {
+     "a": "Born on a Different Cloud",
+     "pts": 100
+    },
+    {
+     "a": "The Meaning of Soul",
+     "pts": 100
+    },
+    {
+     "a": "Part of the Queue",
+     "pts": 100
+    },
+    {
+     "a": "Keep the Dream Alive",
+     "pts": 100
+    },
+    {
+     "a": "Waiting for the Rapture",
+     "pts": 100
+    },
+    {
+     "a": "Bag It Up",
+     "pts": 100
+    },
+    {
+     "a": "To Be Where There's Life",
+     "pts": 100
+    },
+    {
+     "a": "Ain't Got Nothin'",
+     "pts": 100
+    },
+    {
+     "a": "(Get Off Your) High Horse Lady",
+     "pts": 100,
+     "aka": [
+      "high horse lady"
+     ]
+    },
+    {
+     "a": "Soldier On",
+     "pts": 100
+    },
+    {
+     "a": "Underneath the Sky",
+     "pts": 100
+    },
+    {
+     "a": "Round Are Way",
+     "pts": 100
+    },
+    {
+     "a": "The Swamp Song",
+     "pts": 100
+    },
+    {
+     "a": "Headshrinker",
+     "pts": 100
+    },
+    {
+     "a": "It's Good (To Be Free)",
+     "pts": 100,
+     "aka": [
+      "its good to be free"
+     ]
+    },
+    {
+     "a": "Step Out",
+     "pts": 100
+    },
+    {
+     "a": "Going Nowhere",
+     "pts": 100
+    },
+    {
+     "a": "(I Got) The Fever",
+     "pts": 100,
+     "aka": [
+      "the fever"
+     ]
+    },
+    {
+     "a": "Take Me Away",
+     "pts": 100
+    },
+    {
+     "a": "D'Yer Wanna Be a Spaceman?",
+     "pts": 100,
+     "aka": [
+      "dyer wanna be a spaceman"
+     ]
+    },
+    {
+     "a": "Cloudburst",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Wall of Glass",
+    "For What It's Worth",
+    "Dead in the Water",
+    "AKA... What a Life!",
+    "Bitter Sweet Symphony",
+    "Parklife",
+    "Song 2",
+    "Common People"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a word in a Harry Styles solo song title",
+   "pool": "own",
+   "why": "not in any Harry song title!!",
+   "nope": {
+    "Pillowtalk": "that's Zayn!!",
+    "Fireproof": "that's 1D!!",
+    "Story": "that's 1D (Story of My Life)!!"
+   },
+   "answers": [
+    {
+     "a": "Me",
+     "pts": 10,
+     "credit": "“Meet Me in the Hallway”"
+    },
+    {
+     "a": "In",
+     "pts": 10,
+     "credit": "“Meet Me in the Hallway”"
+    },
+    {
+     "a": "The",
+     "pts": 10,
+     "credit": "“Meet Me in the Hallway”, “Sign of the Times”, “From the Dining Table” +1 more"
+    },
+    {
+     "a": "Of",
+     "pts": 10,
+     "credit": "“Sign of the Times”, “Love of My Life”"
+    },
+    {
+     "a": "You",
+     "pts": 10,
+     "credit": "“Adore You”, “Are You Listening Yet?”"
+    },
+    {
+     "a": "To",
+     "pts": 10,
+     "credit": "“To Be So Lonely”"
+    },
+    {
+     "a": "Be",
+     "pts": 10,
+     "credit": "“To Be So Lonely”"
+    },
+    {
+     "a": "A",
+     "pts": 10,
+     "credit": "“Music for a Sushi Restaurant”"
+    },
+    {
+     "a": "It",
+     "pts": 10,
+     "credit": "“As It Was”"
+    },
+    {
+     "a": "My",
+     "pts": 10,
+     "credit": "“Love of My Life”"
+    },
+    {
+     "a": "Sign",
+     "pts": 40,
+     "credit": "“Sign of the Times”"
+    },
+    {
+     "a": "Times",
+     "pts": 40,
+     "credit": "“Sign of the Times”"
+    },
+    {
+     "a": "Sweet",
+     "pts": 40,
+     "credit": "“Sweet Creature”"
+    },
+    {
+     "a": "Creature",
+     "pts": 40,
+     "credit": "“Sweet Creature”"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "“Kiwi”"
+    },
+    {
+     "a": "Golden",
+     "pts": 40,
+     "credit": "“Golden”"
+    },
+    {
+     "a": "Watermelon",
+     "pts": 40,
+     "credit": "“Watermelon Sugar”"
+    },
+    {
+     "a": "Sugar",
+     "pts": 40,
+     "credit": "“Watermelon Sugar”"
+    },
+    {
+     "a": "Adore",
+     "pts": 40,
+     "credit": "“Adore You”"
+    },
+    {
+     "a": "Lights",
+     "pts": 40,
+     "credit": "“Lights Up”"
+    },
+    {
+     "a": "Up",
+     "pts": 40,
+     "credit": "“Lights Up”, “Coming Up Roses”"
+    },
+    {
+     "a": "Falling",
+     "pts": 40,
+     "credit": "“Falling”"
+    },
+    {
+     "a": "Music",
+     "pts": 40,
+     "credit": "“Music for a Sushi Restaurant”"
+    },
+    {
+     "a": "For",
+     "pts": 40,
+     "credit": "“Music for a Sushi Restaurant”"
+    },
+    {
+     "a": "Sushi",
+     "pts": 40,
+     "credit": "“Music for a Sushi Restaurant”"
+    },
+    {
+     "a": "Restaurant",
+     "pts": 40,
+     "credit": "“Music for a Sushi Restaurant”"
+    },
+    {
+     "a": "Late",
+     "pts": 40,
+     "credit": "“Late Night Talking”"
+    },
+    {
+     "a": "Night",
+     "pts": 40,
+     "credit": "“Late Night Talking”"
+    },
+    {
+     "a": "Talking",
+     "pts": 40,
+     "credit": "“Late Night Talking”"
+    },
+    {
+     "a": "As",
+     "pts": 40,
+     "credit": "“As It Was”"
+    },
+    {
+     "a": "Was",
+     "pts": 40,
+     "credit": "“As It Was”"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "“Matilda”"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "“Satellite”"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "“Aperture”"
+    },
+    {
+     "a": "American",
+     "pts": 40,
+     "credit": "“American Girls”"
+    },
+    {
+     "a": "Girls",
+     "pts": 40,
+     "credit": "“American Girls”"
+    },
+    {
+     "a": "Two",
+     "pts": 60,
+     "credit": "“Two Ghosts”"
+    },
+    {
+     "a": "Ghosts",
+     "pts": 60,
+     "credit": "“Two Ghosts”"
+    },
+    {
+     "a": "Treat",
+     "pts": 60,
+     "credit": "“Treat People with Kindness”"
+    },
+    {
+     "a": "People",
+     "pts": 60,
+     "credit": "“Treat People with Kindness”"
+    },
+    {
+     "a": "With",
+     "pts": 60,
+     "credit": "“Treat People with Kindness”"
+    },
+    {
+     "a": "Kindness",
+     "pts": 60,
+     "credit": "“Treat People with Kindness”"
+    },
+    {
+     "a": "Fine",
+     "pts": 60,
+     "credit": "“Fine Line”"
+    },
+    {
+     "a": "Line",
+     "pts": 60,
+     "credit": "“Fine Line”"
+    },
+    {
+     "a": "Coming",
+     "pts": 60,
+     "credit": "“Coming Up Roses”"
+    },
+    {
+     "a": "Roses",
+     "pts": 60,
+     "credit": "“Coming Up Roses”"
+    },
+    {
+     "a": "Dance",
+     "pts": 60,
+     "credit": "“Dance No More”"
+    },
+    {
+     "a": "No",
+     "pts": 60,
+     "credit": "“Dance No More”"
+    },
+    {
+     "a": "More",
+     "pts": 60,
+     "credit": "“Dance No More”"
+    },
+    {
+     "a": "Meet",
+     "pts": 80,
+     "credit": "“Meet Me in the Hallway”"
+    },
+    {
+     "a": "Hallway",
+     "pts": 80,
+     "credit": "“Meet Me in the Hallway”"
+    },
+    {
+     "a": "Carolina",
+     "pts": 80,
+     "credit": "“Carolina”"
+    },
+    {
+     "a": "Only",
+     "pts": 80,
+     "credit": "“Only Angel”"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "“Only Angel”"
+    },
+    {
+     "a": "Ever",
+     "pts": 80,
+     "credit": "“Ever Since New York”"
+    },
+    {
+     "a": "Since",
+     "pts": 80,
+     "credit": "“Ever Since New York”"
+    },
+    {
+     "a": "New",
+     "pts": 80,
+     "credit": "“Ever Since New York”"
+    },
+    {
+     "a": "York",
+     "pts": 80,
+     "credit": "“Ever Since New York”"
+    },
+    {
+     "a": "Woman",
+     "pts": 80,
+     "credit": "“Woman”"
+    },
+    {
+     "a": "From",
+     "pts": 80,
+     "credit": "“From the Dining Table”"
+    },
+    {
+     "a": "Dining",
+     "pts": 80,
+     "credit": "“From the Dining Table”"
+    },
+    {
+     "a": "Table",
+     "pts": 80,
+     "credit": "“From the Dining Table”"
+    },
+    {
+     "a": "Cherry",
+     "pts": 80,
+     "credit": "“Cherry”"
+    },
+    {
+     "a": "She",
+     "pts": 80,
+     "credit": "“She”"
+    },
+    {
+     "a": "Canyon",
+     "pts": 80,
+     "credit": "“Canyon Moon”"
+    },
+    {
+     "a": "Moon",
+     "pts": 80,
+     "credit": "“Canyon Moon”"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 80,
+     "credit": "“Grapejuice”"
+    },
+    {
+     "a": "Daylight",
+     "pts": 80,
+     "credit": "“Daylight”"
+    },
+    {
+     "a": "Little",
+     "pts": 80,
+     "credit": "“Little Freak”"
+    },
+    {
+     "a": "Freak",
+     "pts": 80,
+     "credit": "“Little Freak”"
+    },
+    {
+     "a": "Cinema",
+     "pts": 80,
+     "credit": "“Cinema”"
+    },
+    {
+     "a": "Keep",
+     "pts": 80,
+     "credit": "“Keep Driving”"
+    },
+    {
+     "a": "Driving",
+     "pts": 80,
+     "credit": "“Keep Driving”"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 80,
+     "credit": "“Boyfriends”"
+    },
+    {
+     "a": "Love",
+     "pts": 80,
+     "credit": "“Love of My Life”"
+    },
+    {
+     "a": "Life",
+     "pts": 80,
+     "credit": "“Love of My Life”"
+    },
+    {
+     "a": "Are",
+     "pts": 80,
+     "credit": "“Are You Listening Yet?”"
+    },
+    {
+     "a": "Listening",
+     "pts": 80,
+     "credit": "“Are You Listening Yet?”"
+    },
+    {
+     "a": "Yet",
+     "pts": 80,
+     "credit": "“Are You Listening Yet?”"
+    },
+    {
+     "a": "Taste",
+     "pts": 80,
+     "credit": "“Taste Back”"
+    },
+    {
+     "a": "Back",
+     "pts": 80,
+     "credit": "“Taste Back”"
+    },
+    {
+     "a": "Waiting",
+     "pts": 80,
+     "credit": "“The Waiting Game”"
+    },
+    {
+     "a": "Game",
+     "pts": 80,
+     "credit": "“The Waiting Game”"
+    },
+    {
+     "a": "Pop",
+     "pts": 80,
+     "credit": "“Pop”"
+    },
+    {
+     "a": "Carla's",
+     "pts": 80,
+     "credit": "“Carla's Song”"
+    },
+    {
+     "a": "Song",
+     "pts": 80,
+     "credit": "“Carla's Song”"
+    },
+    {
+     "a": "So",
+     "pts": 100,
+     "credit": "“To Be So Lonely”"
+    },
+    {
+     "a": "Lonely",
+     "pts": 100,
+     "credit": "“To Be So Lonely”"
+    },
+    {
+     "a": "Sunflower",
+     "pts": 100,
+     "credit": "“Sunflower, Vol. 6”"
+    },
+    {
+     "a": "Vol",
+     "pts": 100,
+     "credit": "“Sunflower, Vol. 6”"
+    },
+    {
+     "a": "6",
+     "pts": 100,
+     "credit": "“Sunflower, Vol. 6”"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 100,
+     "credit": "“Daydreaming”"
+    },
+    {
+     "a": "Ready",
+     "pts": 100,
+     "credit": "“Ready, Steady, Go!”"
+    },
+    {
+     "a": "Steady",
+     "pts": 100,
+     "credit": "“Ready, Steady, Go!”"
+    },
+    {
+     "a": "Go",
+     "pts": 100,
+     "credit": "“Ready, Steady, Go!”"
+    },
+    {
+     "a": "Season",
+     "pts": 100,
+     "credit": "“Season 2 Weight Loss”"
+    },
+    {
+     "a": "2",
+     "pts": 100,
+     "credit": "“Season 2 Weight Loss”"
+    },
+    {
+     "a": "Weight",
+     "pts": 100,
+     "credit": "“Season 2 Weight Loss”"
+    },
+    {
+     "a": "Loss",
+     "pts": 100,
+     "credit": "“Season 2 Weight Loss”"
+    },
+    {
+     "a": "Paint",
+     "pts": 100,
+     "credit": "“Paint by Numbers”"
+    },
+    {
+     "a": "By",
+     "pts": 100,
+     "credit": "“Paint by Numbers”"
+    },
+    {
+     "a": "Numbers",
+     "pts": 100,
+     "credit": "“Paint by Numbers”"
+    }
+   ],
+   "decoys": [
+    "Pillowtalk",
+    "Fireproof",
+    "Story"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a European city where 1D played a concert",
+   "pool": "own",
+   "dict": "cities",
+   "why": "no 1D show there!! (or not in Europe)",
+   "nope": {
+    "Mullingar": "Niall's hometown, but no 1D show there :(",
+    "Holmes Chapel": "Harry's village, no show!!",
+    "Doncaster": "Louis's hometown, no 1D show!!",
+    "Bradford": "Zayn's hometown, no 1D show!!"
+   },
+   "answers": [
+    {
+     "a": "London",
+     "pts": 10,
+     "credit": "England · 2011–12, 2013, 2014, 2015 · 19 shows"
+    },
+    {
+     "a": "Dublin",
+     "pts": 25,
+     "credit": "Ireland · 2011–12, 2013, 2014, 2015 · 11 shows"
+    },
+    {
+     "a": "Manchester",
+     "pts": 25,
+     "credit": "England · 2011–12, 2013, 2014, 2015 · 11 shows"
+    },
+    {
+     "a": "Amsterdam",
+     "pts": 40,
+     "credit": "Netherlands · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Barcelona",
+     "pts": 40,
+     "credit": "Spain · 2014 · 1 show"
+    },
+    {
+     "a": "Belfast",
+     "pts": 40,
+     "credit": "Northern Ireland · 2011–12, 2013, 2015 · 9 shows"
+    },
+    {
+     "a": "Berlin",
+     "pts": 40,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Birmingham",
+     "pts": 40,
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Cardiff",
+     "pts": 40,
+     "credit": "Wales · 2011–12, 2013, 2015 · 6 shows"
+    },
+    {
+     "a": "Copenhagen",
+     "pts": 40,
+     "credit": "Denmark · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Edinburgh",
+     "pts": 40,
+     "credit": "Scotland · 2014 · 1 show"
+    },
+    {
+     "a": "Glasgow",
+     "pts": 40,
+     "credit": "Scotland · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Lisbon",
+     "pts": 40,
+     "credit": "Portugal · 2013 · 2 shows"
+    },
+    {
+     "a": "Liverpool",
+     "pts": 40,
+     "credit": "England · 2011–12, 2013 · 3 shows"
+    },
+    {
+     "a": "Madrid",
+     "pts": 40,
+     "credit": "Spain · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Milan",
+     "pts": 40,
+     "credit": "Italy · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Munich",
+     "pts": 40,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Paris",
+     "pts": 40,
+     "credit": "France · 2013 · 1 show"
+    },
+    {
+     "a": "Stockholm",
+     "pts": 40,
+     "credit": "Sweden · 2013, 2014 · 3 shows"
+    },
+    {
+     "a": "Blackpool",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Bournemouth",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Brighton",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Brussels",
+     "pts": 60,
+     "credit": "Belgium · 2015 · 1 show"
+    },
+    {
+     "a": "Newcastle",
+     "pts": 60,
+     "aka": [
+      "newcastle upon tyne"
+     ],
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Nottingham",
+     "pts": 60,
+     "credit": "England · 2011–12, 2013 · 3 shows"
+    },
+    {
+     "a": "Plymouth",
+     "pts": 60,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Sheffield",
+     "pts": 60,
+     "credit": "England · 2011–12, 2013, 2015 · 7 shows"
+    },
+    {
+     "a": "Antwerp",
+     "pts": 80,
+     "credit": "Belgium · 2013 · 1 show"
+    },
+    {
+     "a": "Bern",
+     "pts": 80,
+     "credit": "Switzerland · 2014 · 1 show"
+    },
+    {
+     "a": "Düsseldorf",
+     "pts": 80,
+     "aka": [
+      "duesseldorf"
+     ],
+     "credit": "Germany · 2014 · 1 show"
+    },
+    {
+     "a": "Gothenburg",
+     "pts": 80,
+     "credit": "Sweden · 2015 · 1 show"
+    },
+    {
+     "a": "Hamburg",
+     "pts": 80,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Helsinki",
+     "pts": 80,
+     "credit": "Finland · 2015 · 1 show"
+    },
+    {
+     "a": "Oslo",
+     "pts": 80,
+     "credit": "Norway · 2015 · 1 show"
+    },
+    {
+     "a": "Porto",
+     "pts": 80,
+     "credit": "Portugal · 2014 · 1 show"
+    },
+    {
+     "a": "Sunderland",
+     "pts": 80,
+     "credit": "England · 2014 · 1 show"
+    },
+    {
+     "a": "Turin",
+     "pts": 80,
+     "credit": "Italy · 2014 · 1 show"
+    },
+    {
+     "a": "Verona",
+     "pts": 80,
+     "credit": "Italy · 2013 · 1 show"
+    },
+    {
+     "a": "Vienna",
+     "pts": 80,
+     "credit": "Austria · 2015 · 1 show"
+    },
+    {
+     "a": "Wolverhampton",
+     "pts": 80,
+     "credit": "Liam's hometown!! · 2011 · 1 show"
+    },
+    {
+     "a": "Zürich",
+     "pts": 80,
+     "aka": [
+      "zuerich"
+     ],
+     "credit": "Switzerland · 2013 · 1 show"
+    },
+    {
+     "a": "Badalona",
+     "pts": 100,
+     "credit": "Spain · 2013 · 1 show"
+    },
+    {
+     "a": "Bærum",
+     "pts": 100,
+     "aka": [
+      "baerum"
+     ],
+     "credit": "Norway · 2013 · 1 show"
+    },
+    {
+     "a": "Herning",
+     "pts": 100,
+     "credit": "Denmark · 2013 · 1 show"
+    },
+    {
+     "a": "Horsens",
+     "pts": 100,
+     "credit": "Denmark · 2015 · 1 show"
+    },
+    {
+     "a": "Metz",
+     "pts": 100,
+     "credit": "France · 2013 · 1 show"
+    },
+    {
+     "a": "Oberhausen",
+     "pts": 100,
+     "credit": "Germany · 2013 · 1 show"
+    },
+    {
+     "a": "Saint-Denis",
+     "pts": 100,
+     "aka": [
+      "st denis"
+     ],
+     "credit": "France · 2014 · 2 shows"
+    },
+    {
+     "a": "Watford",
+     "pts": 100,
+     "credit": "England · 2011–12 · 1 show"
+    },
+    {
+     "a": "Westcliff-on-Sea",
+     "pts": 100,
+     "aka": [
+      "westcliff",
+      "southend"
+     ],
+     "credit": "England · 2011–12 · 1 show"
+    }
+   ],
+   "decoys": [
+    "Mullingar",
+    "Holmes Chapel",
+    "Doncaster",
+    "Bradford"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a famous Simon (first OR last name!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Simon we know!!",
+   "nope": {
+    "Simone Biles": "SimonE!! so close",
+    "Nina Simone": "SimonE!! so close",
+    "Simon": "first AND last name pls!!"
+   },
+   "answers": [
+    {
+     "a": "Simon Cowell",
+     "pts": 10,
+     "aka": [
+      "cowell"
+     ],
+     "credit": "he put 1D together!!"
+    },
+    {
+     "a": "Simon Pegg",
+     "pts": 25
+    },
+    {
+     "a": "Paul Simon",
+     "pts": 25,
+     "credit": "Simon & Garfunkel"
+    },
+    {
+     "a": "Carly Simon",
+     "pts": 40,
+     "credit": "\"You're So Vain\""
+    },
+    {
+     "a": "Simon Le Bon",
+     "pts": 40,
+     "credit": "Duran Duran"
+    },
+    {
+     "a": "Simon Helberg",
+     "pts": 40,
+     "credit": "The Big Bang Theory"
+    },
+    {
+     "a": "Simon Basset",
+     "pts": 40,
+     "aka": [
+      "the duke",
+      "simon bassett"
+     ],
+     "credit": "Bridgerton!!"
+    },
+    {
+     "a": "Simon Spier",
+     "pts": 40,
+     "credit": "Love, Simon"
+    },
+    {
+     "a": "Simon Says",
+     "pts": 40,
+     "aka": [
+      "simon says"
+     ],
+     "credit": "the game!! we'll allow it"
+    },
+    {
+     "a": "Simon Amstell",
+     "pts": 60
+    },
+    {
+     "a": "Simon Bird",
+     "pts": 60,
+     "credit": "The Inbetweeners"
+    },
+    {
+     "a": "Simon Baker",
+     "pts": 60,
+     "credit": "The Mentalist"
+    },
+    {
+     "a": "Simon Rex",
+     "pts": 60
+    },
+    {
+     "a": "Simon Fuller",
+     "pts": 60,
+     "credit": "Pop Idol (and the Spice Girls' manager!!)"
+    },
+    {
+     "a": "Simon Minter",
+     "pts": 60,
+     "aka": [
+      "miniminter"
+     ],
+     "credit": "the Sidemen"
+    },
+    {
+     "a": "Simon Mayo",
+     "pts": 60
+    },
+    {
+     "a": "Simon Sinek",
+     "pts": 60,
+     "credit": "\"start with why\""
+    },
+    {
+     "a": "Simon Webbe",
+     "pts": 60,
+     "credit": "Blue"
+    },
+    {
+     "a": "Simón Bolívar",
+     "pts": 60,
+     "aka": [
+      "simon bolivar"
+     ]
+    },
+    {
+     "a": "Simon Seville",
+     "pts": 60,
+     "credit": "Alvin and the Chipmunks (the smart one)"
+    },
+    {
+     "a": "Neil Simon",
+     "pts": 60,
+     "credit": "playwright"
+    },
+    {
+     "a": "Simon Schama",
+     "pts": 80
+    },
+    {
+     "a": "Simon Rattle",
+     "pts": 80
+    },
+    {
+     "a": "Simon Callow",
+     "pts": 80
+    },
+    {
+     "a": "Simon Reeve",
+     "pts": 80
+    },
+    {
+     "a": "Simon Armitage",
+     "pts": 80,
+     "credit": "Poet Laureate"
+    },
+    {
+     "a": "Simon Peter",
+     "pts": 80,
+     "aka": [
+      "saint peter"
+     ],
+     "credit": "the apostle"
+    },
+    {
+     "a": "Simon Gallup",
+     "pts": 80,
+     "credit": "The Cure"
+    },
+    {
+     "a": "Simon Harris",
+     "pts": 80,
+     "credit": "Ireland's Taoiseach!!"
+    },
+    {
+     "a": "Simon Gregson",
+     "pts": 80,
+     "credit": "Coronation Street"
+    },
+    {
+     "a": "Simon Lewis",
+     "pts": 80,
+     "credit": "Shadowhunters"
+    },
+    {
+     "a": "Simon Brodkin",
+     "pts": 80,
+     "credit": "the prankster"
+    },
+    {
+     "a": "Simon Templar",
+     "pts": 100,
+     "credit": "The Saint"
+    },
+    {
+     "a": "Simon Belmont",
+     "pts": 100,
+     "credit": "Castlevania"
+    },
+    {
+     "a": "Simon Snow",
+     "pts": 100,
+     "credit": "Carry On"
+    },
+    {
+     "a": "Simon Coveney",
+     "pts": 100
+    },
+    {
+     "a": "Simon Kinberg",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Simone Biles",
+    "Nina Simone",
+    "Simon"
+   ]
+  }
+ ]
+}

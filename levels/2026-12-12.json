@@ -1,0 +1,1203 @@
+{
+ "quiz": 4,
+ "date": "2026-12-12",
+ "questions": [
+  {
+   "host": "zayn",
+   "prompt": "name a song from Take Me Home",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "Little Things",
+     "pts": 10
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 25
+    },
+    {
+     "a": "Kiss You",
+     "pts": 25
+    },
+    {
+     "a": "C'mon, C'mon",
+     "pts": 40
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 40
+    },
+    {
+     "a": "Rock Me",
+     "pts": 40
+    },
+    {
+     "a": "Over Again",
+     "pts": 40
+    },
+    {
+     "a": "Back for You",
+     "pts": 40
+    },
+    {
+     "a": "They Don't Know About Us",
+     "pts": 40
+    },
+    {
+     "a": "Summer Love",
+     "pts": 40
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60
+    },
+    {
+     "a": "Change My Mind",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 80
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Still the One",
+     "pts": 80
+    },
+    {
+     "a": "Truly Madly Deeply",
+     "pts": 100
+    },
+    {
+     "a": "Magic",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a word that rhymes with \"Direction\"",
+   "pool": "own",
+   "why": "hmm... that doesn't rhyme with Direction!!",
+   "nope": {
+    "Direction": "nice try!! that's the word itself",
+    "One Direction": "lol nope, that's the band",
+    "Erection": "keep it PG!!",
+    "Fiction": "so close!! but -iction ≠ -ection",
+    "Friction": "so close!! but -iction ≠ -ection",
+    "Action": "needs to end in -ection!!",
+    "Mission": "needs to end in -ection!!",
+    "Session": "close!! but -ession ≠ -ection"
+   },
+   "answers": [
+    {
+     "a": "Perfection",
+     "pts": 10,
+     "credit": "1D Perfection™"
+    },
+    {
+     "a": "Connection",
+     "pts": 25
+    },
+    {
+     "a": "Protection",
+     "pts": 25
+    },
+    {
+     "a": "Collection",
+     "pts": 25
+    },
+    {
+     "a": "Election",
+     "pts": 25
+    },
+    {
+     "a": "Selection",
+     "pts": 25
+    },
+    {
+     "a": "Reflection",
+     "pts": 25
+    },
+    {
+     "a": "Affection",
+     "pts": 25
+    },
+    {
+     "a": "Infection",
+     "pts": 40
+    },
+    {
+     "a": "Section",
+     "pts": 40
+    },
+    {
+     "a": "Correction",
+     "pts": 40
+    },
+    {
+     "a": "Detection",
+     "pts": 40
+    },
+    {
+     "a": "Inspection",
+     "pts": 40
+    },
+    {
+     "a": "Injection",
+     "pts": 40
+    },
+    {
+     "a": "Rejection",
+     "pts": 40
+    },
+    {
+     "a": "Projection",
+     "pts": 40
+    },
+    {
+     "a": "Objection",
+     "pts": 40
+    },
+    {
+     "a": "Intersection",
+     "pts": 60
+    },
+    {
+     "a": "Dissection",
+     "pts": 60
+    },
+    {
+     "a": "Imperfection",
+     "pts": 60
+    },
+    {
+     "a": "Resurrection",
+     "pts": 60
+    },
+    {
+     "a": "Misdirection",
+     "pts": 60,
+     "credit": "lol, the opposite of 1D"
+    },
+    {
+     "a": "Redirection",
+     "pts": 60
+    },
+    {
+     "a": "Disconnection",
+     "pts": 60
+    },
+    {
+     "a": "Confection",
+     "pts": 60
+    },
+    {
+     "a": "Complexion",
+     "pts": 60,
+     "credit": "a perfect rhyme, actually!!"
+    },
+    {
+     "a": "Introspection",
+     "pts": 80
+    },
+    {
+     "a": "Insurrection",
+     "pts": 80
+    },
+    {
+     "a": "Recollection",
+     "pts": 80
+    },
+    {
+     "a": "Interjection",
+     "pts": 80
+    },
+    {
+     "a": "Deflection",
+     "pts": 80
+    },
+    {
+     "a": "Defection",
+     "pts": 80
+    },
+    {
+     "a": "Inflection",
+     "pts": 80
+    },
+    {
+     "a": "Cross-section",
+     "pts": 80,
+     "aka": [
+      "cross section"
+     ]
+    },
+    {
+     "a": "Midsection",
+     "pts": 80,
+     "aka": [
+      "mid section"
+     ]
+    },
+    {
+     "a": "Subsection",
+     "pts": 80,
+     "aka": [
+      "sub section"
+     ]
+    },
+    {
+     "a": "Reconnection",
+     "pts": 80
+    },
+    {
+     "a": "Re-election",
+     "pts": 80,
+     "aka": [
+      "reelection"
+     ]
+    },
+    {
+     "a": "Predilection",
+     "pts": 100
+    },
+    {
+     "a": "Genuflection",
+     "pts": 100
+    },
+    {
+     "a": "Vivisection",
+     "pts": 100
+    },
+    {
+     "a": "Circumspection",
+     "pts": 100
+    },
+    {
+     "a": "Disaffection",
+     "pts": 100
+    },
+    {
+     "a": "Bisection",
+     "pts": 100
+    },
+    {
+     "a": "Trisection",
+     "pts": 100
+    },
+    {
+     "a": "Interconnection",
+     "pts": 100
+    },
+    {
+     "a": "Preselection",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Direction",
+    "One Direction",
+    "Erection",
+    "Fiction",
+    "Friction",
+    "Action",
+    "Mission",
+    "Session"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a boy band (not 1D!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a boy band!!",
+   "nope": {
+    "One Direction": "lol we said NOT 1D!!",
+    "1D": "lol we said NOT 1D!!",
+    "Little Mix": "that's a GIRL group!!",
+    "Spice Girls": "that's a GIRL group!!",
+    "Fifth Harmony": "that's a GIRL group!!",
+    "Coldplay": "that's a band band, not a boy band!!"
+   },
+   "answers": [
+    {
+     "a": "Backstreet Boys",
+     "pts": 10,
+     "aka": [
+      "bsb",
+      "the backstreet boys"
+     ]
+    },
+    {
+     "a": "NSYNC",
+     "pts": 25,
+     "aka": [
+      "n sync",
+      "*nsync",
+      "nsync"
+     ]
+    },
+    {
+     "a": "Jonas Brothers",
+     "pts": 25,
+     "aka": [
+      "jonas bros",
+      "the jonas brothers"
+     ]
+    },
+    {
+     "a": "BTS",
+     "pts": 25,
+     "aka": [
+      "bangtan boys",
+      "bangtan sonyeondan"
+     ]
+    },
+    {
+     "a": "The Wanted",
+     "pts": 40
+    },
+    {
+     "a": "Westlife",
+     "pts": 40
+    },
+    {
+     "a": "Take That",
+     "pts": 40
+    },
+    {
+     "a": "5 Seconds of Summer",
+     "pts": 40,
+     "aka": [
+      "5sos",
+      "five seconds of summer"
+     ],
+     "credit": "they'd say \"band\", but ok!!"
+    },
+    {
+     "a": "Big Time Rush",
+     "pts": 40,
+     "aka": [
+      "btr"
+     ]
+    },
+    {
+     "a": "New Kids on the Block",
+     "pts": 40,
+     "aka": [
+      "nkotb"
+     ]
+    },
+    {
+     "a": "Boyz II Men",
+     "pts": 40,
+     "aka": [
+      "boys 2 men",
+      "boyz 2 men"
+     ]
+    },
+    {
+     "a": "The Beatles",
+     "pts": 40,
+     "aka": [
+      "beatles"
+     ],
+     "credit": "the OG boy band, if u squint"
+    },
+    {
+     "a": "Boyzone",
+     "pts": 60
+    },
+    {
+     "a": "JLS",
+     "pts": 60,
+     "credit": "X Factor 2008 runners-up"
+    },
+    {
+     "a": "McFly",
+     "pts": 60
+    },
+    {
+     "a": "Busted",
+     "pts": 60
+    },
+    {
+     "a": "New Edition",
+     "pts": 60
+    },
+    {
+     "a": "Hanson",
+     "pts": 60
+    },
+    {
+     "a": "98 Degrees",
+     "pts": 60,
+     "aka": [
+      "98°",
+      "ninety eight degrees"
+     ]
+    },
+    {
+     "a": "O-Town",
+     "pts": 60,
+     "aka": [
+      "o town",
+      "otown"
+     ]
+    },
+    {
+     "a": "Menudo",
+     "pts": 60
+    },
+    {
+     "a": "The Jackson 5",
+     "pts": 60,
+     "aka": [
+      "jackson 5",
+      "jackson five",
+      "the jackson five"
+     ]
+    },
+    {
+     "a": "Why Don't We",
+     "pts": 60
+    },
+    {
+     "a": "CNCO",
+     "pts": 60
+    },
+    {
+     "a": "The Vamps",
+     "pts": 60
+    },
+    {
+     "a": "Blue",
+     "pts": 60
+    },
+    {
+     "a": "EXO",
+     "pts": 60
+    },
+    {
+     "a": "Seventeen",
+     "pts": 60
+    },
+    {
+     "a": "Stray Kids",
+     "pts": 60
+    },
+    {
+     "a": "Big Bang",
+     "pts": 60,
+     "aka": [
+      "bigbang"
+     ]
+    },
+    {
+     "a": "Super Junior",
+     "pts": 60
+    },
+    {
+     "a": "The Monkees",
+     "pts": 60
+    },
+    {
+     "a": "Jedward",
+     "pts": 60,
+     "credit": "a duo, but they count!!"
+    },
+    {
+     "a": "NCT",
+     "pts": 80
+    },
+    {
+     "a": "SHINee",
+     "pts": 80
+    },
+    {
+     "a": "Got7",
+     "pts": 80
+    },
+    {
+     "a": "Monsta X",
+     "pts": 80
+    },
+    {
+     "a": "Tomorrow X Together",
+     "pts": 80,
+     "aka": [
+      "txt"
+     ]
+    },
+    {
+     "a": "Enhypen",
+     "pts": 80
+    },
+    {
+     "a": "Union J",
+     "pts": 80,
+     "credit": "X Factor 2012"
+    },
+    {
+     "a": "5ive",
+     "pts": 80,
+     "aka": [
+      "five"
+     ]
+    },
+    {
+     "a": "East 17",
+     "pts": 80
+    },
+    {
+     "a": "A1",
+     "pts": 80
+    },
+    {
+     "a": "Bay City Rollers",
+     "pts": 80
+    },
+    {
+     "a": "The Osmonds",
+     "pts": 80,
+     "aka": [
+      "osmonds"
+     ]
+    },
+    {
+     "a": "LFO",
+     "pts": 80
+    },
+    {
+     "a": "B2K",
+     "pts": 80
+    },
+    {
+     "a": "Mindless Behavior",
+     "pts": 80
+    },
+    {
+     "a": "Il Divo",
+     "pts": 80,
+     "credit": "a Simon Cowell group!!"
+    },
+    {
+     "a": "PrettyMuch",
+     "pts": 80,
+     "credit": "Simon Cowell put them together"
+    },
+    {
+     "a": "Another Level",
+     "pts": 100
+    },
+    {
+     "a": "Dream Street",
+     "pts": 100
+    },
+    {
+     "a": "Rak-Su",
+     "pts": 100,
+     "credit": "won The X Factor 2017!!"
+    },
+    {
+     "a": "Stereo Kicks",
+     "pts": 100,
+     "credit": "X Factor 2014"
+    },
+    {
+     "a": "In Real Life",
+     "pts": 100,
+     "credit": "the ABC boy band show, 2017"
+    },
+    {
+     "a": "Wanna One",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "One Direction",
+    "1D",
+    "Little Mix",
+    "Spice Girls",
+    "Fifth Harmony",
+    "Coldplay"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name an actor in a movie with Harry",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in a Harry movie!!",
+   "nope": {
+    "Timothée Chalamet": "not yet!! (imagine tho)",
+    "Zendaya": "nope!! u might be thinking of Spider-Man",
+    "Harry Styles": "lol he's IN the movie",
+    "Tom Holland": "nope!! wrong British heartthrob"
+   },
+   "answers": [
+    {
+     "a": "Florence Pugh",
+     "pts": 10,
+     "credit": "Don't Worry Darling (2022)"
+    },
+    {
+     "a": "Olivia Wilde",
+     "pts": 25,
+     "credit": "Don't Worry Darling (she directed it too!)"
+    },
+    {
+     "a": "Chris Pine",
+     "pts": 25,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Angelina Jolie",
+     "pts": 25,
+     "credit": "Eternals (2021)"
+    },
+    {
+     "a": "Emma Corrin",
+     "pts": 40,
+     "credit": "My Policeman (2022)"
+    },
+    {
+     "a": "Tom Hardy",
+     "pts": 40,
+     "credit": "Dunkirk (2017)"
+    },
+    {
+     "a": "Cillian Murphy",
+     "pts": 40,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Kenneth Branagh",
+     "pts": 40,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Barry Keoghan",
+     "pts": 40,
+     "credit": "Dunkirk AND Eternals!!"
+    },
+    {
+     "a": "Salma Hayek",
+     "pts": 40,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Kit Harington",
+     "pts": 40,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Richard Madden",
+     "pts": 40,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Gemma Chan",
+     "pts": 40,
+     "credit": "Eternals AND Don't Worry Darling!!"
+    },
+    {
+     "a": "Kumail Nanjiani",
+     "pts": 40,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Mark Rylance",
+     "pts": 60,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Fionn Whitehead",
+     "pts": 60,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Brian Tyree Henry",
+     "pts": 60,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Don Lee",
+     "pts": 60,
+     "aka": [
+      "ma dong-seok",
+      "ma dong seok"
+     ],
+     "credit": "Eternals"
+    },
+    {
+     "a": "Bill Skarsgård",
+     "pts": 60,
+     "credit": "Eternals (voice)"
+    },
+    {
+     "a": "Mahershala Ali",
+     "pts": 60,
+     "credit": "Eternals (voice, as Blade)"
+    },
+    {
+     "a": "Nick Kroll",
+     "pts": 60,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Rupert Everett",
+     "pts": 60,
+     "credit": "My Policeman"
+    },
+    {
+     "a": "Michael Caine",
+     "pts": 80,
+     "credit": "Dunkirk (a voice cameo!)"
+    },
+    {
+     "a": "Jack Lowden",
+     "pts": 80,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Aneurin Barnard",
+     "pts": 80,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Tom Glynn-Carney",
+     "pts": 80,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "James D'Arcy",
+     "pts": 80,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Lauren Ridloff",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Lia McHugh",
+     "pts": 80,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Patton Oswalt",
+     "pts": 80,
+     "credit": "Eternals (voice of Pip)"
+    },
+    {
+     "a": "KiKi Layne",
+     "pts": 80,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Sydney Chandler",
+     "pts": 80,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Timothy Simons",
+     "pts": 80,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Dita Von Teese",
+     "pts": 80,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Linus Roache",
+     "pts": 80,
+     "credit": "My Policeman"
+    },
+    {
+     "a": "Gina McKee",
+     "pts": 80,
+     "credit": "My Policeman"
+    },
+    {
+     "a": "David Dawson",
+     "pts": 80,
+     "credit": "My Policeman"
+    },
+    {
+     "a": "Kate Berlant",
+     "pts": 100,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Douglas Smith",
+     "pts": 100,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Ari'el Stachel",
+     "pts": 100,
+     "credit": "Don't Worry Darling"
+    },
+    {
+     "a": "Freya Mavor",
+     "pts": 100,
+     "credit": "My Policeman"
+    },
+    {
+     "a": "Elliott Tittensor",
+     "pts": 100,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Will Attenborough",
+     "pts": 100,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Harry Collett",
+     "pts": 100,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Luke Thompson",
+     "pts": 100,
+     "credit": "Dunkirk"
+    },
+    {
+     "a": "Harish Patel",
+     "pts": 100,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Haaz Sleiman",
+     "pts": 100,
+     "credit": "Eternals"
+    },
+    {
+     "a": "Zain Al Rafeea",
+     "pts": 100,
+     "credit": "Eternals"
+    }
+   ],
+   "decoys": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Harry Styles",
+    "Tom Holland"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a Niall Horan solo song",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's {artist}, not Niall!!",
+   "answers": [
+    {
+     "a": "Slow Hands",
+     "pts": 10,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "This Town",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2016)"
+    },
+    {
+     "a": "Too Much to Ask",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Heaven",
+     "pts": 25,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "On the Loose",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Seeing Blind",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017) · with Maren Morris"
+    },
+    {
+     "a": "Flicker",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Black and White",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Nice to Meet Ya",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2019)"
+    },
+    {
+     "a": "Put a Little Love on Me",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2019)"
+    },
+    {
+     "a": "Paper Houses",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Since We're Alone",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Fire Away",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "You and Me",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Heartbreak Weather",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Dear Patience",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "No Judgement",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "If You Leave Me",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Meltdown",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Never Grow Up",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "The Show",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "You Could Start a Cult",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Dinner Party",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Little More Time",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "End of an Era",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Our Song",
+     "pts": 60,
+     "credit": "Niall Horan · single (2021) · with Anne-Marie"
+    },
+    {
+     "a": "On My Own",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Mirrors",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "The Tide",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)"
+    },
+    {
+     "a": "Bend the Rules",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Small Talk",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Arms of a Stranger",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Everywhere",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Cross Your Mind",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "New Angel",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "San Francisco",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Still",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Save My Life",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "On a Night Like Tonight",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Science",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Must Be Love",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)"
+    },
+    {
+     "a": "Tastes So Good",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Monochromatic",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "She Gets It from Her Mother",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Better Man",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Flowers",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Boys Are Fun",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Fighting over Nothing",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Pretty",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Die If I Don't",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Finally Free",
+     "pts": 80,
+     "credit": "Niall Horan · single (2018)"
+    },
+    {
+     "a": "What a Time",
+     "pts": 80,
+     "credit": "Niall Horan · single (2019) · with Julia Michaels (her song!)"
+    },
+    {
+     "a": "Moral of the Story",
+     "pts": 80,
+     "credit": "Niall Horan · single (2020) · with Ashe (her song!)"
+    },
+    {
+     "a": "Dress",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Nothing",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)"
+    },
+    {
+     "a": "Mia",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    },
+    {
+     "a": "Loneliest Girl in the World",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)"
+    }
+   ]
+  }
+ ]
+}

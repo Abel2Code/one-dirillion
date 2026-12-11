@@ -1,0 +1,1403 @@
+{
+ "quiz": 6,
+ "date": "2026-12-14",
+ "questions": [
+  {
+   "host": "harry",
+   "prompt": "name a 1D song that starts with a letter in H·A·R·R·Y",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in HARRY!!",
+   "answers": [
+    {
+     "a": "History",
+     "pts": 10
+    },
+    {
+     "a": "You & I",
+     "pts": 25
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 40
+    },
+    {
+     "a": "Rock Me",
+     "pts": 40
+    },
+    {
+     "a": "Happily",
+     "pts": 40
+    },
+    {
+     "a": "Hey Angel",
+     "pts": 40
+    },
+    {
+     "a": "Right Now",
+     "pts": 60
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "Home",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a Zayn solo song",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's {artist}, not Zayn!!",
+   "answers": [
+    {
+     "a": "Pillowtalk",
+     "pts": 10,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Dusk Till Dawn",
+     "pts": 25,
+     "credit": "Zayn · Icarus Falls (2017) · with Sia"
+    },
+    {
+     "a": "I Don't Wanna Live Forever",
+     "pts": 25,
+     "credit": "Zayn · single (2016) · with Taylor Swift ~ i dont want to live forever; idwlf"
+    },
+    {
+     "a": "It's You",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Befour",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Wrong",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016) · with Kehlani"
+    },
+    {
+     "a": "Like I Would",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Let Me",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Still Got Time",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2017) · with PartyNextDoor"
+    },
+    {
+     "a": "A Whole New World",
+     "pts": 40,
+     "credit": "Zayn · single (2019) · with Zhavia Ward"
+    },
+    {
+     "a": "She",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Drunk",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Rear View",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Fool for You",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Borderz",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Truth",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Lucozade",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "TiO",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Sour Diesel",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Entertainer",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "No Candle No Light",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Nicki Minaj"
+    },
+    {
+     "a": "Too Much",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Timbaland"
+    },
+    {
+     "a": "Better",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2020)"
+    },
+    {
+     "a": "Vibez",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "What I Am",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Alienated",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Stardust",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Sideways",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Die for Me",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Eyes Closed",
+     "pts": 60,
+     "credit": "Zayn · single (2025) · with Jisoo"
+    },
+    {
+     "a": "Blue",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Bright",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "She Don't Love Me",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Natural",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Back to Life",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Common",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Imprint",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Stand Still",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Tonight",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Flight of the Stars",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "If I Got You",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Talk to Me",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "There You Are",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "I Don't Mind",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Good Guy",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "You Wish You Knew",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Satisfaction",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Scripted",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "All That",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Good Years",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Fresh Air",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Rainberry",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Insomnia",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Fingers",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Calamity",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Outside",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "When Love's Around",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Syd"
+    },
+    {
+     "a": "Connexion",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Sweat",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Unfuckwitable",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Windowsill",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Devlin"
+    },
+    {
+     "a": "Tightrope",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "River Road",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)"
+    },
+    {
+     "a": "Dreamin",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Grateful",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "My Woman",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "How It Feels",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Gates of Hell",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Birds on a Cloud",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Concrete Kisses",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "False Starts",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "The Time",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Something in the Water",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Shoot at Will",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Fuchsia Sea",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)"
+    },
+    {
+     "a": "Nusrat",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Betting Folk",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Used to the Blues",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "5th Element",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Prayers",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Side Effects",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Met Tonight",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Fatal",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Take Turns",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Blooming",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Like I Have You",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Loving the Way I Do",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Breathe",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)"
+    },
+    {
+     "a": "Cruel",
+     "pts": 80,
+     "credit": "Zayn · single (2016) · with Snakehips (their song!)"
+    },
+    {
+     "a": "Rumors",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with Sabrina Claudio (her song!)"
+    },
+    {
+     "a": "Flames",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with R3hab and Jungleboi"
+    },
+    {
+     "a": "To Begin Again",
+     "pts": 80,
+     "credit": "Zayn · single (2021) · with Ingrid Michaelson"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "Zayn · single (2022) · with Jimi Hendrix"
+    },
+    {
+     "a": "Love Like This",
+     "pts": 80,
+     "credit": "Zayn · single (2023)"
+    },
+    {
+     "a": "Do Something Good",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Golden",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016)"
+    },
+    {
+     "a": "Icarus Interlude",
+     "pts": 100,
+     "credit": "Zayn · Icarus Falls (2018)"
+    },
+    {
+     "a": "Freedun",
+     "pts": 100,
+     "credit": "Zayn · single (2016) · with M.I.A. (her song!)"
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a big event or TV special 1D performed at (not a talk show!)",
+   "pool": "own",
+   "why": "hmm... no 1D performance there that we know of!!",
+   "nope": {
+    "Victoria's Secret Fashion Show": "nope!! that was Harry, solo, in 2017",
+    "Grammys": "1D never got a Grammy nod :(",
+    "Grammy Awards": "1D never got a Grammy nod :(",
+    "Super Bowl": "no Super Bowl for 1D :(",
+    "Ellen": "talk shows get their own day!!",
+    "The Ellen DeGeneres Show": "talk shows get their own day!!",
+    "Jimmy Fallon": "talk shows get their own day!!",
+    "The Tonight Show": "talk shows get their own day!!",
+    "Good Morning America": "talk shows get their own day!!",
+    "Today": "talk shows get their own day!!",
+    "The Today Show": "talk shows get their own day!!",
+    "Carpool Karaoke": "talk shows get their own day!!",
+    "James Corden": "talk shows get their own day!!",
+    "Wembley": "that's a tour stop!! we mean events & TV specials",
+    "Eurovision": "no Eurovision for 1D!!"
+   },
+   "answers": [
+    {
+     "a": "The X Factor",
+     "pts": 10,
+     "aka": [
+      "x factor",
+      "xfactor",
+      "the x factor uk",
+      "x factor uk",
+      "the x factor usa",
+      "x factor usa"
+     ],
+     "credit": "2010 contestants, then back every year 2011–2015"
+    },
+    {
+     "a": "London 2012 Olympics",
+     "pts": 25,
+     "aka": [
+      "olympics",
+      "the olympics",
+      "london olympics",
+      "2012 olympics",
+      "olympic closing ceremony",
+      "closing ceremony",
+      "2012 olympics closing ceremony"
+     ],
+     "credit": "the closing ceremony, on the back of a lorry!!"
+    },
+    {
+     "a": "Saturday Night Live",
+     "pts": 25,
+     "aka": [
+      "snl"
+     ],
+     "credit": "2012, 2013 and 2014"
+    },
+    {
+     "a": "American Music Awards",
+     "pts": 25,
+     "aka": [
+      "amas",
+      "ama",
+      "the amas"
+     ],
+     "credit": "2013, 2014, 2015"
+    },
+    {
+     "a": "Brit Awards",
+     "pts": 25,
+     "aka": [
+      "brits",
+      "the brits",
+      "brit award",
+      "brit awards 2013"
+     ],
+     "credit": "2013, One Way or Another"
+    },
+    {
+     "a": "MTV Video Music Awards",
+     "pts": 40,
+     "aka": [
+      "vmas",
+      "the vmas",
+      "vma",
+      "mtv vmas"
+     ],
+     "credit": "2012, One Thing"
+    },
+    {
+     "a": "Children in Need",
+     "pts": 40,
+     "aka": [
+      "bbc children in need"
+     ],
+     "credit": "2011–2014"
+    },
+    {
+     "a": "Teen Choice Awards",
+     "pts": 40,
+     "aka": [
+      "teen choice",
+      "tcas",
+      "tca"
+     ],
+     "credit": "2013, Best Song Ever"
+    },
+    {
+     "a": "Kids' Choice Awards",
+     "pts": 40,
+     "aka": [
+      "nickelodeon kids choice awards",
+      "kids choice awards",
+      "kcas",
+      "kca"
+     ],
+     "credit": "2012"
+    },
+    {
+     "a": "Royal Variety Performance",
+     "pts": 40,
+     "aka": [
+      "royal variety",
+      "the royal variety"
+     ],
+     "credit": "2012 (for the Queen!) and 2014"
+    },
+    {
+     "a": "Jingle Ball",
+     "pts": 40,
+     "aka": [
+      "z100 jingle ball",
+      "iheartradio jingle ball",
+      "kiis fm jingle ball"
+     ],
+     "credit": "Madison Square Garden 2012, and 2015"
+    },
+    {
+     "a": "Jingle Bell Ball",
+     "pts": 60,
+     "aka": [
+      "capital jingle bell ball",
+      "capital fm jingle bell ball",
+      "capital jbb"
+     ],
+     "credit": "London, 2011 and 2012"
+    },
+    {
+     "a": "Summertime Ball",
+     "pts": 60,
+     "aka": [
+      "capital summertime ball"
+     ],
+     "credit": "Wembley, 2015 (their first London show as four)"
+    },
+    {
+     "a": "iHeartRadio Music Festival",
+     "pts": 60,
+     "aka": [
+      "iheart music festival",
+      "iheartradio festival"
+     ],
+     "credit": "Las Vegas, 2014"
+    },
+    {
+     "a": "iTunes Festival",
+     "pts": 60,
+     "aka": [
+      "itunes festival 2012"
+     ],
+     "credit": "the Roundhouse, 2012"
+    },
+    {
+     "a": "Teen Awards",
+     "pts": 60,
+     "aka": [
+      "bbc radio 1 teen awards",
+      "radio 1 teen awards"
+     ],
+     "credit": "2011 and 2012"
+    },
+    {
+     "a": "New Year's Rockin' Eve",
+     "pts": 60,
+     "aka": [
+      "new years rockin eve",
+      "dick clarks new years rockin eve",
+      "rockin eve",
+      "new years eve"
+     ],
+     "credit": "2014 and 2015 (their last TV show as a group)"
+    },
+    {
+     "a": "1D Day",
+     "pts": 60,
+     "aka": [
+      "1d day"
+     ],
+     "credit": "a 7-hour YouTube livestream, 2013"
+    },
+    {
+     "a": "Comic Relief",
+     "pts": 60,
+     "aka": [
+      "red nose day"
+     ],
+     "credit": "their 2013 charity single, One Way or Another"
+    },
+    {
+     "a": "BBC Music Awards",
+     "pts": 80,
+     "credit": "2014 and 2015"
+    },
+    {
+     "a": "One Direction: The TV Special",
+     "pts": 80,
+     "aka": [
+      "the tv special",
+      "one direction tv special",
+      "nbc special"
+     ],
+     "credit": "NBC, 2014"
+    },
+    {
+     "a": "ARIA Music Awards",
+     "pts": 80,
+     "aka": [
+      "arias",
+      "aria awards"
+     ],
+     "credit": "Sydney, 2014"
+    },
+    {
+     "a": "Logie Awards",
+     "pts": 100,
+     "aka": [
+      "logies",
+      "the logies"
+     ],
+     "credit": "Melbourne, 2012"
+    },
+    {
+     "a": "The London Session",
+     "pts": 100,
+     "aka": [
+      "london session",
+      "apple music london session"
+     ],
+     "credit": "Apple Music, 2015"
+    }
+   ],
+   "decoys": [
+    "Victoria's Secret Fashion Show",
+    "Grammys",
+    "Grammy Awards",
+    "Super Bowl",
+    "Ellen",
+    "The Ellen DeGeneres Show",
+    "Jimmy Fallon",
+    "The Tonight Show",
+    "Good Morning America",
+    "Today",
+    "The Today Show",
+    "Carpool Karaoke",
+    "James Corden",
+    "Wembley",
+    "Eurovision"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a girl group",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a girl group!!",
+   "nope": {
+    "Jonas Brothers": "that's a BOY band!!",
+    "Backstreet Boys": "that's a BOY band!!",
+    "The Wanted": "that's a BOY band!!",
+    "JLS": "that's a BOY band!!",
+    "One Direction": "lol. no."
+   },
+   "answers": [
+    {
+     "a": "Little Mix",
+     "pts": 10,
+     "credit": "X Factor 2011 winners!!"
+    },
+    {
+     "a": "Spice Girls",
+     "pts": 25,
+     "aka": [
+      "the spice girls"
+     ]
+    },
+    {
+     "a": "Destiny's Child",
+     "pts": 25,
+     "aka": [
+      "destinys child"
+     ]
+    },
+    {
+     "a": "Fifth Harmony",
+     "pts": 25,
+     "aka": [
+      "5h",
+      "fifth harmony"
+     ],
+     "credit": "formed on X Factor USA, 2012"
+    },
+    {
+     "a": "Blackpink",
+     "pts": 25,
+     "aka": [
+      "black pink"
+     ]
+    },
+    {
+     "a": "Pussycat Dolls",
+     "pts": 40,
+     "aka": [
+      "the pussycat dolls",
+      "pcd"
+     ]
+    },
+    {
+     "a": "Girls Aloud",
+     "pts": 40,
+     "credit": "formed on Popstars: The Rivals, 2002"
+    },
+    {
+     "a": "Sugababes",
+     "pts": 40
+    },
+    {
+     "a": "TLC",
+     "pts": 40
+    },
+    {
+     "a": "All Saints",
+     "pts": 40
+    },
+    {
+     "a": "The Saturdays",
+     "pts": 40
+    },
+    {
+     "a": "Atomic Kitten",
+     "pts": 40
+    },
+    {
+     "a": "The Supremes",
+     "pts": 40,
+     "aka": [
+      "supremes"
+     ]
+    },
+    {
+     "a": "Twice",
+     "pts": 40
+    },
+    {
+     "a": "Salt-N-Pepa",
+     "pts": 60,
+     "aka": [
+      "salt n pepa"
+     ]
+    },
+    {
+     "a": "En Vogue",
+     "pts": 60
+    },
+    {
+     "a": "Bananarama",
+     "pts": 60
+    },
+    {
+     "a": "The Ronettes",
+     "pts": 60,
+     "aka": [
+      "ronettes"
+     ]
+    },
+    {
+     "a": "Haim",
+     "pts": 60
+    },
+    {
+     "a": "The Chicks",
+     "pts": 60,
+     "aka": [
+      "dixie chicks",
+      "the dixie chicks"
+     ]
+    },
+    {
+     "a": "The Bangles",
+     "pts": 60,
+     "aka": [
+      "bangles"
+     ]
+    },
+    {
+     "a": "The Go-Go's",
+     "pts": 60,
+     "aka": [
+      "go gos",
+      "the go gos"
+     ]
+    },
+    {
+     "a": "Red Velvet",
+     "pts": 60
+    },
+    {
+     "a": "Girls' Generation",
+     "pts": 60,
+     "aka": [
+      "snsd",
+      "girls generation"
+     ]
+    },
+    {
+     "a": "Aespa",
+     "pts": 60
+    },
+    {
+     "a": "NewJeans",
+     "pts": 60,
+     "aka": [
+      "new jeans"
+     ]
+    },
+    {
+     "a": "2NE1",
+     "pts": 60
+    },
+    {
+     "a": "Katseye",
+     "pts": 60
+    },
+    {
+     "a": "B*Witched",
+     "pts": 60,
+     "aka": [
+      "bwitched",
+      "b witched"
+     ]
+    },
+    {
+     "a": "The Cheetah Girls",
+     "pts": 60,
+     "aka": [
+      "cheetah girls"
+     ]
+    },
+    {
+     "a": "The Shirelles",
+     "pts": 80,
+     "aka": [
+      "shirelles"
+     ]
+    },
+    {
+     "a": "Wilson Phillips",
+     "pts": 80
+    },
+    {
+     "a": "SWV",
+     "pts": 80
+    },
+    {
+     "a": "Xscape",
+     "pts": 80
+    },
+    {
+     "a": "Mis-Teeq",
+     "pts": 80,
+     "aka": [
+      "misteeq"
+     ]
+    },
+    {
+     "a": "Itzy",
+     "pts": 80
+    },
+    {
+     "a": "Le Sserafim",
+     "pts": 80
+    },
+    {
+     "a": "(G)I-dle",
+     "pts": 80,
+     "aka": [
+      "gidle",
+      "g idle"
+     ]
+    },
+    {
+     "a": "Mamamoo",
+     "pts": 80
+    },
+    {
+     "a": "Wonder Girls",
+     "pts": 80
+    },
+    {
+     "a": "Eternal",
+     "pts": 80
+    },
+    {
+     "a": "Danity Kane",
+     "pts": 80
+    },
+    {
+     "a": "Stooshe",
+     "pts": 100
+    },
+    {
+     "a": "Neon Jungle",
+     "pts": 100
+    },
+    {
+     "a": "M.O",
+     "pts": 100
+    },
+    {
+     "a": "Four of Diamonds",
+     "pts": 100
+    },
+    {
+     "a": "Belle Amie",
+     "pts": 100,
+     "credit": "the X Factor 2010 girl group, same year as 1D!!"
+    },
+    {
+     "a": "Shampoo",
+     "pts": 100
+    },
+    {
+     "a": "Cleopatra",
+     "pts": 100
+    },
+    {
+     "a": "3LW",
+     "pts": 100
+    },
+    {
+     "a": "The Pipettes",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Jonas Brothers",
+    "Backstreet Boys",
+    "The Wanted",
+    "JLS",
+    "One Direction"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a Victoria's Secret model",
+   "pool": "own",
+   "dict": "people",
+   "why": "never walked for VS that we know of!!",
+   "nope": {
+    "Kylie Jenner": "that's KENDALL's sister!! (Kylie never walked)",
+    "Harry Styles": "he SANG at the 2017 show!! (but not a model)",
+    "Taylor Swift": "she sang at it (2013)!! not a model"
+   },
+   "answers": [
+    {
+     "a": "Gigi Hadid",
+     "pts": 10,
+     "aka": [
+      "gigi"
+     ],
+     "credit": "dated Zayn!!"
+    },
+    {
+     "a": "Tyra Banks",
+     "pts": 25,
+     "aka": [
+      "tyra"
+     ]
+    },
+    {
+     "a": "Heidi Klum",
+     "pts": 25,
+     "aka": [
+      "heidi"
+     ]
+    },
+    {
+     "a": "Gisele Bündchen",
+     "pts": 25,
+     "aka": [
+      "gisele",
+      "gisele bundchen"
+     ]
+    },
+    {
+     "a": "Adriana Lima",
+     "pts": 25,
+     "aka": [
+      "adriana"
+     ]
+    },
+    {
+     "a": "Kendall Jenner",
+     "pts": 25,
+     "aka": [
+      "kendall"
+     ],
+     "credit": "dated Harry!!"
+    },
+    {
+     "a": "Bella Hadid",
+     "pts": 25,
+     "aka": [
+      "bella"
+     ]
+    },
+    {
+     "a": "Miranda Kerr",
+     "pts": 25,
+     "aka": [
+      "miranda"
+     ]
+    },
+    {
+     "a": "Alessandra Ambrosio",
+     "pts": 40,
+     "aka": [
+      "alessandra"
+     ]
+    },
+    {
+     "a": "Candice Swanepoel",
+     "pts": 40,
+     "aka": [
+      "candice"
+     ]
+    },
+    {
+     "a": "Karlie Kloss",
+     "pts": 40,
+     "aka": [
+      "karlie"
+     ]
+    },
+    {
+     "a": "Behati Prinsloo",
+     "pts": 40,
+     "aka": [
+      "behati"
+     ]
+    },
+    {
+     "a": "Taylor Hill",
+     "pts": 40
+    },
+    {
+     "a": "Cara Delevingne",
+     "pts": 40,
+     "aka": [
+      "cara"
+     ]
+    },
+    {
+     "a": "Barbara Palvin",
+     "pts": 40,
+     "aka": [
+      "barbara"
+     ]
+    },
+    {
+     "a": "Doutzen Kroes",
+     "pts": 40,
+     "aka": [
+      "doutzen"
+     ]
+    },
+    {
+     "a": "Rosie Huntington-Whiteley",
+     "pts": 40,
+     "aka": [
+      "rosie huntington whiteley"
+     ]
+    },
+    {
+     "a": "Elsa Hosk",
+     "pts": 60
+    },
+    {
+     "a": "Lily Aldridge",
+     "pts": 60
+    },
+    {
+     "a": "Josephine Skriver",
+     "pts": 60
+    },
+    {
+     "a": "Romee Strijd",
+     "pts": 60
+    },
+    {
+     "a": "Stella Maxwell",
+     "pts": 60
+    },
+    {
+     "a": "Jasmine Tookes",
+     "pts": 60
+    },
+    {
+     "a": "Sara Sampaio",
+     "pts": 60
+    },
+    {
+     "a": "Martha Hunt",
+     "pts": 60
+    },
+    {
+     "a": "Lais Ribeiro",
+     "pts": 60
+    },
+    {
+     "a": "Karolína Kurková",
+     "pts": 60,
+     "aka": [
+      "karolina kurkova"
+     ]
+    },
+    {
+     "a": "Chanel Iman",
+     "pts": 60
+    },
+    {
+     "a": "Izabel Goulart",
+     "pts": 60
+    },
+    {
+     "a": "Helena Christensen",
+     "pts": 60
+    },
+    {
+     "a": "Winnie Harlow",
+     "pts": 60
+    },
+    {
+     "a": "Joan Smalls",
+     "pts": 60
+    },
+    {
+     "a": "Jourdan Dunn",
+     "pts": 60
+    },
+    {
+     "a": "Erin Heatherton",
+     "pts": 80
+    },
+    {
+     "a": "Selita Ebanks",
+     "pts": 80
+    },
+    {
+     "a": "Marisa Miller",
+     "pts": 80
+    },
+    {
+     "a": "Lindsay Ellingson",
+     "pts": 80
+    },
+    {
+     "a": "Leomie Anderson",
+     "pts": 80
+    },
+    {
+     "a": "Grace Elizabeth",
+     "pts": 80
+    },
+    {
+     "a": "Alexina Graham",
+     "pts": 80
+    },
+    {
+     "a": "Stephanie Seymour",
+     "pts": 80
+    },
+    {
+     "a": "Laetitia Casta",
+     "pts": 80
+    },
+    {
+     "a": "Karen Mulder",
+     "pts": 80
+    },
+    {
+     "a": "Daniela Peštová",
+     "pts": 80,
+     "aka": [
+      "daniela pestova"
+     ]
+    },
+    {
+     "a": "Jac Jagaciak",
+     "pts": 100
+    },
+    {
+     "a": "Kate Grigorieva",
+     "pts": 100
+    },
+    {
+     "a": "Chandra North",
+     "pts": 100
+    },
+    {
+     "a": "Inés Rivero",
+     "pts": 100,
+     "aka": [
+      "ines rivero"
+     ]
+    }
+   ],
+   "decoys": [
+    "Kylie Jenner",
+    "Harry Styles",
+    "Taylor Swift"
+   ]
+  }
+ ]
+}

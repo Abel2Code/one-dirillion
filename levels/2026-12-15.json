@@ -1,0 +1,1438 @@
+{
+ "quiz": 7,
+ "date": "2026-12-15",
+ "questions": [
+  {
+   "host": "zayn",
+   "prompt": "name a 1D bonus track (not on the standard album)",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on the standard {album}!!",
+   "answers": [
+    {
+     "a": "Moments",
+     "pts": 10,
+     "credit": "Up All Night · deluxe"
+    },
+    {
+     "a": "Still the One",
+     "pts": 25,
+     "credit": "Take Me Home · yearbook"
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 25,
+     "credit": "Midnight Memories · ultimate"
+    },
+    {
+     "a": "Stand Up",
+     "pts": 40,
+     "credit": "Up All Night · deluxe"
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 40,
+     "credit": "Take Me Home · yearbook"
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 40,
+     "credit": "Four · ultimate"
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 40,
+     "credit": "Four · ultimate"
+    },
+    {
+     "a": "Act My Age",
+     "pts": 40,
+     "credit": "Four · ultimate"
+    },
+    {
+     "a": "Wolves",
+     "pts": 40,
+     "credit": "Made in the A.M. · deluxe"
+    },
+    {
+     "a": "A.M.",
+     "pts": 40,
+     "credit": "Made in the A.M. · deluxe"
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 60,
+     "credit": "Midnight Memories · Japanese edition"
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80,
+     "credit": "Take Me Home · yearbook"
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80,
+     "credit": "Take Me Home · yearbook"
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80,
+     "credit": "Midnight Memories · ultimate"
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80,
+     "credit": "Midnight Memories · ultimate"
+    },
+    {
+     "a": "Alive",
+     "pts": 80,
+     "credit": "Midnight Memories · ultimate"
+    },
+    {
+     "a": "Illusion",
+     "pts": 80,
+     "credit": "Four · ultimate"
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80,
+     "credit": "Made in the A.M. · deluxe"
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80,
+     "credit": "Made in the A.M. · deluxe"
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100,
+     "credit": "Up All Night · Italian / German edition"
+    },
+    {
+     "a": "Another World",
+     "pts": 100,
+     "credit": "Up All Night · Italian / German edition"
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100,
+     "credit": "Up All Night · German edition"
+    },
+    {
+     "a": "Truly Madly Deeply",
+     "pts": 100,
+     "credit": "Take Me Home · Japanese / Target edition"
+    },
+    {
+     "a": "Magic",
+     "pts": 100,
+     "credit": "Take Me Home · Japanese / Target edition"
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100,
+     "credit": "Take Me Home · Japanese / Target edition"
+    },
+    {
+     "a": "Home",
+     "pts": 100,
+     "credit": "Made in the A.M. · Japanese edition"
+    }
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a Justin Bieber song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that a Bieber song??",
+   "dictLine": "that's {by}, not Bieber!!",
+   "nope": {
+    "Night Changes": "that's 1D!! not Bieber",
+    "Story of My Life": "that's 1D!! not Bieber",
+    "Drag Me Down": "that's 1D!! not Bieber"
+   },
+   "answers": [
+    {
+     "a": "Baby",
+     "pts": 10,
+     "credit": "with Ludacris (2010)"
+    },
+    {
+     "a": "Sorry",
+     "pts": 25
+    },
+    {
+     "a": "Love Yourself",
+     "pts": 25
+    },
+    {
+     "a": "What Do You Mean?",
+     "pts": 25,
+     "aka": [
+      "what do you mean"
+     ]
+    },
+    {
+     "a": "Peaches",
+     "pts": 25
+    },
+    {
+     "a": "Despacito",
+     "pts": 25,
+     "aka": [
+      "despacito remix"
+     ],
+     "credit": "the remix, with Luis Fonsi & Daddy Yankee (2017)"
+    },
+    {
+     "a": "Boyfriend",
+     "pts": 40
+    },
+    {
+     "a": "Never Say Never",
+     "pts": 40
+    },
+    {
+     "a": "Stay",
+     "pts": 40,
+     "credit": "with The Kid Laroi (2021)"
+    },
+    {
+     "a": "Yummy",
+     "pts": 40
+    },
+    {
+     "a": "Ghost",
+     "pts": 40
+    },
+    {
+     "a": "Beauty and a Beat",
+     "pts": 40
+    },
+    {
+     "a": "As Long as You Love Me",
+     "pts": 40
+    },
+    {
+     "a": "One Time",
+     "pts": 40
+    },
+    {
+     "a": "One Less Lonely Girl",
+     "pts": 40
+    },
+    {
+     "a": "Somebody to Love",
+     "pts": 40
+    },
+    {
+     "a": "Mistletoe",
+     "pts": 40
+    },
+    {
+     "a": "Where Are Ü Now",
+     "pts": 40,
+     "aka": [
+      "where are u now"
+     ],
+     "credit": "with Jack Ü (Skrillex & Diplo)"
+    },
+    {
+     "a": "Let Me Love You",
+     "pts": 40,
+     "credit": "with DJ Snake"
+    },
+    {
+     "a": "Cold Water",
+     "pts": 40,
+     "credit": "with Major Lazer"
+    },
+    {
+     "a": "I Don't Care",
+     "pts": 40,
+     "credit": "with Ed Sheeran"
+    },
+    {
+     "a": "10,000 Hours",
+     "pts": 40,
+     "aka": [
+      "10000 hours",
+      "ten thousand hours"
+     ],
+     "credit": "with Dan + Shay"
+    },
+    {
+     "a": "Intentions",
+     "pts": 40
+    },
+    {
+     "a": "Holy",
+     "pts": 40
+    },
+    {
+     "a": "Anyone",
+     "pts": 40
+    },
+    {
+     "a": "Lonely",
+     "pts": 40
+    },
+    {
+     "a": "Company",
+     "pts": 40
+    },
+    {
+     "a": "Purpose",
+     "pts": 40
+    },
+    {
+     "a": "Eenie Meenie",
+     "pts": 40
+    },
+    {
+     "a": "U Smile",
+     "pts": 40
+    },
+    {
+     "a": "Stuck with U",
+     "pts": 40,
+     "credit": "with Ariana Grande"
+    },
+    {
+     "a": "Monster",
+     "pts": 40,
+     "credit": "with Shawn Mendes"
+    },
+    {
+     "a": "I'm the One",
+     "pts": 40,
+     "aka": [
+      "im the one"
+     ],
+     "credit": "with DJ Khaled & friends"
+    },
+    {
+     "a": "Daisies",
+     "pts": 40
+    },
+    {
+     "a": "Favorite Girl",
+     "pts": 60
+    },
+    {
+     "a": "Down to Earth",
+     "pts": 60
+    },
+    {
+     "a": "Love Me",
+     "pts": 60
+    },
+    {
+     "a": "First Dance",
+     "pts": 60
+    },
+    {
+     "a": "Bigger",
+     "pts": 60
+    },
+    {
+     "a": "Never Let You Go",
+     "pts": 60
+    },
+    {
+     "a": "Runaway Love",
+     "pts": 60
+    },
+    {
+     "a": "Stuck in the Moment",
+     "pts": 60
+    },
+    {
+     "a": "Overboard",
+     "pts": 60
+    },
+    {
+     "a": "Up",
+     "pts": 60
+    },
+    {
+     "a": "That Should Be Me",
+     "pts": 60
+    },
+    {
+     "a": "Pray",
+     "pts": 60
+    },
+    {
+     "a": "All I Want for Christmas Is You",
+     "pts": 60,
+     "aka": [
+      "all i want for christmas"
+     ],
+     "credit": "with Mariah Carey!!"
+    },
+    {
+     "a": "Santa Claus Is Coming to Town",
+     "pts": 60
+    },
+    {
+     "a": "Drummer Boy",
+     "pts": 60
+    },
+    {
+     "a": "Fa La La",
+     "pts": 60
+    },
+    {
+     "a": "All Around the World",
+     "pts": 60
+    },
+    {
+     "a": "Right Here",
+     "pts": 60
+    },
+    {
+     "a": "Die in Your Arms",
+     "pts": 60
+    },
+    {
+     "a": "Believe",
+     "pts": 60
+    },
+    {
+     "a": "Catching Feelings",
+     "pts": 60
+    },
+    {
+     "a": "Take You",
+     "pts": 60
+    },
+    {
+     "a": "Fall",
+     "pts": 60
+    },
+    {
+     "a": "Thought of You",
+     "pts": 60
+    },
+    {
+     "a": "One Love",
+     "pts": 60
+    },
+    {
+     "a": "Be Alright",
+     "pts": 60
+    },
+    {
+     "a": "Heartbreaker",
+     "pts": 60
+    },
+    {
+     "a": "All That Matters",
+     "pts": 60
+    },
+    {
+     "a": "Hold Tight",
+     "pts": 60
+    },
+    {
+     "a": "Recovery",
+     "pts": 60
+    },
+    {
+     "a": "Bad Day",
+     "pts": 60
+    },
+    {
+     "a": "All Bad",
+     "pts": 60
+    },
+    {
+     "a": "Confident",
+     "pts": 60
+    },
+    {
+     "a": "Roller Coaster",
+     "pts": 60
+    },
+    {
+     "a": "Change Me",
+     "pts": 60
+    },
+    {
+     "a": "Mark My Words",
+     "pts": 60
+    },
+    {
+     "a": "I'll Show You",
+     "pts": 60
+    },
+    {
+     "a": "No Pressure",
+     "pts": 60
+    },
+    {
+     "a": "No Sense",
+     "pts": 60
+    },
+    {
+     "a": "The Feeling",
+     "pts": 60
+    },
+    {
+     "a": "Life Is Worth Living",
+     "pts": 60
+    },
+    {
+     "a": "Children",
+     "pts": 60
+    },
+    {
+     "a": "Habitual",
+     "pts": 60
+    },
+    {
+     "a": "Forever",
+     "pts": 60
+    },
+    {
+     "a": "Changes",
+     "pts": 60
+    },
+    {
+     "a": "Get Me",
+     "pts": 60
+    },
+    {
+     "a": "Running Over",
+     "pts": 60
+    },
+    {
+     "a": "Second Emotion",
+     "pts": 60
+    },
+    {
+     "a": "E.T.A.",
+     "pts": 60
+    },
+    {
+     "a": "2 Much",
+     "pts": 60
+    },
+    {
+     "a": "Deserve You",
+     "pts": 60
+    },
+    {
+     "a": "As I Am",
+     "pts": 60
+    },
+    {
+     "a": "Off My Face",
+     "pts": 60
+    },
+    {
+     "a": "Unstable",
+     "pts": 60
+    },
+    {
+     "a": "Die for You",
+     "pts": 60
+    },
+    {
+     "a": "Hold On",
+     "pts": 60
+    },
+    {
+     "a": "Somebody",
+     "pts": 60
+    },
+    {
+     "a": "Love You Different",
+     "pts": 60
+    },
+    {
+     "a": "Loved by You",
+     "pts": 60
+    },
+    {
+     "a": "Yukon",
+     "pts": 60
+    },
+    {
+     "a": "First Place",
+     "pts": 60
+    },
+    {
+     "a": "Love Song",
+     "pts": 60
+    },
+    {
+     "a": "Speed Demon",
+     "pts": 60
+    },
+    {
+     "a": "Bad Honey",
+     "pts": 60
+    },
+    {
+     "a": "No Brainer",
+     "pts": 60,
+     "credit": "with DJ Khaled"
+    },
+    {
+     "a": "Only Thing I Ever Get for Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Christmas Eve",
+     "pts": 80
+    },
+    {
+     "a": "All I Want Is You",
+     "pts": 80
+    },
+    {
+     "a": "Home This Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Silent Night",
+     "pts": 80
+    },
+    {
+     "a": "The Christmas Song",
+     "pts": 80
+    },
+    {
+     "a": "Christmas Love",
+     "pts": 80
+    },
+    {
+     "a": "Someday at Christmas",
+     "pts": 80
+    },
+    {
+     "a": "Kiss and Tell",
+     "pts": 80
+    },
+    {
+     "a": "Common Denominator",
+     "pts": 80
+    },
+    {
+     "a": "Out of Town Girl",
+     "pts": 80
+    },
+    {
+     "a": "She Don't Like the Lights",
+     "pts": 80
+    },
+    {
+     "a": "Maria",
+     "pts": 80
+    },
+    {
+     "a": "Fairytale",
+     "pts": 80
+    },
+    {
+     "a": "PYD",
+     "pts": 80
+    },
+    {
+     "a": "Backpack",
+     "pts": 80
+    },
+    {
+     "a": "What's Hatnin'",
+     "pts": 80
+    },
+    {
+     "a": "Swap It Out",
+     "pts": 80
+    },
+    {
+     "a": "Memphis",
+     "pts": 80
+    },
+    {
+     "a": "Been You",
+     "pts": 80
+    },
+    {
+     "a": "Get Used to It",
+     "pts": 80
+    },
+    {
+     "a": "We Are",
+     "pts": 80
+    },
+    {
+     "a": "Trust",
+     "pts": 80
+    },
+    {
+     "a": "All in It",
+     "pts": 80
+    },
+    {
+     "a": "All Around Me",
+     "pts": 80
+    },
+    {
+     "a": "Come Around Me",
+     "pts": 80
+    },
+    {
+     "a": "Available",
+     "pts": 80
+    },
+    {
+     "a": "Take It Out on Me",
+     "pts": 80
+    },
+    {
+     "a": "Confirmation",
+     "pts": 80
+    },
+    {
+     "a": "That's What Love Is",
+     "pts": 80
+    },
+    {
+     "a": "At Least for Now",
+     "pts": 80
+    },
+    {
+     "a": "MLK Interlude",
+     "pts": 80
+    },
+    {
+     "a": "Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "There She Go",
+     "pts": 80
+    },
+    {
+     "a": "Hailey",
+     "pts": 80
+    },
+    {
+     "a": "All I Can Take",
+     "pts": 80
+    },
+    {
+     "a": "Go Baby",
+     "pts": 80
+    },
+    {
+     "a": "Things You Do",
+     "pts": 80
+    },
+    {
+     "a": "Butterflies",
+     "pts": 80
+    },
+    {
+     "a": "Way It Is",
+     "pts": 80
+    },
+    {
+     "a": "Walking Away",
+     "pts": 80
+    },
+    {
+     "a": "Devotion",
+     "pts": 80
+    },
+    {
+     "a": "Sweet Spot",
+     "pts": 80
+    },
+    {
+     "a": "405",
+     "pts": 80
+    },
+    {
+     "a": "Swag",
+     "pts": 80
+    },
+    {
+     "a": "Zuma House",
+     "pts": 80
+    },
+    {
+     "a": "Too Long",
+     "pts": 80
+    },
+    {
+     "a": "Better Man",
+     "pts": 80
+    },
+    {
+     "a": "I Do",
+     "pts": 80
+    },
+    {
+     "a": "I Think You're Special",
+     "pts": 80
+    },
+    {
+     "a": "Mother in You",
+     "pts": 80
+    },
+    {
+     "a": "Eye Candy",
+     "pts": 80
+    },
+    {
+     "a": "Witchya",
+     "pts": 80
+    },
+    {
+     "a": "Don't Wanna",
+     "pts": 80
+    },
+    {
+     "a": "Everything Hallelujah",
+     "pts": 80
+    },
+    {
+     "a": "Story of God",
+     "pts": 80
+    },
+    {
+     "a": "Flatline",
+     "pts": 100
+    },
+    {
+     "a": "Alone",
+     "pts": 100
+    },
+    {
+     "a": "Hit the Ground",
+     "pts": 100
+    },
+    {
+     "a": "The Most",
+     "pts": 100
+    },
+    {
+     "a": "Just Like Them",
+     "pts": 100
+    },
+    {
+     "a": "Hey Girl",
+     "pts": 100
+    },
+    {
+     "a": "Red Eye",
+     "pts": 100
+    },
+    {
+     "a": "Angels Speak",
+     "pts": 100
+    },
+    {
+     "a": "Name",
+     "pts": 100
+    },
+    {
+     "a": "Know No Better",
+     "pts": 100
+    },
+    {
+     "a": "Wish You Would",
+     "pts": 100
+    },
+    {
+     "a": "I Can't Be Myself",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Night Changes",
+    "Story of My Life",
+    "Drag Me Down"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a 1D ship name",
+   "pool": "own",
+   "why": "never heard of that ship!!",
+   "nope": {
+    "Brangelina": "wrong fandom!!",
+    "Bennifer": "wrong fandom!!",
+    "Larrie": "so close!! it's \"Larry\""
+   },
+   "answers": [
+    {
+     "a": "Larry",
+     "pts": 10,
+     "aka": [
+      "larry stylinson",
+      "stylinson"
+     ],
+     "credit": "Harry + Louis (the big one)"
+    },
+    {
+     "a": "Ziam",
+     "pts": 25,
+     "aka": [
+      "ziam mayne"
+     ],
+     "credit": "Zayn + Liam"
+    },
+    {
+     "a": "Narry",
+     "pts": 25,
+     "aka": [
+      "narry storan"
+     ],
+     "credit": "Niall + Harry"
+    },
+    {
+     "a": "Haylor",
+     "pts": 25,
+     "credit": "Harry + Taylor Swift"
+    },
+    {
+     "a": "Nouis",
+     "pts": 40,
+     "credit": "Niall + Louis"
+    },
+    {
+     "a": "Lilo",
+     "pts": 40,
+     "aka": [
+      "paynlinson"
+     ],
+     "credit": "Liam + Louis"
+    },
+    {
+     "a": "Zouis",
+     "pts": 40,
+     "credit": "Zayn + Louis"
+    },
+    {
+     "a": "Zarry",
+     "pts": 40,
+     "credit": "Zayn + Harry"
+    },
+    {
+     "a": "Niam",
+     "pts": 40,
+     "credit": "Niall + Liam"
+    },
+    {
+     "a": "Zerrie",
+     "pts": 40,
+     "credit": "Zayn + Perrie Edwards"
+    },
+    {
+     "a": "Zigi",
+     "pts": 40,
+     "credit": "Zayn + Gigi Hadid"
+    },
+    {
+     "a": "Elounor",
+     "pts": 40,
+     "credit": "Eleanor Calder + Louis"
+    },
+    {
+     "a": "OT5",
+     "pts": 40,
+     "aka": [
+      "ot 5"
+     ],
+     "credit": "all five!!"
+    },
+    {
+     "a": "Ziall",
+     "pts": 60,
+     "credit": "Zayn + Niall"
+    },
+    {
+     "a": "OT4",
+     "pts": 60,
+     "aka": [
+      "ot 4"
+     ],
+     "credit": "all four"
+    },
+    {
+     "a": "Lirry",
+     "pts": 80,
+     "credit": "Liam + Harry"
+    }
+   ],
+   "decoys": [
+    "Brangelina",
+    "Bennifer",
+    "Larrie"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a coach on The Voice US",
+   "pool": "own",
+   "dict": "people",
+   "why": "never a coach on The Voice US!!",
+   "nope": {
+    "Simon Cowell": "wrong show!! (X Factor / AGT)",
+    "Carson Daly": "he's the HOST!! not a coach",
+    "Louis Tomlinson": "close!! Louis judged The X Factor, Niall did The Voice",
+    "Sharon Osbourne": "wrong show!! (X Factor)",
+    "Paula Abdul": "wrong show!! (American Idol / X Factor USA)"
+   },
+   "answers": [
+    {
+     "a": "Blake Shelton",
+     "pts": 10,
+     "aka": [
+      "blake"
+     ]
+    },
+    {
+     "a": "Adam Levine",
+     "pts": 25,
+     "aka": [
+      "adam"
+     ]
+    },
+    {
+     "a": "Kelly Clarkson",
+     "pts": 25
+    },
+    {
+     "a": "Gwen Stefani",
+     "pts": 25,
+     "aka": [
+      "gwen"
+     ]
+    },
+    {
+     "a": "Niall Horan",
+     "pts": 25,
+     "aka": [
+      "niall"
+     ],
+     "credit": "NIALL!! won all 3 of his seasons"
+    },
+    {
+     "a": "Christina Aguilera",
+     "pts": 40,
+     "aka": [
+      "christina",
+      "xtina"
+     ]
+    },
+    {
+     "a": "John Legend",
+     "pts": 40
+    },
+    {
+     "a": "Ariana Grande",
+     "pts": 40,
+     "aka": [
+      "ariana"
+     ]
+    },
+    {
+     "a": "Miley Cyrus",
+     "pts": 40,
+     "aka": [
+      "miley"
+     ]
+    },
+    {
+     "a": "Shakira",
+     "pts": 40
+    },
+    {
+     "a": "Nick Jonas",
+     "pts": 40
+    },
+    {
+     "a": "Usher",
+     "pts": 60
+    },
+    {
+     "a": "Pharrell Williams",
+     "pts": 60,
+     "aka": [
+      "pharrell"
+     ]
+    },
+    {
+     "a": "CeeLo Green",
+     "pts": 60,
+     "aka": [
+      "cee lo green",
+      "cee lo"
+     ]
+    },
+    {
+     "a": "Alicia Keys",
+     "pts": 60
+    },
+    {
+     "a": "Jennifer Hudson",
+     "pts": 60,
+     "aka": [
+      "j hud",
+      "jhud"
+     ]
+    },
+    {
+     "a": "Camila Cabello",
+     "pts": 60,
+     "aka": [
+      "camila"
+     ]
+    },
+    {
+     "a": "Chance the Rapper",
+     "pts": 60,
+     "aka": [
+      "chance"
+     ]
+    },
+    {
+     "a": "Reba McEntire",
+     "pts": 60,
+     "aka": [
+      "reba"
+     ]
+    },
+    {
+     "a": "Michael Bublé",
+     "pts": 60,
+     "aka": [
+      "michael buble",
+      "buble"
+     ]
+    },
+    {
+     "a": "Snoop Dogg",
+     "pts": 60,
+     "aka": [
+      "snoop"
+     ]
+    },
+    {
+     "a": "Dan + Shay",
+     "pts": 80,
+     "aka": [
+      "dan and shay",
+      "dan & shay"
+     ]
+    },
+    {
+     "a": "Kelsea Ballerini",
+     "pts": 80
+    },
+    {
+     "a": "Queen Latifah",
+     "pts": 80
+    },
+    {
+     "a": "Joe Jonas",
+     "pts": 80,
+     "credit": "coming soon (season 31)"
+    },
+    {
+     "a": "Riley Green",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Simon Cowell",
+    "Carson Daly",
+    "Louis Tomlinson",
+    "Sharon Osbourne",
+    "Paula Abdul"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a member of the royal family",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a royal!!",
+   "nope": {
+    "Harry Styles": "royalty, yes. royal family, no!!",
+    "Kate Moss": "wrong Kate!!"
+   },
+   "answers": [
+    {
+     "a": "Queen Elizabeth II",
+     "pts": 10,
+     "aka": [
+      "the queen",
+      "queen elizabeth",
+      "elizabeth ii",
+      "queen elizabeth 2",
+      "elizabeth"
+     ],
+     "credit": "1D sang for her at the Royal Variety, 2012!!"
+    },
+    {
+     "a": "King Charles III",
+     "pts": 25,
+     "aka": [
+      "charles",
+      "king charles",
+      "prince charles",
+      "charles iii",
+      "king charles 3"
+     ]
+    },
+    {
+     "a": "Prince William",
+     "pts": 25,
+     "aka": [
+      "william",
+      "prince of wales",
+      "william prince of wales"
+     ],
+     "credit": "watched 1D at the Royal Variety, 2014"
+    },
+    {
+     "a": "Catherine, Princess of Wales",
+     "pts": 25,
+     "aka": [
+      "kate",
+      "kate middleton",
+      "catherine",
+      "princess catherine",
+      "princess kate"
+     ],
+     "credit": "watched 1D at the Royal Variety, 2014"
+    },
+    {
+     "a": "Prince Harry",
+     "pts": 25,
+     "aka": [
+      "harry",
+      "duke of sussex",
+      "prince harry duke of sussex"
+     ],
+     "credit": "the OTHER Harry!!"
+    },
+    {
+     "a": "Meghan Markle",
+     "pts": 25,
+     "aka": [
+      "meghan",
+      "duchess of sussex",
+      "meghan duchess of sussex"
+     ]
+    },
+    {
+     "a": "Princess Diana",
+     "pts": 25,
+     "aka": [
+      "diana",
+      "lady di",
+      "diana spencer",
+      "princess di"
+     ]
+    },
+    {
+     "a": "Queen Camilla",
+     "pts": 40,
+     "aka": [
+      "camilla",
+      "camilla parker bowles"
+     ]
+    },
+    {
+     "a": "Prince George",
+     "pts": 40,
+     "aka": [
+      "george"
+     ]
+    },
+    {
+     "a": "Princess Charlotte",
+     "pts": 40,
+     "aka": [
+      "charlotte"
+     ]
+    },
+    {
+     "a": "Prince Louis",
+     "pts": 40,
+     "aka": [
+      "louis"
+     ],
+     "credit": "a LOUIS!!"
+    },
+    {
+     "a": "Prince Philip",
+     "pts": 40,
+     "aka": [
+      "philip",
+      "duke of edinburgh"
+     ]
+    },
+    {
+     "a": "Princess Anne",
+     "pts": 40,
+     "aka": [
+      "anne",
+      "princess royal"
+     ]
+    },
+    {
+     "a": "Prince Andrew",
+     "pts": 60,
+     "aka": [
+      "andrew",
+      "andrew mountbatten-windsor",
+      "andrew mountbatten windsor"
+     ]
+    },
+    {
+     "a": "Prince Edward",
+     "pts": 60,
+     "aka": [
+      "edward"
+     ]
+    },
+    {
+     "a": "Princess Beatrice",
+     "pts": 60,
+     "aka": [
+      "beatrice"
+     ]
+    },
+    {
+     "a": "Princess Eugenie",
+     "pts": 60,
+     "aka": [
+      "eugenie"
+     ]
+    },
+    {
+     "a": "Zara Tindall",
+     "pts": 60,
+     "aka": [
+      "zara",
+      "zara phillips"
+     ]
+    },
+    {
+     "a": "Prince Archie",
+     "pts": 60,
+     "aka": [
+      "archie"
+     ]
+    },
+    {
+     "a": "Princess Lilibet",
+     "pts": 60,
+     "aka": [
+      "lilibet",
+      "lili"
+     ]
+    },
+    {
+     "a": "Princess Margaret",
+     "pts": 60,
+     "aka": [
+      "margaret"
+     ]
+    },
+    {
+     "a": "Queen Victoria",
+     "pts": 60,
+     "aka": [
+      "victoria"
+     ],
+     "credit": "a bit before 1D's time"
+    },
+    {
+     "a": "The Queen Mother",
+     "pts": 60,
+     "aka": [
+      "queen mother",
+      "queen mum",
+      "the queen mum"
+     ]
+    },
+    {
+     "a": "Mike Tindall",
+     "pts": 80
+    },
+    {
+     "a": "Peter Phillips",
+     "pts": 80
+    },
+    {
+     "a": "Sophie, Duchess of Edinburgh",
+     "pts": 80,
+     "aka": [
+      "sophie",
+      "sophie wessex",
+      "duchess of edinburgh"
+     ]
+    },
+    {
+     "a": "Lady Louise Windsor",
+     "pts": 80,
+     "aka": [
+      "lady louise"
+     ]
+    },
+    {
+     "a": "King George VI",
+     "pts": 80,
+     "aka": [
+      "george vi",
+      "george 6"
+     ]
+    },
+    {
+     "a": "Henry VIII",
+     "pts": 80,
+     "aka": [
+      "henry 8",
+      "king henry viii"
+     ],
+     "credit": "WAY before 1D's time"
+    },
+    {
+     "a": "James, Earl of Wessex",
+     "pts": 100,
+     "aka": [
+      "james",
+      "earl of wessex"
+     ]
+    },
+    {
+     "a": "Prince Michael of Kent",
+     "pts": 100
+    },
+    {
+     "a": "King Edward VIII",
+     "pts": 100,
+     "aka": [
+      "edward viii"
+     ]
+    }
+   ],
+   "decoys": [
+    "Harry Styles",
+    "Kate Moss"
+   ]
+  }
+ ]
+}

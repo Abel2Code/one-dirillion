@@ -1,0 +1,3143 @@
+{
+ "quiz": 23,
+ "date": "2026-12-31",
+ "questions": [
+  {
+   "host": "harry",
+   "prompt": "FINALE!! name ANY song by 1D or any of the boys",
+   "pool": "all",
+   "dict": "songs",
+   "why": "hmm... not a song by 1D or the boys!!",
+   "answers": [
+    {
+     "a": "As It Was",
+     "pts": 10,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 10,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Sign of the Times",
+     "pts": 25,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Watermelon Sugar",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "This Town",
+     "pts": 25,
+     "credit": "Niall Horan · Flicker (2016)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Pillowtalk",
+     "pts": 25,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Heaven",
+     "pts": 25,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "I Don't Wanna Live Forever",
+     "pts": 25,
+     "credit": "Zayn · single (2016) · with Taylor Swift ~ i dont want to live forever; idwlf",
+     "by": "Zayn"
+    },
+    {
+     "a": "One Thing",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Little Things",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Best Song Ever",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Story of My Life",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Steal My Girl",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Drag Me Down",
+     "pts": 25,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Sweet Creature",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Golden",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Adore You",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Lights Up",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Falling",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Music for a Sushi Restaurant",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Late Night Talking",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "American Girls",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Slow Hands",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Too Much to Ask",
+     "pts": 40,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Wrong",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016) · with Kehlani",
+     "by": "Zayn"
+    },
+    {
+     "a": "Like I Would",
+     "pts": 40,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Strip That Down",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017) · with Quavo",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Get Low",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017) · with Zedd",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Kill My Mind",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2019)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Two of Us",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2019)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Walls",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Black and White",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Nice to Meet Ya",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2019)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Put a Little Love on Me",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2019)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Bigger Than Me",
+     "pts": 40,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Lemonade",
+     "pts": 40,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Back to You",
+     "pts": 40,
+     "credit": "Louis Tomlinson · single (2017) · with Bebe Rexha and Digital Farm Animals",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Let Me",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Dusk Till Dawn",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2017) · with Sia",
+     "by": "Zayn"
+    },
+    {
+     "a": "Still Got Time",
+     "pts": 40,
+     "credit": "Zayn · Icarus Falls (2017) · with PartyNextDoor",
+     "by": "Zayn"
+    },
+    {
+     "a": "A Whole New World",
+     "pts": 40,
+     "credit": "Zayn · single (2019) · with Zhavia Ward",
+     "by": "Zayn"
+    },
+    {
+     "a": "Gotta Be You",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Kiss You",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "You & I",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Perfect",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "History",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Two Ghosts",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Treat People with Kindness",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Fine Line",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Coming Up Roses",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Dance No More",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "On the Loose",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Seeing Blind",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017) · with Maren Morris",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Paper Houses",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Since We're Alone",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Flicker",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Fire Away",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "You and Me",
+     "pts": 60,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "It's You",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Befour",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "She",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Drunk",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Rear View",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Fool for You",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Borderz",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Truth",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Lucozade",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "TiO",
+     "pts": 60,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Stack It Up",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019) · with A Boogie wit da Hoodie",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Remember",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Heart Meet Break",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Hips Don't Lie",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Tell Your Friends",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Say It All",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Rude Hours",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Live Forever",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019) · with Cheat Codes",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Weekend",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Both Ways",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "For You",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2018) · with Rita Ora",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Familiar",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2018) · with J Balvin",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Polaroid",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2018) · with Jonas Blue and Lennon Stella",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Bedroom Floor",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2017)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "All I Want (For Christmas)",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Don't Let It Break Your Heart",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "We Made It",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2019)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Too Young",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Habit",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Always You",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Fearless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Perfect Now",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Defenceless",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Only the Brave",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Heartbreak Weather",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Dear Patience",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "No Judgement",
+     "pts": 60,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "If You Leave Me",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Meltdown",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Never Grow Up",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "The Show",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "You Could Start a Cult",
+     "pts": 60,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Dinner Party",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Little More Time",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "End of an Era",
+     "pts": 60,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Our Song",
+     "pts": 60,
+     "credit": "Niall Horan · single (2021) · with Anne-Marie",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Written All Over Your Face",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Face the Music",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Out of My System",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Silver Tongues",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Palaces",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2025)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Imposter",
+     "pts": 60,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Sour Diesel",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Entertainer",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "No Candle No Light",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Nicki Minaj",
+     "by": "Zayn"
+    },
+    {
+     "a": "Too Much",
+     "pts": 60,
+     "credit": "Zayn · Icarus Falls (2018) · with Timbaland",
+     "by": "Zayn"
+    },
+    {
+     "a": "Better",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2020)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Vibez",
+     "pts": 60,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "What I Am",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Alienated",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Stardust",
+     "pts": 60,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Sideways",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Die for Me",
+     "pts": 60,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Eyes Closed",
+     "pts": 60,
+     "credit": "Zayn · single (2025) · with Jisoo",
+     "by": "Zayn"
+    },
+    {
+     "a": "First Time",
+     "pts": 60,
+     "credit": "Liam Payne · First Time (2018) · with French Montana",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Naughty List",
+     "pts": 60,
+     "credit": "Liam Payne · single (2020) · with Dixie D'Amelio",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Teardrops",
+     "pts": 60,
+     "credit": "Liam Payne · single (2024)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "More Than This",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Up All Night",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "I Wish",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Taken",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "I Want",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "C'mon, C'mon",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Rock Me",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Change My Mind",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "I Would",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Over Again",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Back for You",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "They Don't Know About Us",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Summer Love",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Diana",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Strong",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Happily",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Right Now",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Something Great",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "18",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Girl Almighty",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "No Control",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Fireproof",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Spaces",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Clouds",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Hey Angel",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Infinity",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "End of the Day",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Olivia",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "What a Feeling",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Meet Me in the Hallway",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Carolina",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Only Angel",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Ever Since New York",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Woman",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "From the Dining Table",
+     "pts": 80,
+     "credit": "Harry Styles · Harry Styles (2017)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Cherry",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "She",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Canyon Moon",
+     "pts": 80,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Daylight",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Little Freak",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Cinema",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Keep Driving",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Love of My Life",
+     "pts": 80,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Are You Listening Yet?",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Taste Back",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "The Waiting Game",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Pop",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Carla's Song",
+     "pts": 80,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "On My Own",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Mirrors",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "The Tide",
+     "pts": 80,
+     "credit": "Niall Horan · Flicker (2017)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Blue",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Bright",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "She Don't Love Me",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Bend the Rules",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Small Talk",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Arms of a Stranger",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Everywhere",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Cross Your Mind",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "New Angel",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "San Francisco",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Still",
+     "pts": 80,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Save My Life",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "On a Night Like Tonight",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Science",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Must Be Love",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Tastes So Good",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Monochromatic",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "She Gets It from Her Mother",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Better Man",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Flowers",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Boys Are Fun",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Fighting over Nothing",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Pretty",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Die If I Don't",
+     "pts": 80,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Finally Free",
+     "pts": 80,
+     "credit": "Niall Horan · single (2018)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "What a Time",
+     "pts": 80,
+     "credit": "Niall Horan · single (2019) · with Julia Michaels (her song!)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Moral of the Story",
+     "pts": 80,
+     "credit": "Niall Horan · single (2020) · with Ashe (her song!)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "The Greatest",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Lucky Again",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Chicago",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Common People",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Angels Fly",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Saturdays",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "She Is Beauty We Are World Class",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "All This Time",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "That's the Way Love Goes",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "On Fire",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Sunflowers",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Lazy",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Last Night",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Broken Bones",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Dark to Light",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Sanity",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Jump the Gun",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Lucid",
+     "pts": 80,
+     "credit": "Louis Tomlinson · How Did I Get Here? (2026)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Just Like You",
+     "pts": 80,
+     "credit": "Louis Tomlinson · single (2017)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Natural",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Back to Life",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Common",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Imprint",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Stand Still",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Tonight",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Flight of the Stars",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "If I Got You",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Talk to Me",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "There You Are",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "I Don't Mind",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Good Guy",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "You Wish You Knew",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Satisfaction",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Scripted",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "All That",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Good Years",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Fresh Air",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Rainberry",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Insomnia",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Fingers",
+     "pts": 80,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Calamity",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Outside",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "When Love's Around",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Syd",
+     "by": "Zayn"
+    },
+    {
+     "a": "Connexion",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Sweat",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Unfuckwitable",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Windowsill",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Devlin",
+     "by": "Zayn"
+    },
+    {
+     "a": "Tightrope",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "River Road",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Dreamin",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Grateful",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "My Woman",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "How It Feels",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Gates of Hell",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Birds on a Cloud",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Concrete Kisses",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "False Starts",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "The Time",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Something in the Water",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Shoot at Will",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Fuchsia Sea",
+     "pts": 80,
+     "credit": "Zayn · Room Under the Stairs (2024)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Nusrat",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Betting Folk",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Used to the Blues",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "5th Element",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Prayers",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Side Effects",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Met Tonight",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Fatal",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Take Turns",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Blooming",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Like I Have You",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Loving the Way I Do",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Breathe",
+     "pts": 80,
+     "credit": "Zayn · Konnakol (2026)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Cruel",
+     "pts": 80,
+     "credit": "Zayn · single (2016) · with Snakehips (their song!)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Rumors",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with Sabrina Claudio (her song!)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Flames",
+     "pts": 80,
+     "credit": "Zayn · single (2019) · with R3hab and Jungleboi",
+     "by": "Zayn"
+    },
+    {
+     "a": "To Begin Again",
+     "pts": 80,
+     "credit": "Zayn · single (2021) · with Ingrid Michaelson",
+     "by": "Zayn"
+    },
+    {
+     "a": "Angel",
+     "pts": 80,
+     "credit": "Zayn · single (2022) · with Jimi Hendrix",
+     "by": "Zayn"
+    },
+    {
+     "a": "Love Like This",
+     "pts": 80,
+     "credit": "Zayn · single (2023)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Midnight",
+     "pts": 80,
+     "credit": "Liam Payne · single (2020) · with Alesso (his song!)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Sunshine",
+     "pts": 80,
+     "credit": "Liam Payne · single (2021)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Stand Up",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Moments",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Still the One",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Alive",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Illusion",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Wolves",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "A.M.",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "To Be So Lonely",
+     "pts": 100,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Sunflower, Vol. 6",
+     "pts": 100,
+     "credit": "Harry Styles · Fine Line (2019)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 100,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Ready, Steady, Go!",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Season 2 Weight Loss",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Paint by Numbers",
+     "pts": 100,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Do Something Good",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Golden",
+     "pts": 100,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Hurting Me",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Before It Ends",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Down",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Trouble",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Nobody Else",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Just Hold On",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2016) · with Steve Aoki",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Miss You",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Walls (2017)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Dress",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Nothing",
+     "pts": 100,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Mia",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Loneliest Girl in the World",
+     "pts": 100,
+     "credit": "Niall Horan · Dinner Party (2026)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Headline",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Holding On to Heartache",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Paradise",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Change",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "High in California",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Icarus Interlude",
+     "pts": 100,
+     "credit": "Zayn · Icarus Falls (2018)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Freedun",
+     "pts": 100,
+     "credit": "Zayn · single (2016) · with M.I.A. (her song!)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Home with You",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Depend On It",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Slow",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Let It Snow, Let It Snow, Let It Snow",
+     "pts": 100,
+     "credit": "Liam Payne · single (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Another World",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Truly Madly Deeply",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Magic",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Home",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a 1D song that starts with a letter in O·N·E·D·I·R·I·L·L·I·O·N",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in ONEDIRILLION!!",
+   "answers": [
+    {
+     "a": "One Thing",
+     "pts": 10
+    },
+    {
+     "a": "Little Things",
+     "pts": 25
+    },
+    {
+     "a": "Night Changes",
+     "pts": 25
+    },
+    {
+     "a": "Drag Me Down",
+     "pts": 25
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 40
+    },
+    {
+     "a": "Diana",
+     "pts": 40
+    },
+    {
+     "a": "Right Now",
+     "pts": 40
+    },
+    {
+     "a": "One Way or Another (Teenage Kicks)",
+     "pts": 40
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 40
+    },
+    {
+     "a": "No Control",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "End of the Day",
+     "pts": 40
+    },
+    {
+     "a": "Olivia",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60
+    },
+    {
+     "a": "Rock Me",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "Over Again",
+     "pts": 60
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 60
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name an album by 1D or any of the boys solo",
+   "pool": "own",
+   "why": "not one of their albums!!",
+   "nope": {
+    "Pillowtalk": "a song, not an album!!",
+    "Night Changes": "a song, not an album!!",
+    "As It Was": "a song, not an album!!",
+    "This Is Us": "a MOVIE (and a soundtrack lol)... albums pls!!",
+    "Live": "Louis's live album! we said studio albums ♥"
+   },
+   "answers": [
+    {
+     "a": "Up All Night",
+     "pts": 10,
+     "credit": "One Direction (2011)"
+    },
+    {
+     "a": "Take Me Home",
+     "pts": 25,
+     "credit": "One Direction (2012)"
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 25,
+     "credit": "One Direction (2013)"
+    },
+    {
+     "a": "Four",
+     "pts": 25,
+     "credit": "One Direction (2014)"
+    },
+    {
+     "a": "Made in the A.M.",
+     "pts": 25,
+     "aka": [
+      "made in the am"
+     ],
+     "credit": "One Direction (2015)"
+    },
+    {
+     "a": "Fine Line",
+     "pts": 25,
+     "credit": "Harry (2019)"
+    },
+    {
+     "a": "Harry's House",
+     "pts": 25,
+     "aka": [
+      "harrys house"
+     ],
+     "credit": "Harry (2022)"
+    },
+    {
+     "a": "Harry Styles",
+     "pts": 40,
+     "credit": "Harry's first album (2017)"
+    },
+    {
+     "a": "Flicker",
+     "pts": 40,
+     "credit": "Niall (2017)"
+    },
+    {
+     "a": "Heartbreak Weather",
+     "pts": 40,
+     "credit": "Niall (2020)"
+    },
+    {
+     "a": "Mind of Mine",
+     "pts": 40,
+     "credit": "Zayn (2016)"
+    },
+    {
+     "a": "Walls",
+     "pts": 40,
+     "credit": "Louis (2020)"
+    },
+    {
+     "a": "LP1",
+     "pts": 40,
+     "credit": "Liam (2019)"
+    },
+    {
+     "a": "Kiss All the Time. Disco, Occasionally.",
+     "pts": 60,
+     "aka": [
+      "kiss all the time",
+      "kiss all the time disco occasionally"
+     ],
+     "credit": "Harry (2026)"
+    },
+    {
+     "a": "The Show",
+     "pts": 60,
+     "credit": "Niall (2023)"
+    },
+    {
+     "a": "Faith in the Future",
+     "pts": 60,
+     "credit": "Louis (2022)"
+    },
+    {
+     "a": "Icarus Falls",
+     "pts": 60,
+     "credit": "Zayn (2018)"
+    },
+    {
+     "a": "Nobody Is Listening",
+     "pts": 60,
+     "credit": "Zayn (2021)"
+    },
+    {
+     "a": "Room Under the Stairs",
+     "pts": 80,
+     "credit": "Zayn (2024)"
+    },
+    {
+     "a": "Dinner Party",
+     "pts": 80,
+     "credit": "Niall (2026)"
+    },
+    {
+     "a": "How Did I Get Here?",
+     "pts": 80,
+     "aka": [
+      "how did i get here"
+     ],
+     "credit": "Louis (2026)"
+    },
+    {
+     "a": "Konnakol",
+     "pts": 80,
+     "credit": "Zayn (2026)"
+    },
+    {
+     "a": "First Time",
+     "pts": 100,
+     "credit": "Liam's EP (2018)"
+    }
+   ],
+   "decoys": [
+    "Pillowtalk",
+    "Night Changes",
+    "As It Was",
+    "This Is Us",
+    "Live"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a tour by 1D or any of the boys solo",
+   "pool": "own",
+   "why": "that's not one of their tours!!",
+   "nope": {
+    "Eras Tour": "that's Taylor!!",
+    "The Eras Tour": "that's Taylor!!"
+   },
+   "answers": [
+    {
+     "a": "Love On Tour",
+     "pts": 10,
+     "credit": "Harry (2021–23)"
+    },
+    {
+     "a": "Where We Are Tour",
+     "pts": 25,
+     "aka": [
+      "where we are"
+     ],
+     "credit": "One Direction (2014), stadiums!!"
+    },
+    {
+     "a": "On the Road Again Tour",
+     "pts": 25,
+     "aka": [
+      "on the road again",
+      "otra"
+     ],
+     "credit": "One Direction (2015)"
+    },
+    {
+     "a": "Take Me Home Tour",
+     "pts": 25,
+     "aka": [
+      "take me home tour"
+     ],
+     "credit": "One Direction (2013)"
+    },
+    {
+     "a": "Up All Night Tour",
+     "pts": 25,
+     "aka": [
+      "up all night tour"
+     ],
+     "credit": "One Direction (2011–12)"
+    },
+    {
+     "a": "Harry Styles: Live on Tour",
+     "pts": 40,
+     "aka": [
+      "harry styles live on tour",
+      "live on tour"
+     ],
+     "credit": "Harry (2017–18)"
+    },
+    {
+     "a": "Flicker World Tour",
+     "pts": 40,
+     "aka": [
+      "flicker tour"
+     ],
+     "credit": "Niall (2018)"
+    },
+    {
+     "a": "The Show: Live on Tour",
+     "pts": 40,
+     "aka": [
+      "the show live on tour",
+      "the show tour"
+     ],
+     "credit": "Niall (2024)"
+    },
+    {
+     "a": "Faith in the Future World Tour",
+     "pts": 40,
+     "aka": [
+      "faith in the future tour"
+     ],
+     "credit": "Louis (2023–24)"
+    },
+    {
+     "a": "Louis Tomlinson World Tour",
+     "pts": 40,
+     "credit": "Louis (2020–22)"
+    },
+    {
+     "a": "Dinner Party: Live on Tour",
+     "pts": 60,
+     "aka": [
+      "dinner party tour",
+      "dinner party live on tour"
+     ],
+     "credit": "Niall (2026–27)"
+    },
+    {
+     "a": "Flicker Sessions",
+     "pts": 60,
+     "credit": "Niall (2017)"
+    },
+    {
+     "a": "The X Factor Live Tour",
+     "pts": 60,
+     "aka": [
+      "x factor tour",
+      "x factor live tour"
+     ],
+     "credit": "2011, with the other finalists"
+    },
+    {
+     "a": "Stairway to the Sky Tour",
+     "pts": 60,
+     "aka": [
+      "stairway to the sky"
+     ],
+     "credit": "Zayn (2024)"
+    },
+    {
+     "a": "How Did We Get Here? World Tour",
+     "pts": 80,
+     "aka": [
+      "how did we get here tour",
+      "how did i get here tour"
+     ],
+     "credit": "Louis (2026)"
+    },
+    {
+     "a": "Nice to Meet Ya Tour",
+     "pts": 80,
+     "aka": [
+      "nice to meet ya"
+     ],
+     "credit": "Niall (2020), sadly cancelled :("
+    },
+    {
+     "a": "Better with U Tour",
+     "pts": 100,
+     "aka": [
+      "better with u"
+     ],
+     "credit": "1D OPENED for Big Time Rush (2012)!!"
+    },
+    {
+     "a": "Away from Home Festival",
+     "pts": 100,
+     "aka": [
+      "away from home"
+     ],
+     "credit": "Louis's own festival (2019)"
+    }
+   ],
+   "decoys": [
+    "Eras Tour",
+    "The Eras Tour"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a pop star known by just ONE name (Zayn counts!!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a one-name pop star we know!!",
+   "nope": {
+    "Harry": "he has a last name lol!!",
+    "Niall": "he has a last name lol!!",
+    "Louis": "he has a last name lol!!",
+    "Liam": "he has a last name lol!!",
+    "Taylor Swift": "two names!!",
+    "Lady Gaga": "two words!! (Gaga alone? we'll allow it)"
+   },
+   "answers": [
+    {
+     "a": "Rihanna",
+     "pts": 10
+    },
+    {
+     "a": "Zayn",
+     "pts": 25,
+     "credit": "ZAYN!! ♥"
+    },
+    {
+     "a": "Adele",
+     "pts": 25
+    },
+    {
+     "a": "Beyoncé",
+     "pts": 25,
+     "aka": [
+      "beyonce"
+     ]
+    },
+    {
+     "a": "Madonna",
+     "pts": 25
+    },
+    {
+     "a": "Shakira",
+     "pts": 25
+    },
+    {
+     "a": "Cher",
+     "pts": 25
+    },
+    {
+     "a": "Prince",
+     "pts": 25
+    },
+    {
+     "a": "Drake",
+     "pts": 25
+    },
+    {
+     "a": "Usher",
+     "pts": 25
+    },
+    {
+     "a": "Sia",
+     "pts": 40
+    },
+    {
+     "a": "Lizzo",
+     "pts": 40
+    },
+    {
+     "a": "Lorde",
+     "pts": 40
+    },
+    {
+     "a": "Rosalía",
+     "pts": 40,
+     "aka": [
+      "rosalia"
+     ]
+    },
+    {
+     "a": "Halsey",
+     "pts": 40
+    },
+    {
+     "a": "Seal",
+     "pts": 40
+    },
+    {
+     "a": "Sting",
+     "pts": 40
+    },
+    {
+     "a": "Björk",
+     "pts": 40,
+     "aka": [
+      "bjork"
+     ]
+    },
+    {
+     "a": "Pink",
+     "pts": 40,
+     "aka": [
+      "p!nk"
+     ]
+    },
+    {
+     "a": "Aaliyah",
+     "pts": 40
+    },
+    {
+     "a": "Kesha",
+     "pts": 40,
+     "aka": [
+      "ke$ha"
+     ]
+    },
+    {
+     "a": "Raye",
+     "pts": 40
+    },
+    {
+     "a": "Dido",
+     "pts": 40
+    },
+    {
+     "a": "Enya",
+     "pts": 40
+    },
+    {
+     "a": "SZA",
+     "pts": 40
+    },
+    {
+     "a": "Lisa",
+     "pts": 40,
+     "credit": "Blackpink"
+    },
+    {
+     "a": "Jennie",
+     "pts": 40,
+     "credit": "Blackpink"
+    },
+    {
+     "a": "Rosé",
+     "pts": 40,
+     "aka": [
+      "rose"
+     ],
+     "credit": "Blackpink"
+    },
+    {
+     "a": "Jungkook",
+     "pts": 40,
+     "aka": [
+      "jung kook"
+     ],
+     "credit": "BTS"
+    },
+    {
+     "a": "Jimin",
+     "pts": 40,
+     "credit": "BTS"
+    },
+    {
+     "a": "Akon",
+     "pts": 40
+    },
+    {
+     "a": "Pitbull",
+     "pts": 40
+    },
+    {
+     "a": "Eminem",
+     "pts": 40
+    },
+    {
+     "a": "Nelly",
+     "pts": 40
+    },
+    {
+     "a": "Stormzy",
+     "pts": 40
+    },
+    {
+     "a": "Kylie",
+     "pts": 40,
+     "credit": "Kylie Minogue"
+    },
+    {
+     "a": "Cheryl",
+     "pts": 40,
+     "credit": "X Factor judge in 1D's year!!"
+    },
+    {
+     "a": "Elvis",
+     "pts": 40
+    },
+    {
+     "a": "Sade",
+     "pts": 40
+    },
+    {
+     "a": "Avicii",
+     "pts": 40
+    },
+    {
+     "a": "Marshmello",
+     "pts": 40
+    },
+    {
+     "a": "Zedd",
+     "pts": 40,
+     "credit": "made \"Get Low\" with LIAM!!"
+    },
+    {
+     "a": "Kygo",
+     "pts": 40
+    },
+    {
+     "a": "Diplo",
+     "pts": 40
+    },
+    {
+     "a": "Fergie",
+     "pts": 40
+    },
+    {
+     "a": "Bono",
+     "pts": 40
+    },
+    {
+     "a": "Moby",
+     "pts": 60
+    },
+    {
+     "a": "Ciara",
+     "pts": 60
+    },
+    {
+     "a": "Brandy",
+     "pts": 60
+    },
+    {
+     "a": "Monica",
+     "pts": 60
+    },
+    {
+     "a": "Ashanti",
+     "pts": 60
+    },
+    {
+     "a": "Jewel",
+     "pts": 60
+    },
+    {
+     "a": "Selena",
+     "pts": 60,
+     "credit": "the Tejano queen"
+    },
+    {
+     "a": "Doechii",
+     "pts": 60
+    },
+    {
+     "a": "Tyla",
+     "pts": 60
+    },
+    {
+     "a": "Rema",
+     "pts": 60
+    },
+    {
+     "a": "Wizkid",
+     "pts": 60
+    },
+    {
+     "a": "Davido",
+     "pts": 60
+    },
+    {
+     "a": "Anitta",
+     "pts": 60
+    },
+    {
+     "a": "Maluma",
+     "pts": 60
+    },
+    {
+     "a": "Ozuna",
+     "pts": 60
+    },
+    {
+     "a": "Ne-Yo",
+     "pts": 60,
+     "aka": [
+      "ne yo",
+      "neyo"
+     ]
+    },
+    {
+     "a": "Ludacris",
+     "pts": 60
+    },
+    {
+     "a": "Logic",
+     "pts": 60
+    },
+    {
+     "a": "Shaggy",
+     "pts": 60
+    },
+    {
+     "a": "Sisqó",
+     "pts": 60,
+     "aka": [
+      "sisqo"
+     ]
+    },
+    {
+     "a": "Robyn",
+     "pts": 60
+    },
+    {
+     "a": "Duffy",
+     "pts": 60
+    },
+    {
+     "a": "Lulu",
+     "pts": 60
+    },
+    {
+     "a": "Mika",
+     "pts": 60
+    },
+    {
+     "a": "Labrinth",
+     "pts": 60
+    },
+    {
+     "a": "Dave",
+     "pts": 60
+    },
+    {
+     "a": "Nena",
+     "pts": 60
+    },
+    {
+     "a": "Stromae",
+     "pts": 60
+    },
+    {
+     "a": "Tiësto",
+     "pts": 60,
+     "aka": [
+      "tiesto"
+     ]
+    },
+    {
+     "a": "Skrillex",
+     "pts": 60
+    },
+    {
+     "a": "Lauv",
+     "pts": 60
+    },
+    {
+     "a": "Mabel",
+     "pts": 60
+    },
+    {
+     "a": "Tinashe",
+     "pts": 60
+    },
+    {
+     "a": "Normani",
+     "pts": 60,
+     "credit": "Fifth Harmony"
+    },
+    {
+     "a": "Kelis",
+     "pts": 60
+    },
+    {
+     "a": "Estelle",
+     "pts": 60
+    },
+    {
+     "a": "Pharrell",
+     "pts": 60
+    },
+    {
+     "a": "V",
+     "pts": 60,
+     "credit": "BTS"
+    },
+    {
+     "a": "Mýa",
+     "pts": 80,
+     "aka": [
+      "mya"
+     ]
+    },
+    {
+     "a": "Liberace",
+     "pts": 80
+    },
+    {
+     "a": "Donovan",
+     "pts": 80
+    },
+    {
+     "a": "Falco",
+     "pts": 80
+    },
+    {
+     "a": "Ruel",
+     "pts": 80
+    },
+    {
+     "a": "Anastacia",
+     "pts": 80
+    },
+    {
+     "a": "Jamelia",
+     "pts": 80
+    },
+    {
+     "a": "Alizée",
+     "pts": 100,
+     "aka": [
+      "alizee"
+     ]
+    }
+   ],
+   "decoys": [
+    "Harry",
+    "Niall",
+    "Louis",
+    "Liam",
+    "Taylor Swift",
+    "Lady Gaga"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1327 @@
+{
+ "quiz": 22,
+ "date": "2026-12-30",
+ "questions": [
+  {
+   "host": "harry",
+   "prompt": "name a song from Harry's House",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's not on Harry's House!!",
+   "nope": {
+    "Watermelon Sugar": "that's Fine Line!!",
+    "Golden": "that's Fine Line!!",
+    "Adore You": "that's Fine Line!!",
+    "Sign of the Times": "that's his first album!!"
+   },
+   "answers": [
+    {
+     "a": "As It Was",
+     "pts": 10,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Music for a Sushi Restaurant",
+     "pts": 25,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Late Night Talking",
+     "pts": 25,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Grapejuice",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daylight",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Matilda",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Cinema",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Boyfriends",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Little Freak",
+     "pts": 60,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Daydreaming",
+     "pts": 60,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Keep Driving",
+     "pts": 60,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Love of My Life",
+     "pts": 60,
+     "credit": "Harry Styles · Harry's House (2022)"
+    }
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a Fleetwood Mac song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that Fleetwood Mac??",
+   "dictLine": "that's {by}, not Fleetwood Mac!!",
+   "nope": {
+    "Edge of Seventeen": "that's Stevie Nicks SOLO!!",
+    "Stand Back": "that's Stevie Nicks SOLO!!",
+    "Leather and Lace": "that's Stevie Nicks SOLO!!",
+    "Stop Draggin' My Heart Around": "that's Stevie Nicks SOLO!!",
+    "Go Insane": "that's Lindsey Buckingham SOLO!!",
+    "Hotel California": "that's the Eagles!!"
+   },
+   "answers": [
+    {
+     "a": "Dreams",
+     "pts": 10
+    },
+    {
+     "a": "Go Your Own Way",
+     "pts": 25
+    },
+    {
+     "a": "The Chain",
+     "pts": 25
+    },
+    {
+     "a": "Landslide",
+     "pts": 25
+    },
+    {
+     "a": "Rhiannon",
+     "pts": 25
+    },
+    {
+     "a": "Everywhere",
+     "pts": 40
+    },
+    {
+     "a": "Little Lies",
+     "pts": 40
+    },
+    {
+     "a": "Don't Stop",
+     "pts": 40,
+     "aka": [
+      "dont stop"
+     ]
+    },
+    {
+     "a": "Gypsy",
+     "pts": 40
+    },
+    {
+     "a": "Sara",
+     "pts": 40
+    },
+    {
+     "a": "Tusk",
+     "pts": 40
+    },
+    {
+     "a": "Songbird",
+     "pts": 40
+    },
+    {
+     "a": "Seven Wonders",
+     "pts": 40
+    },
+    {
+     "a": "Never Going Back Again",
+     "pts": 40
+    },
+    {
+     "a": "Hold Me",
+     "pts": 40
+    },
+    {
+     "a": "Say You Love Me",
+     "pts": 40
+    },
+    {
+     "a": "You Make Loving Fun",
+     "pts": 40
+    },
+    {
+     "a": "Silver Springs",
+     "pts": 40
+    },
+    {
+     "a": "Gold Dust Woman",
+     "pts": 40
+    },
+    {
+     "a": "Big Love",
+     "pts": 60
+    },
+    {
+     "a": "Albatross",
+     "pts": 60
+    },
+    {
+     "a": "Oh Well",
+     "pts": 60
+    },
+    {
+     "a": "Black Magic Woman",
+     "pts": 60,
+     "credit": "Peter Green wrote it before Santana!!"
+    },
+    {
+     "a": "Man of the World",
+     "pts": 60
+    },
+    {
+     "a": "Need Your Love So Bad",
+     "pts": 60
+    },
+    {
+     "a": "Over My Head",
+     "pts": 60
+    },
+    {
+     "a": "Second Hand News",
+     "pts": 60
+    },
+    {
+     "a": "I Don't Want to Know",
+     "pts": 60,
+     "aka": [
+      "i dont want to know"
+     ]
+    },
+    {
+     "a": "Think About Me",
+     "pts": 60
+    },
+    {
+     "a": "Hypnotized",
+     "pts": 60
+    },
+    {
+     "a": "Monday Morning",
+     "pts": 60
+    },
+    {
+     "a": "Storms",
+     "pts": 60
+    },
+    {
+     "a": "Tango in the Night",
+     "pts": 60
+    },
+    {
+     "a": "Family Man",
+     "pts": 80
+    },
+    {
+     "a": "Isn't It Midnight",
+     "pts": 80,
+     "aka": [
+      "isnt it midnight"
+     ]
+    },
+    {
+     "a": "As Long as You Follow",
+     "pts": 80
+    },
+    {
+     "a": "Save Me",
+     "pts": 80
+    },
+    {
+     "a": "Say You Will",
+     "pts": 80
+    },
+    {
+     "a": "Warm Ways",
+     "pts": 80
+    },
+    {
+     "a": "Sentimental Lady",
+     "pts": 80
+    },
+    {
+     "a": "Sisters of the Moon",
+     "pts": 80
+    },
+    {
+     "a": "Brown Eyes",
+     "pts": 80
+    },
+    {
+     "a": "Over & Over",
+     "pts": 80,
+     "aka": [
+      "over and over"
+     ]
+    },
+    {
+     "a": "Oh Diane",
+     "pts": 80
+    },
+    {
+     "a": "Mystified",
+     "pts": 80
+    },
+    {
+     "a": "Caroline",
+     "pts": 80
+    },
+    {
+     "a": "Paper Doll",
+     "pts": 80
+    },
+    {
+     "a": "Rattlesnake Shake",
+     "pts": 80
+    },
+    {
+     "a": "The Green Manalishi (With the Two Prong Crown)",
+     "pts": 80,
+     "aka": [
+      "the green manalishi",
+      "green manalishi"
+     ]
+    },
+    {
+     "a": "Bare Trees",
+     "pts": 80
+    },
+    {
+     "a": "Peacekeeper",
+     "pts": 100
+    },
+    {
+     "a": "That's All for Everyone",
+     "pts": 100
+    },
+    {
+     "a": "The Ledge",
+     "pts": 100
+    },
+    {
+     "a": "Walk a Thin Line",
+     "pts": 100
+    },
+    {
+     "a": "Beautiful Child",
+     "pts": 100
+    },
+    {
+     "a": "Never Forget",
+     "pts": 100
+    },
+    {
+     "a": "Straight Back",
+     "pts": 100
+    },
+    {
+     "a": "Eyes of the World",
+     "pts": 100
+    },
+    {
+     "a": "Can't Go Back",
+     "pts": 100
+    },
+    {
+     "a": "Book of Love",
+     "pts": 100
+    },
+    {
+     "a": "Wish You Were Here",
+     "pts": 100
+    },
+    {
+     "a": "Welcome to the Room...Sara",
+     "pts": 100,
+     "aka": [
+      "welcome to the room sara"
+     ]
+    },
+    {
+     "a": "When I See You Again",
+     "pts": 100
+    },
+    {
+     "a": "You and I, Part II",
+     "pts": 100,
+     "aka": [
+      "you and i part ii",
+      "you and i part 2"
+     ]
+    },
+    {
+     "a": "Love Shines",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Edge of Seventeen",
+    "Stand Back",
+    "Leather and Lace",
+    "Stop Draggin' My Heart Around",
+    "Go Insane",
+    "Hotel California"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a word that rhymes with \"Styles\"",
+   "pool": "own",
+   "why": "doesn't rhyme with Styles!!",
+   "nope": {
+    "Styles": "lol, a different word pls!!",
+    "Harry": "cute, but no!!",
+    "Style": "that's Taylor's song lol (no S!!)"
+   },
+   "answers": [
+    {
+     "a": "Smiles",
+     "pts": 10,
+     "aka": [
+      "smile"
+     ]
+    },
+    {
+     "a": "Miles",
+     "pts": 25,
+     "aka": [
+      "mile"
+     ]
+    },
+    {
+     "a": "Files",
+     "pts": 25,
+     "aka": [
+      "file"
+     ]
+    },
+    {
+     "a": "Tiles",
+     "pts": 25,
+     "aka": [
+      "tile"
+     ]
+    },
+    {
+     "a": "Piles",
+     "pts": 25,
+     "aka": [
+      "pile"
+     ]
+    },
+    {
+     "a": "Aisles",
+     "pts": 40,
+     "aka": [
+      "aisle"
+     ]
+    },
+    {
+     "a": "Isles",
+     "pts": 40,
+     "aka": [
+      "isle"
+     ],
+     "credit": "the British Isles!!"
+    },
+    {
+     "a": "Dials",
+     "pts": 40,
+     "aka": [
+      "dial"
+     ]
+    },
+    {
+     "a": "Trials",
+     "pts": 40,
+     "aka": [
+      "trial"
+     ]
+    },
+    {
+     "a": "Profiles",
+     "pts": 40,
+     "aka": [
+      "profile"
+     ]
+    },
+    {
+     "a": "Crocodiles",
+     "pts": 40,
+     "aka": [
+      "crocodile"
+     ]
+    },
+    {
+     "a": "Whiles",
+     "pts": 40,
+     "aka": [
+      "while",
+      "awhile"
+     ]
+    },
+    {
+     "a": "Vials",
+     "pts": 60,
+     "aka": [
+      "vial"
+     ]
+    },
+    {
+     "a": "Wiles",
+     "pts": 60,
+     "aka": [
+      "wile"
+     ]
+    },
+    {
+     "a": "Denials",
+     "pts": 60,
+     "aka": [
+      "denial"
+     ]
+    },
+    {
+     "a": "Exiles",
+     "pts": 60,
+     "aka": [
+      "exile"
+     ]
+    },
+    {
+     "a": "Reptiles",
+     "pts": 60,
+     "aka": [
+      "reptile"
+     ]
+    },
+    {
+     "a": "Missiles",
+     "pts": 60,
+     "aka": [
+      "missile"
+     ],
+     "credit": "American pronunciation!!"
+    },
+    {
+     "a": "Compiles",
+     "pts": 60,
+     "aka": [
+      "compile"
+     ]
+    },
+    {
+     "a": "Giles",
+     "pts": 60,
+     "credit": "as in Giles from Buffy"
+    },
+    {
+     "a": "Biles",
+     "pts": 60,
+     "credit": "as in Simone!!"
+    },
+    {
+     "a": "Nile's",
+     "pts": 60,
+     "aka": [
+      "niles",
+      "nile"
+     ],
+     "credit": "lol"
+    },
+    {
+     "a": "Juveniles",
+     "pts": 80,
+     "aka": [
+      "juvenile"
+     ]
+    },
+    {
+     "a": "Turnstiles",
+     "pts": 80,
+     "aka": [
+      "turnstile"
+     ]
+    },
+    {
+     "a": "Stockpiles",
+     "pts": 80,
+     "aka": [
+      "stockpile"
+     ]
+    },
+    {
+     "a": "Textiles",
+     "pts": 80,
+     "aka": [
+      "textile"
+     ]
+    },
+    {
+     "a": "Mobiles",
+     "pts": 80,
+     "aka": [
+      "mobile"
+     ],
+     "credit": "British pronunciation!!"
+    },
+    {
+     "a": "Domiciles",
+     "pts": 80,
+     "aka": [
+      "domicile"
+     ]
+    },
+    {
+     "a": "Rank and files",
+     "pts": 80,
+     "aka": [
+      "rank and file"
+     ]
+    },
+    {
+     "a": "Defiles",
+     "pts": 100,
+     "aka": [
+      "defile"
+     ]
+    },
+    {
+     "a": "Beguiles",
+     "pts": 100,
+     "aka": [
+      "beguile"
+     ]
+    },
+    {
+     "a": "Reconciles",
+     "pts": 100,
+     "aka": [
+      "reconcile"
+     ]
+    },
+    {
+     "a": "Rials",
+     "pts": 100,
+     "aka": [
+      "rial"
+     ]
+    },
+    {
+     "a": "Senile",
+     "pts": 100,
+     "aka": [
+      "seniles"
+     ]
+    }
+   ],
+   "decoys": [
+    "Styles",
+    "Harry",
+    "Style"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a Harry Potter character",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in Harry Potter!!",
+   "nope": {
+    "Harry Styles": "WRONG HARRY lol ♥",
+    "Gandalf": "that's Lord of the Rings!!",
+    "Frodo": "that's Lord of the Rings!!",
+    "Edward Cullen": "that's Twilight!! (same actor as Cedric tho)",
+    "Daniel Radcliffe": "the ACTOR!! character pls",
+    "Emma Watson": "the ACTOR!! character pls",
+    "Rupert Grint": "the ACTOR!! character pls"
+   },
+   "answers": [
+    {
+     "a": "Harry Potter",
+     "pts": 10,
+     "aka": [
+      "harry"
+     ],
+     "credit": "lol, HARRY!!"
+    },
+    {
+     "a": "Hermione Granger",
+     "pts": 25,
+     "aka": [
+      "hermione"
+     ]
+    },
+    {
+     "a": "Ron Weasley",
+     "pts": 25,
+     "aka": [
+      "ron"
+     ]
+    },
+    {
+     "a": "Albus Dumbledore",
+     "pts": 25,
+     "aka": [
+      "dumbledore"
+     ]
+    },
+    {
+     "a": "Lord Voldemort",
+     "pts": 25,
+     "aka": [
+      "voldemort",
+      "tom riddle",
+      "he who must not be named",
+      "you know who"
+     ]
+    },
+    {
+     "a": "Severus Snape",
+     "pts": 25,
+     "aka": [
+      "snape"
+     ]
+    },
+    {
+     "a": "Rubeus Hagrid",
+     "pts": 25,
+     "aka": [
+      "hagrid"
+     ]
+    },
+    {
+     "a": "Draco Malfoy",
+     "pts": 25,
+     "aka": [
+      "draco",
+      "malfoy"
+     ]
+    },
+    {
+     "a": "Sirius Black",
+     "pts": 40,
+     "aka": [
+      "sirius"
+     ]
+    },
+    {
+     "a": "Dobby",
+     "pts": 40
+    },
+    {
+     "a": "Neville Longbottom",
+     "pts": 40,
+     "aka": [
+      "neville"
+     ]
+    },
+    {
+     "a": "Luna Lovegood",
+     "pts": 40,
+     "aka": [
+      "luna"
+     ]
+    },
+    {
+     "a": "Ginny Weasley",
+     "pts": 40,
+     "aka": [
+      "ginny"
+     ]
+    },
+    {
+     "a": "Fred Weasley",
+     "pts": 40,
+     "aka": [
+      "fred"
+     ]
+    },
+    {
+     "a": "George Weasley",
+     "pts": 40,
+     "aka": [
+      "george"
+     ]
+    },
+    {
+     "a": "Bellatrix Lestrange",
+     "pts": 40,
+     "aka": [
+      "bellatrix"
+     ]
+    },
+    {
+     "a": "Minerva McGonagall",
+     "pts": 40,
+     "aka": [
+      "mcgonagall",
+      "professor mcgonagall"
+     ]
+    },
+    {
+     "a": "Remus Lupin",
+     "pts": 40,
+     "aka": [
+      "lupin"
+     ]
+    },
+    {
+     "a": "Dolores Umbridge",
+     "pts": 40,
+     "aka": [
+      "umbridge"
+     ]
+    },
+    {
+     "a": "Cedric Diggory",
+     "pts": 40,
+     "aka": [
+      "cedric"
+     ],
+     "credit": "played by Robert Pattinson!!"
+    },
+    {
+     "a": "Hedwig",
+     "pts": 40
+    },
+    {
+     "a": "Lucius Malfoy",
+     "pts": 60,
+     "aka": [
+      "lucius"
+     ]
+    },
+    {
+     "a": "Cho Chang",
+     "pts": 60
+    },
+    {
+     "a": "Peter Pettigrew",
+     "pts": 60,
+     "aka": [
+      "wormtail",
+      "pettigrew"
+     ]
+    },
+    {
+     "a": "Mad-Eye Moody",
+     "pts": 60,
+     "aka": [
+      "mad eye moody",
+      "alastor moody"
+     ]
+    },
+    {
+     "a": "Nymphadora Tonks",
+     "pts": 60,
+     "aka": [
+      "tonks"
+     ]
+    },
+    {
+     "a": "Molly Weasley",
+     "pts": 60
+    },
+    {
+     "a": "Arthur Weasley",
+     "pts": 60
+    },
+    {
+     "a": "Percy Weasley",
+     "pts": 60
+    },
+    {
+     "a": "Lily Potter",
+     "pts": 60
+    },
+    {
+     "a": "James Potter",
+     "pts": 60
+    },
+    {
+     "a": "Petunia Dursley",
+     "pts": 60,
+     "aka": [
+      "aunt petunia"
+     ]
+    },
+    {
+     "a": "Vernon Dursley",
+     "pts": 60,
+     "aka": [
+      "uncle vernon"
+     ]
+    },
+    {
+     "a": "Dudley Dursley",
+     "pts": 60,
+     "aka": [
+      "dudley"
+     ]
+    },
+    {
+     "a": "Gilderoy Lockhart",
+     "pts": 60,
+     "aka": [
+      "lockhart"
+     ]
+    },
+    {
+     "a": "Quirinus Quirrell",
+     "pts": 60,
+     "aka": [
+      "quirrell",
+      "professor quirrell"
+     ]
+    },
+    {
+     "a": "Argus Filch",
+     "pts": 60,
+     "aka": [
+      "filch"
+     ]
+    },
+    {
+     "a": "Fawkes",
+     "pts": 60
+    },
+    {
+     "a": "Buckbeak",
+     "pts": 60
+    },
+    {
+     "a": "Scabbers",
+     "pts": 60
+    },
+    {
+     "a": "Nagini",
+     "pts": 60
+    },
+    {
+     "a": "Kreacher",
+     "pts": 60
+    },
+    {
+     "a": "Moaning Myrtle",
+     "pts": 60,
+     "aka": [
+      "myrtle"
+     ]
+    },
+    {
+     "a": "Nearly Headless Nick",
+     "pts": 60
+    },
+    {
+     "a": "Horace Slughorn",
+     "pts": 60,
+     "aka": [
+      "slughorn"
+     ]
+    },
+    {
+     "a": "Sybill Trelawney",
+     "pts": 60,
+     "aka": [
+      "trelawney"
+     ]
+    },
+    {
+     "a": "Filius Flitwick",
+     "pts": 60,
+     "aka": [
+      "flitwick"
+     ]
+    },
+    {
+     "a": "Viktor Krum",
+     "pts": 60,
+     "aka": [
+      "krum"
+     ]
+    },
+    {
+     "a": "Fleur Delacour",
+     "pts": 60,
+     "aka": [
+      "fleur"
+     ]
+    },
+    {
+     "a": "Gellert Grindelwald",
+     "pts": 60,
+     "aka": [
+      "grindelwald"
+     ]
+    },
+    {
+     "a": "Newt Scamander",
+     "pts": 60,
+     "aka": [
+      "newt"
+     ]
+    },
+    {
+     "a": "Rita Skeeter",
+     "pts": 60
+    },
+    {
+     "a": "Lavender Brown",
+     "pts": 60
+    },
+    {
+     "a": "Seamus Finnigan",
+     "pts": 60,
+     "aka": [
+      "seamus"
+     ],
+     "credit": "Irish!! (very Niall)"
+    },
+    {
+     "a": "Dean Thomas",
+     "pts": 60
+    },
+    {
+     "a": "Oliver Wood",
+     "pts": 60
+    },
+    {
+     "a": "Vincent Crabbe",
+     "pts": 60,
+     "aka": [
+      "crabbe"
+     ]
+    },
+    {
+     "a": "Gregory Goyle",
+     "pts": 60,
+     "aka": [
+      "goyle"
+     ]
+    },
+    {
+     "a": "Garrick Ollivander",
+     "pts": 60,
+     "aka": [
+      "ollivander",
+      "mr ollivander"
+     ]
+    },
+    {
+     "a": "Bill Weasley",
+     "pts": 80
+    },
+    {
+     "a": "Charlie Weasley",
+     "pts": 80
+    },
+    {
+     "a": "Mrs Norris",
+     "pts": 80,
+     "aka": [
+      "mrs. norris"
+     ]
+    },
+    {
+     "a": "Crookshanks",
+     "pts": 80
+    },
+    {
+     "a": "Winky",
+     "pts": 80
+    },
+    {
+     "a": "Peeves",
+     "pts": 80
+    },
+    {
+     "a": "Pomona Sprout",
+     "pts": 80,
+     "aka": [
+      "professor sprout"
+     ]
+    },
+    {
+     "a": "Madam Hooch",
+     "pts": 80
+    },
+    {
+     "a": "Madam Pomfrey",
+     "pts": 80
+    },
+    {
+     "a": "Aberforth Dumbledore",
+     "pts": 80,
+     "aka": [
+      "aberforth"
+     ]
+    },
+    {
+     "a": "Kingsley Shacklebolt",
+     "pts": 80,
+     "aka": [
+      "kingsley"
+     ]
+    },
+    {
+     "a": "Cornelius Fudge",
+     "pts": 80,
+     "aka": [
+      "fudge"
+     ]
+    },
+    {
+     "a": "Lee Jordan",
+     "pts": 80
+    },
+    {
+     "a": "Pansy Parkinson",
+     "pts": 80
+    },
+    {
+     "a": "Narcissa Malfoy",
+     "pts": 80
+    },
+    {
+     "a": "Scorpius Malfoy",
+     "pts": 80
+    },
+    {
+     "a": "Albus Severus Potter",
+     "pts": 80
+    },
+    {
+     "a": "Teddy Lupin",
+     "pts": 80
+    },
+    {
+     "a": "Griphook",
+     "pts": 80
+    },
+    {
+     "a": "Fluffy",
+     "pts": 80
+    },
+    {
+     "a": "Aragog",
+     "pts": 80
+    },
+    {
+     "a": "Norbert",
+     "pts": 80
+    },
+    {
+     "a": "Firenze",
+     "pts": 80
+    },
+    {
+     "a": "Grawp",
+     "pts": 80
+    },
+    {
+     "a": "Barty Crouch",
+     "pts": 80
+    },
+    {
+     "a": "Madame Maxime",
+     "pts": 80
+    },
+    {
+     "a": "Colin Creevey",
+     "pts": 80
+    },
+    {
+     "a": "Bathilda Bagshot",
+     "pts": 100
+    },
+    {
+     "a": "Xenophilius Lovegood",
+     "pts": 100
+    },
+    {
+     "a": "Mundungus Fletcher",
+     "pts": 100
+    },
+    {
+     "a": "Igor Karkaroff",
+     "pts": 100
+    },
+    {
+     "a": "Gregorovitch",
+     "pts": 100
+    },
+    {
+     "a": "Hokey",
+     "pts": 100
+    },
+    {
+     "a": "Bane",
+     "pts": 100
+    },
+    {
+     "a": "Errol",
+     "pts": 100
+    },
+    {
+     "a": "Pigwidgeon",
+     "pts": 100,
+     "aka": [
+      "pig"
+     ]
+    },
+    {
+     "a": "Dennis Creevey",
+     "pts": 100
+    },
+    {
+     "a": "Ernie Macmillan",
+     "pts": 100
+    },
+    {
+     "a": "Hannah Abbott",
+     "pts": 100
+    },
+    {
+     "a": "Romilda Vane",
+     "pts": 100
+    },
+    {
+     "a": "Marcus Flint",
+     "pts": 100
+    },
+    {
+     "a": "Cormac McLaggen",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Harry Styles",
+    "Gandalf",
+    "Frodo",
+    "Edward Cullen",
+    "Daniel Radcliffe",
+    "Emma Watson",
+    "Rupert Grint"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name someone Taylor Swift has dated",
+   "pool": "own",
+   "dict": "people",
+   "why": "not one of Taylor's exes (that we know of)!!",
+   "nope": {
+    "Ed Sheeran": "just friends!!",
+    "Selena Gomez": "BFF!!",
+    "Karlie Kloss": "just friends!!",
+    "Kanye West": "LOL no",
+    "Zac Efron": "just rumours!!",
+    "Niall Horan": "just rumours lol",
+    "Louis Tomlinson": "lol no",
+    "Lucas Till": "never confirmed!!",
+    "Cory Monteith": "never confirmed!!"
+   },
+   "answers": [
+    {
+     "a": "Harry Styles",
+     "pts": 10,
+     "aka": [
+      "harry"
+     ],
+     "credit": "HARRY!! (2012–13) \"Style\", anyone?"
+    },
+    {
+     "a": "Travis Kelce",
+     "pts": 25,
+     "credit": "engaged!! (2025)"
+    },
+    {
+     "a": "Joe Alwyn",
+     "pts": 25,
+     "credit": "2016–2023"
+    },
+    {
+     "a": "Calvin Harris",
+     "pts": 25,
+     "credit": "2015–16"
+    },
+    {
+     "a": "Tom Hiddleston",
+     "pts": 25,
+     "credit": "2016"
+    },
+    {
+     "a": "Jake Gyllenhaal",
+     "pts": 25,
+     "credit": "2010 (\"All Too Well\")"
+    },
+    {
+     "a": "Taylor Lautner",
+     "pts": 40,
+     "credit": "2009"
+    },
+    {
+     "a": "John Mayer",
+     "pts": 40,
+     "credit": "2009–10"
+    },
+    {
+     "a": "Joe Jonas",
+     "pts": 40,
+     "credit": "2008"
+    },
+    {
+     "a": "Matty Healy",
+     "pts": 40,
+     "credit": "2023 (briefly)"
+    },
+    {
+     "a": "Conor Kennedy",
+     "pts": 60,
+     "credit": "2012"
+    }
+   ],
+   "decoys": [
+    "Ed Sheeran",
+    "Selena Gomez",
+    "Karlie Kloss",
+    "Kanye West",
+    "Zac Efron",
+    "Niall Horan",
+    "Louis Tomlinson",
+    "Lucas Till",
+    "Cory Monteith"
+   ]
+  }
+ ]
+}

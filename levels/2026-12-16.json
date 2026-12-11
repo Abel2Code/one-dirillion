@@ -1,0 +1,923 @@
+{
+ "quiz": 8,
+ "date": "2026-12-16",
+ "questions": [
+  {
+   "host": "niall",
+   "prompt": "name a song from Up All Night",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that's on {album}!!",
+   "answers": [
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 10
+    },
+    {
+     "a": "Gotta Be You",
+     "pts": 25
+    },
+    {
+     "a": "One Thing",
+     "pts": 25
+    },
+    {
+     "a": "More Than This",
+     "pts": 40
+    },
+    {
+     "a": "Up All Night",
+     "pts": 40
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 40
+    },
+    {
+     "a": "Taken",
+     "pts": 40
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 40
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 40
+    },
+    {
+     "a": "Moments",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 60
+    },
+    {
+     "a": "Stand Up",
+     "pts": 80
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a Liam Payne solo song",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's {artist}, not Liam!!",
+   "answers": [
+    {
+     "a": "Strip That Down",
+     "pts": 10,
+     "credit": "Liam Payne · LP1 (2017) · with Quavo"
+    },
+    {
+     "a": "For You",
+     "pts": 25,
+     "credit": "Liam Payne · LP1 (2018) · with Rita Ora"
+    },
+    {
+     "a": "Familiar",
+     "pts": 25,
+     "credit": "Liam Payne · LP1 (2018) · with J Balvin"
+    },
+    {
+     "a": "Stack It Up",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2019) · with A Boogie wit da Hoodie"
+    },
+    {
+     "a": "Polaroid",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2018) · with Jonas Blue and Lennon Stella"
+    },
+    {
+     "a": "Get Low",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017) · with Zedd"
+    },
+    {
+     "a": "Bedroom Floor",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2017)"
+    },
+    {
+     "a": "All I Want (For Christmas)",
+     "pts": 40,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "First Time",
+     "pts": 40,
+     "credit": "Liam Payne · First Time (2018) · with French Montana"
+    },
+    {
+     "a": "Teardrops",
+     "pts": 40,
+     "credit": "Liam Payne · single (2024)"
+    },
+    {
+     "a": "Remember",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Heart Meet Break",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Hips Don't Lie",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Tell Your Friends",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Say It All",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Rude Hours",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Live Forever",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019) · with Cheat Codes"
+    },
+    {
+     "a": "Weekend",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Both Ways",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Naughty List",
+     "pts": 60,
+     "credit": "Liam Payne · single (2020) · with Dixie D'Amelio"
+    },
+    {
+     "a": "Midnight",
+     "pts": 80,
+     "credit": "Liam Payne · single (2020) · with Alesso (his song!)"
+    },
+    {
+     "a": "Sunshine",
+     "pts": 80,
+     "credit": "Liam Payne · single (2021)"
+    },
+    {
+     "a": "Hurting Me",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Before It Ends",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Down",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Trouble",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Nobody Else",
+     "pts": 100,
+     "credit": "Liam Payne · LP1 (2019)"
+    },
+    {
+     "a": "Home with You",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)"
+    },
+    {
+     "a": "Depend On It",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)"
+    },
+    {
+     "a": "Slow",
+     "pts": 100,
+     "credit": "Liam Payne · First Time (2018)"
+    },
+    {
+     "a": "Let It Snow, Let It Snow, Let It Snow",
+     "pts": 100,
+     "credit": "Liam Payne · single (2019)"
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a famous Harry (not Styles!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Harry we know!!",
+   "nope": {
+    "Harry Styles": "we said NOT Styles!! (nice try)",
+    "Harry": "first AND last name pls!!",
+    "Harry Edward Styles": "we said NOT Styles!! (nice try)"
+   },
+   "answers": [
+    {
+     "a": "Harry Potter",
+     "pts": 10,
+     "aka": [
+      "potter"
+     ]
+    },
+    {
+     "a": "Prince Harry",
+     "pts": 25,
+     "aka": [
+      "duke of sussex"
+     ]
+    },
+    {
+     "a": "Harry Kane",
+     "pts": 25
+    },
+    {
+     "a": "Harry Houdini",
+     "pts": 40,
+     "aka": [
+      "houdini"
+     ]
+    },
+    {
+     "a": "Harry Truman",
+     "pts": 40,
+     "aka": [
+      "harry s truman",
+      "truman"
+     ]
+    },
+    {
+     "a": "Harry Connick Jr.",
+     "pts": 40,
+     "aka": [
+      "harry connick",
+      "harry connick jr"
+     ]
+    },
+    {
+     "a": "Harry Maguire",
+     "pts": 40
+    },
+    {
+     "a": "Harry Judd",
+     "pts": 40,
+     "credit": "McFly's drummer!!"
+    },
+    {
+     "a": "Harry Osborn",
+     "pts": 40,
+     "credit": "Spider-Man's best friend"
+    },
+    {
+     "a": "Harry Hill",
+     "pts": 60
+    },
+    {
+     "a": "Harry Redknapp",
+     "pts": 60
+    },
+    {
+     "a": "Harry Belafonte",
+     "pts": 60
+    },
+    {
+     "a": "Harry Melling",
+     "pts": 60,
+     "credit": "Dudley in Harry Potter!!"
+    },
+    {
+     "a": "Harry Enfield",
+     "pts": 60
+    },
+    {
+     "a": "Harry Nilsson",
+     "pts": 60,
+     "aka": [
+      "nilsson"
+     ]
+    },
+    {
+     "a": "Harry Shum Jr.",
+     "pts": 60,
+     "aka": [
+      "harry shum"
+     ]
+    },
+    {
+     "a": "Harry Winston",
+     "pts": 60,
+     "credit": "the jeweller"
+    },
+    {
+     "a": "Harry Lewis",
+     "pts": 60,
+     "aka": [
+      "w2s"
+     ],
+     "credit": "the Sidemen"
+    },
+    {
+     "a": "Harry Jowsey",
+     "pts": 60,
+     "credit": "Too Hot to Handle"
+    },
+    {
+     "a": "Dirty Harry",
+     "pts": 60,
+     "aka": [
+      "harry callahan"
+     ]
+    },
+    {
+     "a": "Harry Wormwood",
+     "pts": 80,
+     "credit": "Matilda's dad!! (♪ Matilda)"
+    },
+    {
+     "a": "Harry Burns",
+     "pts": 80,
+     "credit": "When Harry Met Sally"
+    },
+    {
+     "a": "Harry Hart",
+     "pts": 80,
+     "credit": "Kingsman"
+    },
+    {
+     "a": "Harry Dean Stanton",
+     "pts": 80
+    },
+    {
+     "a": "Harry Shearer",
+     "pts": 80
+    },
+    {
+     "a": "Harry Hamlin",
+     "pts": 80
+    },
+    {
+     "a": "Harry Chapin",
+     "pts": 80
+    },
+    {
+     "a": "Harry Kewell",
+     "pts": 80
+    },
+    {
+     "a": "Harry Winks",
+     "pts": 80
+    },
+    {
+     "a": "Harry Lloyd",
+     "pts": 80
+    },
+    {
+     "a": "Harry Lennix",
+     "pts": 80
+    },
+    {
+     "a": "Harry Mack",
+     "pts": 80
+    },
+    {
+     "a": "Harry Selfridge",
+     "pts": 80,
+     "aka": [
+      "selfridge"
+     ]
+    },
+    {
+     "a": "Harry Ramsden",
+     "pts": 80
+    },
+    {
+     "a": "Harry Secombe",
+     "pts": 80
+    },
+    {
+     "a": "Harry Treadaway",
+     "pts": 100
+    },
+    {
+     "a": "Harry Hole",
+     "pts": 100
+    },
+    {
+     "a": "Harry Dresden",
+     "pts": 100
+    },
+    {
+     "a": "Harry Bosch",
+     "pts": 100
+    },
+    {
+     "a": "Harry Lime",
+     "pts": 100
+    },
+    {
+     "a": "Harry Goldenblatt",
+     "pts": 100
+    },
+    {
+     "a": "Harry Gregson-Williams",
+     "pts": 100
+    },
+    {
+     "a": "Harry Corbett",
+     "pts": 100
+    },
+    {
+     "a": "Harry Vardon",
+     "pts": 100
+    },
+    {
+     "a": "Harry McVeigh",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Harry Styles",
+    "Harry",
+    "Harry Edward Styles"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a member of Little Mix, 5SOS, The Wanted or JLS",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in Little Mix, 5SOS, The Wanted or JLS!!",
+   "nope": {
+    "Harry Judd": "that's McFly!!",
+    "Tom Fletcher": "that's McFly!! (he co-wrote 1D songs tho)",
+    "Danny Jones": "that's McFly!!",
+    "Dougie Poynter": "that's McFly!!",
+    "Matt Willis": "that's Busted!!",
+    "James Bourne": "that's Busted!!",
+    "Cher Lloyd": "solo!! (X Factor 2010, with 1D)"
+   },
+   "answers": [
+    {
+     "a": "Perrie Edwards",
+     "pts": 10,
+     "aka": [
+      "perrie"
+     ],
+     "credit": "Little Mix · was engaged to Zayn!!"
+    },
+    {
+     "a": "Jesy Nelson",
+     "pts": 25,
+     "aka": [
+      "jesy"
+     ],
+     "credit": "Little Mix"
+    },
+    {
+     "a": "Jade Thirlwall",
+     "pts": 25,
+     "aka": [
+      "jade"
+     ],
+     "credit": "Little Mix"
+    },
+    {
+     "a": "Leigh-Anne Pinnock",
+     "pts": 25,
+     "aka": [
+      "leigh anne",
+      "leigh-anne",
+      "leigh anne pinnock"
+     ],
+     "credit": "Little Mix"
+    },
+    {
+     "a": "Luke Hemmings",
+     "pts": 25,
+     "aka": [
+      "luke"
+     ],
+     "credit": "5SOS"
+    },
+    {
+     "a": "Michael Clifford",
+     "pts": 40,
+     "credit": "5SOS"
+    },
+    {
+     "a": "Calum Hood",
+     "pts": 40,
+     "aka": [
+      "calum"
+     ],
+     "credit": "5SOS"
+    },
+    {
+     "a": "Ashton Irwin",
+     "pts": 40,
+     "aka": [
+      "ashton"
+     ],
+     "credit": "5SOS"
+    },
+    {
+     "a": "Max George",
+     "pts": 40,
+     "credit": "The Wanted"
+    },
+    {
+     "a": "Nathan Sykes",
+     "pts": 40,
+     "aka": [
+      "nathan"
+     ],
+     "credit": "The Wanted"
+    },
+    {
+     "a": "Aston Merrygold",
+     "pts": 40,
+     "aka": [
+      "aston"
+     ],
+     "credit": "JLS"
+    },
+    {
+     "a": "Marvin Humes",
+     "pts": 40,
+     "aka": [
+      "marvin"
+     ],
+     "credit": "JLS"
+    },
+    {
+     "a": "Tom Parker",
+     "pts": 60,
+     "credit": "The Wanted"
+    },
+    {
+     "a": "Siva Kaneswaran",
+     "pts": 60,
+     "aka": [
+      "siva"
+     ],
+     "credit": "The Wanted"
+    },
+    {
+     "a": "Jay McGuiness",
+     "pts": 60,
+     "credit": "The Wanted"
+    },
+    {
+     "a": "JB Gill",
+     "pts": 60,
+     "aka": [
+      "jb"
+     ],
+     "credit": "JLS"
+    },
+    {
+     "a": "Oritsé Williams",
+     "pts": 60,
+     "aka": [
+      "oritse",
+      "oritse williams"
+     ],
+     "credit": "JLS"
+    }
+   ],
+   "decoys": [
+    "Harry Judd",
+    "Tom Fletcher",
+    "Danny Jones",
+    "Dougie Poynter",
+    "Matt Willis",
+    "James Bourne",
+    "Cher Lloyd"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name an English county",
+   "pool": "own",
+   "dict": "cities",
+   "why": "not an English county!!",
+   "nope": {
+    "London": "a city!! try \"Greater London\"",
+    "Manchester": "a city!! try \"Greater Manchester\"",
+    "Liverpool": "a city!! it's in Merseyside",
+    "Birmingham": "a city!! it's in the West Midlands",
+    "Doncaster": "Louis's town!! which county is it in?",
+    "Holmes Chapel": "Harry's village!! which county is it in?",
+    "Bradford": "Zayn's city!! which county is it in?",
+    "Wolverhampton": "Liam's city!! which county is it in?",
+    "Fife": "that's in Scotland!!",
+    "Aberdeenshire": "that's in Scotland!!",
+    "Ayrshire": "that's in Scotland!!",
+    "Gwynedd": "that's in Wales!!",
+    "Powys": "that's in Wales!!",
+    "Pembrokeshire": "that's in Wales!!",
+    "Westmeath": "that's Niall's IRISH county!! we need English",
+    "Antrim": "that's Northern Ireland!!"
+   },
+   "answers": [
+    {
+     "a": "Yorkshire",
+     "pts": 10,
+     "credit": "Louis AND Zayn are Yorkshire lads!!"
+    },
+    {
+     "a": "Kent",
+     "pts": 25
+    },
+    {
+     "a": "Essex",
+     "pts": 25
+    },
+    {
+     "a": "Surrey",
+     "pts": 25
+    },
+    {
+     "a": "Cornwall",
+     "pts": 25
+    },
+    {
+     "a": "Devon",
+     "pts": 25
+    },
+    {
+     "a": "Cheshire",
+     "pts": 40,
+     "credit": "HARRY'S county ♥ (Holmes Chapel)"
+    },
+    {
+     "a": "South Yorkshire",
+     "pts": 40,
+     "credit": "LOUIS ♥ (Doncaster)"
+    },
+    {
+     "a": "West Yorkshire",
+     "pts": 40,
+     "credit": "ZAYN ♥ (Bradford)"
+    },
+    {
+     "a": "West Midlands",
+     "pts": 40,
+     "credit": "LIAM ♥ (Wolverhampton)"
+    },
+    {
+     "a": "Greater London",
+     "pts": 40
+    },
+    {
+     "a": "Greater Manchester",
+     "pts": 40
+    },
+    {
+     "a": "Lancashire",
+     "pts": 40
+    },
+    {
+     "a": "Norfolk",
+     "pts": 40
+    },
+    {
+     "a": "Suffolk",
+     "pts": 40
+    },
+    {
+     "a": "Sussex",
+     "pts": 40
+    },
+    {
+     "a": "Hampshire",
+     "pts": 40
+    },
+    {
+     "a": "Dorset",
+     "pts": 40
+    },
+    {
+     "a": "Somerset",
+     "pts": 40
+    },
+    {
+     "a": "Merseyside",
+     "pts": 40
+    },
+    {
+     "a": "North Yorkshire",
+     "pts": 40
+    },
+    {
+     "a": "Worcestershire",
+     "pts": 60,
+     "credit": "Harry was born in Redditch!!"
+    },
+    {
+     "a": "East Sussex",
+     "pts": 60
+    },
+    {
+     "a": "West Sussex",
+     "pts": 60
+    },
+    {
+     "a": "Oxfordshire",
+     "pts": 60
+    },
+    {
+     "a": "Cambridgeshire",
+     "pts": 60
+    },
+    {
+     "a": "Berkshire",
+     "pts": 60
+    },
+    {
+     "a": "Buckinghamshire",
+     "pts": 60
+    },
+    {
+     "a": "Hertfordshire",
+     "pts": 60
+    },
+    {
+     "a": "Bedfordshire",
+     "pts": 60
+    },
+    {
+     "a": "Gloucestershire",
+     "pts": 60
+    },
+    {
+     "a": "Wiltshire",
+     "pts": 60
+    },
+    {
+     "a": "Derbyshire",
+     "pts": 60
+    },
+    {
+     "a": "Nottinghamshire",
+     "pts": 60
+    },
+    {
+     "a": "Leicestershire",
+     "pts": 60
+    },
+    {
+     "a": "Lincolnshire",
+     "pts": 60
+    },
+    {
+     "a": "Staffordshire",
+     "pts": 60
+    },
+    {
+     "a": "Shropshire",
+     "pts": 60
+    },
+    {
+     "a": "Warwickshire",
+     "pts": 60
+    },
+    {
+     "a": "Northamptonshire",
+     "pts": 60
+    },
+    {
+     "a": "Northumberland",
+     "pts": 60
+    },
+    {
+     "a": "Cumbria",
+     "pts": 60
+    },
+    {
+     "a": "Durham",
+     "pts": 60,
+     "aka": [
+      "county durham",
+      "co durham"
+     ]
+    },
+    {
+     "a": "Isle of Wight",
+     "pts": 60
+    },
+    {
+     "a": "Tyne and Wear",
+     "pts": 60,
+     "aka": [
+      "tyne & wear"
+     ]
+    },
+    {
+     "a": "Bristol",
+     "pts": 60
+    },
+    {
+     "a": "Herefordshire",
+     "pts": 80
+    },
+    {
+     "a": "Rutland",
+     "pts": 80,
+     "credit": "the smallest one!!"
+    },
+    {
+     "a": "East Riding of Yorkshire",
+     "pts": 80,
+     "aka": [
+      "east yorkshire"
+     ]
+    },
+    {
+     "a": "Middlesex",
+     "pts": 80,
+     "credit": "an old one, but it counts!!"
+    },
+    {
+     "a": "Cumberland",
+     "pts": 80,
+     "credit": "an old one, but it counts!!"
+    },
+    {
+     "a": "Westmorland",
+     "pts": 80,
+     "credit": "an old one, but it counts!!"
+    },
+    {
+     "a": "Huntingdonshire",
+     "pts": 80,
+     "credit": "an old one, but it counts!!"
+    }
+   ],
+   "decoys": [
+    "London",
+    "Manchester",
+    "Liverpool",
+    "Birmingham",
+    "Doncaster",
+    "Holmes Chapel",
+    "Bradford",
+    "Wolverhampton",
+    "Fife",
+    "Aberdeenshire",
+    "Ayrshire",
+    "Gwynedd",
+    "Powys",
+    "Pembrokeshire",
+    "Westmeath",
+    "Antrim"
+   ]
+  }
+ ]
+}

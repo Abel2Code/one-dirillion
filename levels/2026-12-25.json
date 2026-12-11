@@ -1,0 +1,1530 @@
+{
+ "quiz": 17,
+ "date": "2026-12-25",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a Christmas song (merry christmas!!)",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that a Christmas song??",
+   "dictLine": "that's {by}, but not a Christmas song!!",
+   "nope": {
+    "Let It Go": "Frozen isn't Christmas!! (we checked)",
+    "Night Changes": "cosy, but not Christmas!!",
+    "Stay Another Day": "not REALLY about Christmas (it's about a breakup!!)"
+   },
+   "answers": [
+    {
+     "a": "All I Want for Christmas Is You",
+     "pts": 10,
+     "credit": "Mariah Carey"
+    },
+    {
+     "a": "Last Christmas",
+     "pts": 25,
+     "credit": "Wham!"
+    },
+    {
+     "a": "Jingle Bells",
+     "pts": 25
+    },
+    {
+     "a": "Silent Night",
+     "pts": 25
+    },
+    {
+     "a": "Rockin' Around the Christmas Tree",
+     "pts": 25,
+     "aka": [
+      "rocking around the christmas tree"
+     ],
+     "credit": "Brenda Lee"
+    },
+    {
+     "a": "Jingle Bell Rock",
+     "pts": 25,
+     "credit": "Bobby Helms"
+    },
+    {
+     "a": "Rudolph the Red-Nosed Reindeer",
+     "pts": 25,
+     "aka": [
+      "rudolph the red nosed reindeer",
+      "rudolph"
+     ]
+    },
+    {
+     "a": "We Wish You a Merry Christmas",
+     "pts": 25
+    },
+    {
+     "a": "Santa Claus Is Coming to Town",
+     "pts": 40,
+     "aka": [
+      "santa claus is comin to town"
+     ],
+     "credit": "1D sang it with Jimmy Fallon on classroom instruments (2014)!!"
+    },
+    {
+     "a": "Let It Snow! Let It Snow! Let It Snow!",
+     "pts": 40,
+     "aka": [
+      "let it snow",
+      "let it snow let it snow let it snow"
+     ],
+     "credit": "LIAM covered it (2019)!!"
+    },
+    {
+     "a": "White Christmas",
+     "pts": 40,
+     "credit": "Bing Crosby"
+    },
+    {
+     "a": "Feliz Navidad",
+     "pts": 40,
+     "credit": "José Feliciano"
+    },
+    {
+     "a": "Fairytale of New York",
+     "pts": 40,
+     "credit": "The Pogues & Kirsty MacColl"
+    },
+    {
+     "a": "Mistletoe",
+     "pts": 40,
+     "credit": "Justin Bieber"
+    },
+    {
+     "a": "Santa Tell Me",
+     "pts": 40,
+     "credit": "Ariana Grande"
+    },
+    {
+     "a": "Underneath the Tree",
+     "pts": 40,
+     "credit": "Kelly Clarkson"
+    },
+    {
+     "a": "Have Yourself a Merry Little Christmas",
+     "pts": 40
+    },
+    {
+     "a": "It's Beginning to Look a Lot Like Christmas",
+     "pts": 40,
+     "aka": [
+      "its beginning to look a lot like christmas"
+     ]
+    },
+    {
+     "a": "Winter Wonderland",
+     "pts": 40
+    },
+    {
+     "a": "Frosty the Snowman",
+     "pts": 40
+    },
+    {
+     "a": "Deck the Halls",
+     "pts": 40
+    },
+    {
+     "a": "O Holy Night",
+     "pts": 40
+    },
+    {
+     "a": "Joy to the World",
+     "pts": 40
+    },
+    {
+     "a": "Little Drummer Boy",
+     "pts": 40,
+     "aka": [
+      "the little drummer boy"
+     ]
+    },
+    {
+     "a": "Carol of the Bells",
+     "pts": 40
+    },
+    {
+     "a": "Sleigh Ride",
+     "pts": 40
+    },
+    {
+     "a": "Baby, It's Cold Outside",
+     "pts": 40,
+     "aka": [
+      "baby its cold outside"
+     ]
+    },
+    {
+     "a": "A Holly Jolly Christmas",
+     "pts": 40,
+     "aka": [
+      "holly jolly christmas"
+     ]
+    },
+    {
+     "a": "It's the Most Wonderful Time of the Year",
+     "pts": 40,
+     "aka": [
+      "most wonderful time of the year"
+     ]
+    },
+    {
+     "a": "The Christmas Song",
+     "pts": 40,
+     "aka": [
+      "chestnuts roasting on an open fire"
+     ]
+    },
+    {
+     "a": "Santa Baby",
+     "pts": 40
+    },
+    {
+     "a": "The Twelve Days of Christmas",
+     "pts": 40,
+     "aka": [
+      "twelve days of christmas",
+      "12 days of christmas"
+     ]
+    },
+    {
+     "a": "Merry Christmas Everyone",
+     "pts": 60,
+     "credit": "Shakin' Stevens"
+    },
+    {
+     "a": "Driving Home for Christmas",
+     "pts": 60,
+     "credit": "Chris Rea"
+    },
+    {
+     "a": "Step into Christmas",
+     "pts": 60,
+     "credit": "Elton John"
+    },
+    {
+     "a": "Merry Xmas Everybody",
+     "pts": 60,
+     "credit": "Slade"
+    },
+    {
+     "a": "Wonderful Christmastime",
+     "pts": 60,
+     "credit": "Paul McCartney"
+    },
+    {
+     "a": "Happy Xmas (War Is Over)",
+     "pts": 60,
+     "aka": [
+      "happy xmas",
+      "happy christmas war is over"
+     ],
+     "credit": "John & Yoko"
+    },
+    {
+     "a": "Blue Christmas",
+     "pts": 60,
+     "credit": "Elvis"
+    },
+    {
+     "a": "Christmas (Baby Please Come Home)",
+     "pts": 60,
+     "aka": [
+      "christmas baby please come home"
+     ],
+     "credit": "Darlene Love"
+    },
+    {
+     "a": "Run Rudolph Run",
+     "pts": 60,
+     "credit": "Chuck Berry"
+    },
+    {
+     "a": "Here Comes Santa Claus",
+     "pts": 60
+    },
+    {
+     "a": "I'll Be Home for Christmas",
+     "pts": 60,
+     "aka": [
+      "ill be home for christmas"
+     ]
+    },
+    {
+     "a": "Silver Bells",
+     "pts": 60
+    },
+    {
+     "a": "Hark! The Herald Angels Sing",
+     "pts": 60,
+     "aka": [
+      "hark the herald angels sing"
+     ]
+    },
+    {
+     "a": "O Come, All Ye Faithful",
+     "pts": 60,
+     "aka": [
+      "o come all ye faithful"
+     ]
+    },
+    {
+     "a": "The First Noel",
+     "pts": 60,
+     "aka": [
+      "the first nowell"
+     ]
+    },
+    {
+     "a": "Away in a Manger",
+     "pts": 60
+    },
+    {
+     "a": "Do You Hear What I Hear?",
+     "pts": 60
+    },
+    {
+     "a": "God Rest Ye Merry Gentlemen",
+     "pts": 60
+    },
+    {
+     "a": "Mistletoe and Wine",
+     "pts": 60,
+     "credit": "Cliff Richard"
+    },
+    {
+     "a": "Christmas Lights",
+     "pts": 60,
+     "credit": "Coldplay"
+    },
+    {
+     "a": "Christmas Tree Farm",
+     "pts": 60,
+     "credit": "Taylor Swift"
+    },
+    {
+     "a": "Snowman",
+     "pts": 60,
+     "credit": "Sia"
+    },
+    {
+     "a": "My Only Wish (This Year)",
+     "pts": 60,
+     "aka": [
+      "my only wish"
+     ],
+     "credit": "Britney Spears"
+    },
+    {
+     "a": "Merry Christmas",
+     "pts": 60,
+     "credit": "Ed Sheeran & Elton John"
+    },
+    {
+     "a": "You're a Mean One, Mr. Grinch",
+     "pts": 60,
+     "aka": [
+      "youre a mean one mr grinch"
+     ]
+    },
+    {
+     "a": "This Christmas",
+     "pts": 60,
+     "credit": "Donny Hathaway"
+    },
+    {
+     "a": "Do They Know It's Christmas?",
+     "pts": 80,
+     "aka": [
+      "do they know its christmas",
+      "band aid"
+     ],
+     "credit": "1D sang the OPENING LINE on Band Aid 30 (2014)!!"
+    },
+    {
+     "a": "Mary's Boy Child",
+     "pts": 80,
+     "aka": [
+      "marys boy child"
+     ],
+     "credit": "Boney M."
+    },
+    {
+     "a": "Lonely This Christmas",
+     "pts": 80,
+     "credit": "Mud"
+    },
+    {
+     "a": "Ding Dong Merrily on High",
+     "pts": 80
+    },
+    {
+     "a": "In the Bleak Midwinter",
+     "pts": 80
+    },
+    {
+     "a": "Once in Royal David's City",
+     "pts": 80
+    },
+    {
+     "a": "Good King Wenceslas",
+     "pts": 80
+    },
+    {
+     "a": "Grown-Up Christmas List",
+     "pts": 80,
+     "aka": [
+      "grown up christmas list"
+     ]
+    },
+    {
+     "a": "Cozy Little Christmas",
+     "pts": 80,
+     "credit": "Katy Perry"
+    },
+    {
+     "a": "Santa's Coming for Us",
+     "pts": 80,
+     "credit": "Sia"
+    },
+    {
+     "a": "8 Days of Christmas",
+     "pts": 80,
+     "credit": "Destiny's Child"
+    },
+    {
+     "a": "Oh Santa!",
+     "pts": 80,
+     "aka": [
+      "oh santa"
+     ],
+     "credit": "Mariah Carey"
+    },
+    {
+     "a": "Text Me Merry Christmas",
+     "pts": 80,
+     "credit": "Straight No Chaser & Kristen Bell"
+    },
+    {
+     "a": "Mele Kalikimaka",
+     "pts": 80
+    },
+    {
+     "a": "Someday at Christmas",
+     "pts": 80,
+     "credit": "Stevie Wonder"
+    },
+    {
+     "a": "Thank God It's Christmas",
+     "pts": 80,
+     "credit": "Queen"
+    },
+    {
+     "a": "2000 Miles",
+     "pts": 80,
+     "credit": "The Pretenders"
+    },
+    {
+     "a": "Please Come Home for Christmas",
+     "pts": 80,
+     "credit": "the Eagles"
+    },
+    {
+     "a": "Merry Christmas Darling",
+     "pts": 80,
+     "credit": "the Carpenters"
+    },
+    {
+     "a": "Little Saint Nick",
+     "pts": 80,
+     "credit": "the Beach Boys"
+    },
+    {
+     "a": "Christmas Time Is Here",
+     "pts": 80,
+     "credit": "Charlie Brown!!"
+    },
+    {
+     "a": "All I Want (For Christmas)",
+     "pts": 100,
+     "credit": "LIAM!! (2019, on LP1)"
+    },
+    {
+     "a": "Naughty List",
+     "pts": 100,
+     "credit": "LIAM with Dixie D'Amelio (2020)!!"
+    },
+    {
+     "a": "Christmas Saves the Year",
+     "pts": 100,
+     "credit": "twenty one pilots"
+    },
+    {
+     "a": "Wombling Merry Christmas",
+     "pts": 100,
+     "credit": "The Wombles"
+    },
+    {
+     "a": "Christmas Wrapping",
+     "pts": 100,
+     "credit": "The Waitresses"
+    },
+    {
+     "a": "What Christmas Means to Me",
+     "pts": 100,
+     "credit": "Stevie Wonder"
+    }
+   ],
+   "decoys": [
+    "Let It Go",
+    "Night Changes",
+    "Stay Another Day"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a song by 1D or one of the boys with \"love\" or \"heart\" in the title",
+   "pool": "all",
+   "dict": "songs",
+   "why": "no \"love\" or \"heart\" in that one!!",
+   "answers": [
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 10,
+     "by": "1D",
+     "credit": "One Direction · Four (2014)"
+    },
+    {
+     "a": "Love of My Life",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)",
+     "by": "Harry Styles"
+    },
+    {
+     "a": "Heartbreak Weather",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2020)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Put a Little Love on Me",
+     "pts": 40,
+     "credit": "Niall Horan · Heartbreak Weather (2019)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 40,
+     "by": "1D",
+     "credit": "One Direction · Made in the A.M. (2015)"
+    },
+    {
+     "a": "Heart Meet Break",
+     "pts": 60,
+     "credit": "Liam Payne · LP1 (2019)",
+     "by": "Liam Payne"
+    },
+    {
+     "a": "Don't Let It Break Your Heart",
+     "pts": 60,
+     "credit": "Louis Tomlinson · Walls (2020)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Up All Night (2011)"
+    },
+    {
+     "a": "Summer Love",
+     "pts": 60,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "She Don't Love Me",
+     "pts": 80,
+     "credit": "Zayn · Mind of Mine (2016)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Must Be Love",
+     "pts": 80,
+     "credit": "Niall Horan · The Show (2023)",
+     "by": "Niall Horan"
+    },
+    {
+     "a": "That's the Way Love Goes",
+     "pts": 80,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "When Love's Around",
+     "pts": 80,
+     "credit": "Zayn · Nobody Is Listening (2021) · with Syd",
+     "by": "Zayn"
+    },
+    {
+     "a": "Love Like This",
+     "pts": 80,
+     "credit": "Zayn · single (2023)",
+     "by": "Zayn"
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80,
+     "by": "1D",
+     "credit": "One Direction · Take Me Home (2012)"
+    },
+    {
+     "a": "Holding On to Heartache",
+     "pts": 100,
+     "credit": "Louis Tomlinson · Faith in the Future (2022)",
+     "by": "Louis Tomlinson"
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 100,
+     "by": "1D",
+     "credit": "One Direction · Midnight Memories (2013)"
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a famous Taylor (first OR last name!)",
+   "pool": "own",
+   "dict": "people",
+   "why": "hmm... not a famous Taylor we know!!",
+   "nope": {
+    "Taylor": "first AND last name pls!!"
+   },
+   "answers": [
+    {
+     "a": "Taylor Swift",
+     "pts": 10,
+     "credit": "Harry's ex!! (Style, anyone?)"
+    },
+    {
+     "a": "Taylor Lautner",
+     "pts": 25,
+     "credit": "Twilight (and Taylor Swift's ex too lol)"
+    },
+    {
+     "a": "Elizabeth Taylor",
+     "pts": 25,
+     "aka": [
+      "liz taylor"
+     ]
+    },
+    {
+     "a": "James Taylor",
+     "pts": 40
+    },
+    {
+     "a": "Taylor Hawkins",
+     "pts": 40,
+     "credit": "Foo Fighters"
+    },
+    {
+     "a": "Taylor Momsen",
+     "pts": 40,
+     "credit": "Gossip Girl"
+    },
+    {
+     "a": "Aaron Taylor-Johnson",
+     "pts": 40,
+     "aka": [
+      "aaron taylor johnson"
+     ]
+    },
+    {
+     "a": "Roger Taylor",
+     "pts": 40,
+     "credit": "Queen's drummer"
+    },
+    {
+     "a": "Chuck Taylor",
+     "pts": 40,
+     "aka": [
+      "chuck taylors"
+     ],
+     "credit": "the Converse!!"
+    },
+    {
+     "a": "Taylor Tomlinson",
+     "pts": 40,
+     "credit": "the comedian (no relation to Louis!!)"
+    },
+    {
+     "a": "Taylor Kinney",
+     "pts": 60,
+     "credit": "Chicago Fire"
+    },
+    {
+     "a": "Taylor Russell",
+     "pts": 60,
+     "credit": "Bones and All"
+    },
+    {
+     "a": "Taylor Sheridan",
+     "pts": 60,
+     "credit": "Yellowstone"
+    },
+    {
+     "a": "Taylor Kitsch",
+     "pts": 60,
+     "credit": "Friday Night Lights"
+    },
+    {
+     "a": "Taylor Schilling",
+     "pts": 60,
+     "credit": "Orange Is the New Black"
+    },
+    {
+     "a": "Taylor Hill",
+     "pts": 60,
+     "credit": "model"
+    },
+    {
+     "a": "Taylor Fritz",
+     "pts": 60,
+     "credit": "tennis"
+    },
+    {
+     "a": "Taylor Hanson",
+     "pts": 60,
+     "credit": "Hanson (\"MMMBop\"!!)"
+    },
+    {
+     "a": "Taylor Jenkins Reid",
+     "pts": 60,
+     "credit": "Daisy Jones & the Six"
+    },
+    {
+     "a": "Corey Taylor",
+     "pts": 60,
+     "credit": "Slipknot"
+    },
+    {
+     "a": "Sam Taylor-Johnson",
+     "pts": 60,
+     "aka": [
+      "sam taylor johnson"
+     ],
+     "credit": "directed Fifty Shades"
+    },
+    {
+     "a": "Katie Taylor",
+     "pts": 60,
+     "credit": "Irish boxing legend!! (very Niall)"
+    },
+    {
+     "a": "Taylor Zakhar Perez",
+     "pts": 80,
+     "credit": "The Kissing Booth"
+    },
+    {
+     "a": "Taylor Dayne",
+     "pts": 80,
+     "credit": "\"Tell It to My Heart\""
+    },
+    {
+     "a": "Taylor Townsend",
+     "pts": 80,
+     "credit": "tennis"
+    },
+    {
+     "a": "Taylor Frankie Paul",
+     "pts": 80,
+     "credit": "The Secret Lives of Mormon Wives"
+    },
+    {
+     "a": "Mick Taylor",
+     "pts": 80,
+     "credit": "The Rolling Stones"
+    },
+    {
+     "a": "Lili Taylor",
+     "pts": 80,
+     "credit": "actor"
+    },
+    {
+     "a": "Holland Taylor",
+     "pts": 80,
+     "credit": "actor"
+    },
+    {
+     "a": "Christine Taylor",
+     "pts": 80,
+     "credit": "actor"
+    },
+    {
+     "a": "Zachary Taylor",
+     "pts": 80,
+     "credit": "12th US president!!"
+    },
+    {
+     "a": "Phil Taylor",
+     "pts": 80,
+     "credit": "darts legend"
+    },
+    {
+     "a": "Roger Taylor (Duran Duran)",
+     "pts": 80,
+     "aka": [
+      "roger taylor duran duran"
+     ],
+     "credit": "the OTHER Roger Taylor"
+    },
+    {
+     "a": "John Taylor",
+     "pts": 80,
+     "credit": "Duran Duran"
+    },
+    {
+     "a": "Andy Taylor",
+     "pts": 80,
+     "credit": "Duran Duran"
+    },
+    {
+     "a": "Taylor Harwood-Bellis",
+     "pts": 100,
+     "aka": [
+      "taylor harwood bellis"
+     ],
+     "credit": "footballer"
+    },
+    {
+     "a": "Niki Taylor",
+     "pts": 100,
+     "credit": "model"
+    }
+   ],
+   "decoys": [
+    "Taylor"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a famous guitarist",
+   "pool": "own",
+   "dict": "people",
+   "why": "not a famous guitarist we know!!",
+   "nope": {
+    "Louis Tomlinson": "nope!! (sorry Louis)",
+    "Liam Payne": "nope!!",
+    "Ringo Starr": "drummer!!",
+    "Josh Devine": "1D's DRUMMER!!",
+    "Paul McCartney": "bass!! (mostly)",
+    "Freddie Mercury": "piano & vocals!!"
+   },
+   "answers": [
+    {
+     "a": "Jimi Hendrix",
+     "pts": 10,
+     "aka": [
+      "hendrix"
+     ]
+    },
+    {
+     "a": "Eric Clapton",
+     "pts": 25
+    },
+    {
+     "a": "Jimmy Page",
+     "pts": 25
+    },
+    {
+     "a": "Slash",
+     "pts": 25
+    },
+    {
+     "a": "Eddie Van Halen",
+     "pts": 25
+    },
+    {
+     "a": "Brian May",
+     "pts": 25,
+     "credit": "Queen"
+    },
+    {
+     "a": "Niall Horan",
+     "pts": 25,
+     "aka": [
+      "niall"
+     ],
+     "credit": "NIALL!! ♥"
+    },
+    {
+     "a": "Keith Richards",
+     "pts": 40
+    },
+    {
+     "a": "Ed Sheeran",
+     "pts": 40
+    },
+    {
+     "a": "John Mayer",
+     "pts": 40
+    },
+    {
+     "a": "Carlos Santana",
+     "pts": 40,
+     "aka": [
+      "santana"
+     ]
+    },
+    {
+     "a": "B.B. King",
+     "pts": 40,
+     "aka": [
+      "bb king"
+     ]
+    },
+    {
+     "a": "Chuck Berry",
+     "pts": 40
+    },
+    {
+     "a": "Kurt Cobain",
+     "pts": 40
+    },
+    {
+     "a": "Jack White",
+     "pts": 40
+    },
+    {
+     "a": "Prince",
+     "pts": 40
+    },
+    {
+     "a": "Stevie Ray Vaughan",
+     "pts": 40
+    },
+    {
+     "a": "David Gilmour",
+     "pts": 40
+    },
+    {
+     "a": "Pete Townshend",
+     "pts": 40
+    },
+    {
+     "a": "George Harrison",
+     "pts": 40
+    },
+    {
+     "a": "Angus Young",
+     "pts": 40
+    },
+    {
+     "a": "The Edge",
+     "pts": 40
+    },
+    {
+     "a": "Noel Gallagher",
+     "pts": 40
+    },
+    {
+     "a": "Johnny Marr",
+     "pts": 60
+    },
+    {
+     "a": "Mark Knopfler",
+     "pts": 60
+    },
+    {
+     "a": "Jeff Beck",
+     "pts": 60
+    },
+    {
+     "a": "Tony Iommi",
+     "pts": 60
+    },
+    {
+     "a": "Kirk Hammett",
+     "pts": 60
+    },
+    {
+     "a": "James Hetfield",
+     "pts": 60
+    },
+    {
+     "a": "Joe Satriani",
+     "pts": 60
+    },
+    {
+     "a": "Steve Vai",
+     "pts": 60
+    },
+    {
+     "a": "Dimebag Darrell",
+     "pts": 60
+    },
+    {
+     "a": "Randy Rhoads",
+     "pts": 60
+    },
+    {
+     "a": "Duane Allman",
+     "pts": 60
+    },
+    {
+     "a": "Les Paul",
+     "pts": 60
+    },
+    {
+     "a": "Django Reinhardt",
+     "pts": 60
+    },
+    {
+     "a": "Chet Atkins",
+     "pts": 60
+    },
+    {
+     "a": "Nile Rodgers",
+     "pts": 60
+    },
+    {
+     "a": "Tom Morello",
+     "pts": 60
+    },
+    {
+     "a": "John Frusciante",
+     "pts": 60
+    },
+    {
+     "a": "Jonny Greenwood",
+     "pts": 60
+    },
+    {
+     "a": "Mitch Rowland",
+     "pts": 60,
+     "credit": "Harry's guitarist!!"
+    },
+    {
+     "a": "Lindsey Buckingham",
+     "pts": 60
+    },
+    {
+     "a": "Joni Mitchell",
+     "pts": 60
+    },
+    {
+     "a": "Bonnie Raitt",
+     "pts": 60
+    },
+    {
+     "a": "St. Vincent",
+     "pts": 60,
+     "aka": [
+      "st vincent"
+     ]
+    },
+    {
+     "a": "Orianthi",
+     "pts": 60
+    },
+    {
+     "a": "Billie Joe Armstrong",
+     "pts": 60
+    },
+    {
+     "a": "Matt Bellamy",
+     "pts": 60
+    },
+    {
+     "a": "Alex Turner",
+     "pts": 60
+    },
+    {
+     "a": "Ritchie Blackmore",
+     "pts": 60
+    },
+    {
+     "a": "Ace Frehley",
+     "pts": 60
+    },
+    {
+     "a": "Joe Perry",
+     "pts": 60
+    },
+    {
+     "a": "Richie Sambora",
+     "pts": 60
+    },
+    {
+     "a": "Muddy Waters",
+     "pts": 60
+    },
+    {
+     "a": "Robert Johnson",
+     "pts": 60
+    },
+    {
+     "a": "Buddy Guy",
+     "pts": 60
+    },
+    {
+     "a": "John Lee Hooker",
+     "pts": 60
+    },
+    {
+     "a": "Jerry Garcia",
+     "pts": 60
+    },
+    {
+     "a": "Neil Young",
+     "pts": 60
+    },
+    {
+     "a": "Bruce Springsteen",
+     "pts": 60
+    },
+    {
+     "a": "Keith Urban",
+     "pts": 60
+    },
+    {
+     "a": "Brad Paisley",
+     "pts": 60
+    },
+    {
+     "a": "Peter Frampton",
+     "pts": 60
+    },
+    {
+     "a": "Dan Richards",
+     "pts": 80,
+     "credit": "1D's own guitarist!!"
+    },
+    {
+     "a": "Sister Rosetta Tharpe",
+     "pts": 80
+    },
+    {
+     "a": "Andrés Segovia",
+     "pts": 80,
+     "aka": [
+      "andres segovia"
+     ]
+    },
+    {
+     "a": "Paco de Lucía",
+     "pts": 80,
+     "aka": [
+      "paco de lucia"
+     ]
+    },
+    {
+     "a": "Nita Strauss",
+     "pts": 80
+    },
+    {
+     "a": "Yngwie Malmsteen",
+     "pts": 80
+    },
+    {
+     "a": "Zakk Wylde",
+     "pts": 80
+    },
+    {
+     "a": "Synyster Gates",
+     "pts": 80
+    },
+    {
+     "a": "Mike Campbell",
+     "pts": 80
+    },
+    {
+     "a": "Dave Navarro",
+     "pts": 80
+    },
+    {
+     "a": "Josh Klinghoffer",
+     "pts": 80
+    },
+    {
+     "a": "Brian Setzer",
+     "pts": 80
+    },
+    {
+     "a": "Albert King",
+     "pts": 80
+    },
+    {
+     "a": "Freddie King",
+     "pts": 80
+    },
+    {
+     "a": "Wes Montgomery",
+     "pts": 80
+    },
+    {
+     "a": "Pat Metheny",
+     "pts": 80
+    },
+    {
+     "a": "Glen Campbell",
+     "pts": 80
+    },
+    {
+     "a": "Gary Moore",
+     "pts": 80
+    },
+    {
+     "a": "Rory Gallagher",
+     "pts": 80,
+     "credit": "Irish legend!!"
+    },
+    {
+     "a": "Albert Collins",
+     "pts": 100
+    },
+    {
+     "a": "Tim Henson",
+     "pts": 100
+    },
+    {
+     "a": "Ichika Nito",
+     "pts": 100
+    },
+    {
+     "a": "Marcus King",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Louis Tomlinson",
+    "Liam Payne",
+    "Ringo Starr",
+    "Josh Devine",
+    "Paul McCartney",
+    "Freddie Mercury"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a TV talent show",
+   "pool": "own",
+   "why": "hmm... not a talent show we know!!",
+   "nope": {
+    "The Great British Bake Off": "a BAKING show!! (talent, but not that kind)",
+    "Bake Off": "a BAKING show!!",
+    "MasterChef": "a cooking show!!",
+    "Love Island": "not a talent show lol",
+    "Big Brother": "not a talent show lol",
+    "I'm a Celebrity": "not a talent show!!",
+    "The Apprentice": "not a talent show!!"
+   },
+   "answers": [
+    {
+     "a": "The X Factor",
+     "pts": 10,
+     "aka": [
+      "x factor",
+      "the x factor uk",
+      "x factor uk"
+     ],
+     "credit": "where 1D was born!!"
+    },
+    {
+     "a": "American Idol",
+     "pts": 25
+    },
+    {
+     "a": "Britain's Got Talent",
+     "pts": 25,
+     "aka": [
+      "bgt",
+      "britains got talent"
+     ]
+    },
+    {
+     "a": "The Voice",
+     "pts": 25,
+     "aka": [
+      "the voice uk",
+      "the voice us",
+      "voice"
+     ],
+     "credit": "Niall was a coach!!"
+    },
+    {
+     "a": "America's Got Talent",
+     "pts": 25,
+     "aka": [
+      "agt",
+      "americas got talent"
+     ]
+    },
+    {
+     "a": "Strictly Come Dancing",
+     "pts": 40,
+     "aka": [
+      "strictly"
+     ]
+    },
+    {
+     "a": "Dancing with the Stars",
+     "pts": 40,
+     "aka": [
+      "dwts"
+     ]
+    },
+    {
+     "a": "Pop Idol",
+     "pts": 40
+    },
+    {
+     "a": "The X Factor USA",
+     "pts": 40,
+     "aka": [
+      "x factor usa",
+      "x factor us"
+     ],
+     "credit": "where Fifth Harmony formed"
+    },
+    {
+     "a": "So You Think You Can Dance",
+     "pts": 40,
+     "aka": [
+      "sytycd"
+     ]
+    },
+    {
+     "a": "The Masked Singer",
+     "pts": 40,
+     "aka": [
+      "masked singer"
+     ]
+    },
+    {
+     "a": "Dancing on Ice",
+     "pts": 40
+    },
+    {
+     "a": "Eurovision",
+     "pts": 40,
+     "aka": [
+      "eurovision song contest"
+     ],
+     "credit": "a contest, but we'll allow it!!"
+    },
+    {
+     "a": "RuPaul's Drag Race",
+     "pts": 40,
+     "aka": [
+      "drag race",
+      "rupauls drag race"
+     ]
+    },
+    {
+     "a": "Popstars",
+     "pts": 60,
+     "credit": "where Girls Aloud formed (Popstars: The Rivals)"
+    },
+    {
+     "a": "Fame Academy",
+     "pts": 60
+    },
+    {
+     "a": "Star Search",
+     "pts": 60
+    },
+    {
+     "a": "Making the Band",
+     "pts": 60
+    },
+    {
+     "a": "The Voice Kids",
+     "pts": 60
+    },
+    {
+     "a": "Australia's Got Talent",
+     "pts": 60,
+     "aka": [
+      "australias got talent"
+     ]
+    },
+    {
+     "a": "Australian Idol",
+     "pts": 60
+    },
+    {
+     "a": "Indian Idol",
+     "pts": 60
+    },
+    {
+     "a": "Stars in Their Eyes",
+     "pts": 60
+    },
+    {
+     "a": "The Sing-Off",
+     "pts": 60,
+     "aka": [
+      "the sing off",
+      "sing off"
+     ]
+    },
+    {
+     "a": "Produce 101",
+     "pts": 60
+    },
+    {
+     "a": "Star Academy",
+     "pts": 60
+    },
+    {
+     "a": "Operación Triunfo",
+     "pts": 60,
+     "aka": [
+      "operacion triunfo"
+     ]
+    },
+    {
+     "a": "Idols",
+     "pts": 60
+    },
+    {
+     "a": "Got Talent",
+     "pts": 60
+    },
+    {
+     "a": "Boy Band",
+     "pts": 80,
+     "credit": "the 2017 ABC show!!"
+    },
+    {
+     "a": "Rising Star",
+     "pts": 80
+    },
+    {
+     "a": "The Four",
+     "pts": 80
+    },
+    {
+     "a": "Canadian Idol",
+     "pts": 80
+    },
+    {
+     "a": "Got to Dance",
+     "pts": 80
+    },
+    {
+     "a": "Over the Rainbow",
+     "pts": 80
+    },
+    {
+     "a": "Any Dream Will Do",
+     "pts": 80
+    },
+    {
+     "a": "How Do You Solve a Problem Like Maria?",
+     "pts": 80,
+     "aka": [
+      "how do you solve a problem like maria"
+     ]
+    },
+    {
+     "a": "Opportunity Knocks",
+     "pts": 80
+    },
+    {
+     "a": "New Faces",
+     "pts": 80
+    },
+    {
+     "a": "The Greatest Dancer",
+     "pts": 80
+    },
+    {
+     "a": "All Together Now",
+     "pts": 80
+    },
+    {
+     "a": "The Glee Project",
+     "pts": 80
+    },
+    {
+     "a": "Boys Planet",
+     "pts": 80
+    },
+    {
+     "a": "Deutschland sucht den Superstar",
+     "pts": 80,
+     "aka": [
+      "dsds"
+     ]
+    },
+    {
+     "a": "La Voz",
+     "pts": 80
+    },
+    {
+     "a": "Asia's Got Talent",
+     "pts": 80,
+     "aka": [
+      "asias got talent"
+     ]
+    },
+    {
+     "a": "Popstar to Operastar",
+     "pts": 80
+    },
+    {
+     "a": "Junior Eurovision",
+     "pts": 80
+    },
+    {
+     "a": "The X Factor: Celebrity",
+     "pts": 80,
+     "aka": [
+      "x factor celebrity"
+     ]
+    },
+    {
+     "a": "The X Factor: The Band",
+     "pts": 80,
+     "aka": [
+      "x factor the band"
+     ]
+    },
+    {
+     "a": "Superstar",
+     "pts": 100,
+     "credit": "the 2012 Jesus Christ Superstar search"
+    },
+    {
+     "a": "Pop Stars: The Rivals",
+     "pts": 100,
+     "aka": [
+      "popstars the rivals"
+     ]
+    }
+   ],
+   "decoys": [
+    "The Great British Bake Off",
+    "Bake Off",
+    "MasterChef",
+    "Love Island",
+    "Big Brother",
+    "I'm a Celebrity",
+    "The Apprentice"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2438 @@
+{
+ "quiz": 5,
+ "date": "2026-12-13",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a 1D song that was NEVER a single",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "that was a single in {single}!!",
+   "nope": {
+    "What Makes You Beautiful": "that was their FIRST single (2011)!!"
+   },
+   "answers": [
+    {
+     "a": "Diana",
+     "pts": 10
+    },
+    {
+     "a": "18",
+     "pts": 25
+    },
+    {
+     "a": "Fireproof",
+     "pts": 25
+    },
+    {
+     "a": "Olivia",
+     "pts": 25
+    },
+    {
+     "a": "Up All Night",
+     "pts": 40
+    },
+    {
+     "a": "Moments",
+     "pts": 40
+    },
+    {
+     "a": "C'mon, C'mon",
+     "pts": 40
+    },
+    {
+     "a": "Heart Attack",
+     "pts": 40
+    },
+    {
+     "a": "Rock Me",
+     "pts": 40
+    },
+    {
+     "a": "They Don't Know About Us",
+     "pts": 40
+    },
+    {
+     "a": "Summer Love",
+     "pts": 40
+    },
+    {
+     "a": "Happily",
+     "pts": 40
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 40
+    },
+    {
+     "a": "Where Do Broken Hearts Go",
+     "pts": 40
+    },
+    {
+     "a": "Stockholm Syndrome",
+     "pts": 40
+    },
+    {
+     "a": "Clouds",
+     "pts": 40
+    },
+    {
+     "a": "I Wish",
+     "pts": 60
+    },
+    {
+     "a": "Tell Me a Lie",
+     "pts": 60
+    },
+    {
+     "a": "Taken",
+     "pts": 60
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "Everything About You",
+     "pts": 60
+    },
+    {
+     "a": "Same Mistakes",
+     "pts": 60
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 60
+    },
+    {
+     "a": "Stole My Heart",
+     "pts": 60
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 60
+    },
+    {
+     "a": "Change My Mind",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "Over Again",
+     "pts": 60
+    },
+    {
+     "a": "Back for You",
+     "pts": 60
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 60
+    },
+    {
+     "a": "Strong",
+     "pts": 60
+    },
+    {
+     "a": "Right Now",
+     "pts": 60
+    },
+    {
+     "a": "Through the Dark",
+     "pts": 60
+    },
+    {
+     "a": "Something Great",
+     "pts": 60
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 60
+    },
+    {
+     "a": "Better Than Words",
+     "pts": 60
+    },
+    {
+     "a": "Ready to Run",
+     "pts": 60
+    },
+    {
+     "a": "Girl Almighty",
+     "pts": 60
+    },
+    {
+     "a": "Fool's Gold",
+     "pts": 60
+    },
+    {
+     "a": "No Control",
+     "pts": 60
+    },
+    {
+     "a": "Spaces",
+     "pts": 60
+    },
+    {
+     "a": "Hey Angel",
+     "pts": 60
+    },
+    {
+     "a": "Infinity",
+     "pts": 60
+    },
+    {
+     "a": "End of the Day",
+     "pts": 60
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 60
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 60
+    },
+    {
+     "a": "Never Enough",
+     "pts": 60
+    },
+    {
+     "a": "What a Feeling",
+     "pts": 60
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Stand Up",
+     "pts": 80
+    },
+    {
+     "a": "She's Not Afraid",
+     "pts": 80
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Nobody Compares",
+     "pts": 80
+    },
+    {
+     "a": "Still the One",
+     "pts": 80
+    },
+    {
+     "a": "Why Don't We Go There?",
+     "pts": 80
+    },
+    {
+     "a": "Does He Know?",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Half a Heart",
+     "pts": 80
+    },
+    {
+     "a": "Change Your Ticket",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Once in a Lifetime",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "Temporary Fix",
+     "pts": 80
+    },
+    {
+     "a": "Walking in the Wind",
+     "pts": 80
+    },
+    {
+     "a": "Wolves",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Na Na Na",
+     "pts": 100
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Truly Madly Deeply",
+     "pts": 100
+    },
+    {
+     "a": "Magic",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    },
+    {
+     "a": "Home",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "it's Taylor Swift's birthday!! name a Taylor Swift song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that a Taylor song??",
+   "dictLine": "that's {by}, not Taylor!!",
+   "nope": {
+    "Night Changes": "that's 1D!! not Taylor",
+    "Story of My Life": "that's 1D!! not Taylor",
+    "What Makes You Beautiful": "that's 1D!! not Taylor",
+    "Little Things": "that's 1D (Ed Sheeran wrote it)!! not Taylor",
+    "Perfect": "that's 1D's (rumoured to be about Taylor tho...)",
+    "Two Ghosts": "that's Harry's (rumoured to be about Taylor tho...)",
+    "Since U Been Gone": "that's Kelly Clarkson!!"
+   },
+   "answers": [
+    {
+     "a": "Love Story",
+     "pts": 10
+    },
+    {
+     "a": "Shake It Off",
+     "pts": 25
+    },
+    {
+     "a": "Blank Space",
+     "pts": 25
+    },
+    {
+     "a": "You Belong with Me",
+     "pts": 25
+    },
+    {
+     "a": "Anti-Hero",
+     "pts": 25,
+     "aka": [
+      "antihero"
+     ]
+    },
+    {
+     "a": "Cruel Summer",
+     "pts": 25
+    },
+    {
+     "a": "Style",
+     "pts": 25,
+     "credit": "rumoured to be about Harry!!"
+    },
+    {
+     "a": "Out of the Woods",
+     "pts": 40,
+     "credit": "rumoured to be about Harry!!"
+    },
+    {
+     "a": "I Knew You Were Trouble",
+     "pts": 40
+    },
+    {
+     "a": "We Are Never Ever Getting Back Together",
+     "pts": 40,
+     "aka": [
+      "we are never getting back together",
+      "wanegbt"
+     ]
+    },
+    {
+     "a": "Bad Blood",
+     "pts": 40
+    },
+    {
+     "a": "Look What You Made Me Do",
+     "pts": 40,
+     "aka": [
+      "lwymmd"
+     ]
+    },
+    {
+     "a": "Wildest Dreams",
+     "pts": 40
+    },
+    {
+     "a": "Delicate",
+     "pts": 40
+    },
+    {
+     "a": "Lover",
+     "pts": 40
+    },
+    {
+     "a": "Cardigan",
+     "pts": 40
+    },
+    {
+     "a": "All Too Well",
+     "pts": 40
+    },
+    {
+     "a": "22",
+     "pts": 40
+    },
+    {
+     "a": "Enchanted",
+     "pts": 40
+    },
+    {
+     "a": "Mine",
+     "pts": 40
+    },
+    {
+     "a": "Fifteen",
+     "pts": 40
+    },
+    {
+     "a": "Teardrops on My Guitar",
+     "pts": 40
+    },
+    {
+     "a": "Our Song",
+     "pts": 40
+    },
+    {
+     "a": "Red",
+     "pts": 40
+    },
+    {
+     "a": "Willow",
+     "pts": 40
+    },
+    {
+     "a": "Karma",
+     "pts": 40
+    },
+    {
+     "a": "Fortnight",
+     "pts": 40
+    },
+    {
+     "a": "The Fate of Ophelia",
+     "pts": 40,
+     "aka": [
+      "fate of ophelia"
+     ]
+    },
+    {
+     "a": "Me!",
+     "pts": 40,
+     "aka": [
+      "me"
+     ]
+    },
+    {
+     "a": "You Need to Calm Down",
+     "pts": 40
+    },
+    {
+     "a": "Back to December",
+     "pts": 40
+    },
+    {
+     "a": "Mean",
+     "pts": 40
+    },
+    {
+     "a": "Fearless",
+     "pts": 40
+    },
+    {
+     "a": "White Horse",
+     "pts": 40
+    },
+    {
+     "a": "Exile",
+     "pts": 40
+    },
+    {
+     "a": "August",
+     "pts": 40
+    },
+    {
+     "a": "Betty",
+     "pts": 40
+    },
+    {
+     "a": "Lavender Haze",
+     "pts": 40
+    },
+    {
+     "a": "Bejeweled",
+     "pts": 40
+    },
+    {
+     "a": "Getaway Car",
+     "pts": 40
+    },
+    {
+     "a": "Champagne Problems",
+     "pts": 40
+    },
+    {
+     "a": "The Man",
+     "pts": 40
+    },
+    {
+     "a": "...Ready for It?",
+     "pts": 40,
+     "aka": [
+      "ready for it"
+     ]
+    },
+    {
+     "a": "End Game",
+     "pts": 40
+    },
+    {
+     "a": "I Don't Wanna Live Forever",
+     "pts": 40,
+     "aka": [
+      "i dont want to live forever"
+     ],
+     "credit": "with ZAYN!! (2016)"
+    },
+    {
+     "a": "Everything Has Changed",
+     "pts": 40,
+     "credit": "with Ed Sheeran"
+    },
+    {
+     "a": "Snow on the Beach",
+     "pts": 40
+    },
+    {
+     "a": "Is It Over Now?",
+     "pts": 40
+    },
+    {
+     "a": "Opalite",
+     "pts": 40
+    },
+    {
+     "a": "Elizabeth Taylor",
+     "pts": 40
+    },
+    {
+     "a": "Gorgeous",
+     "pts": 60
+    },
+    {
+     "a": "Paper Rings",
+     "pts": 60
+    },
+    {
+     "a": "Cornelia Street",
+     "pts": 60
+    },
+    {
+     "a": "Daylight",
+     "pts": 60
+    },
+    {
+     "a": "New Romantics",
+     "pts": 60
+    },
+    {
+     "a": "Welcome to New York",
+     "pts": 60
+    },
+    {
+     "a": "State of Grace",
+     "pts": 60
+    },
+    {
+     "a": "Begin Again",
+     "pts": 60
+    },
+    {
+     "a": "Sparks Fly",
+     "pts": 60
+    },
+    {
+     "a": "Speak Now",
+     "pts": 60
+    },
+    {
+     "a": "Long Live",
+     "pts": 60
+    },
+    {
+     "a": "Picture to Burn",
+     "pts": 60
+    },
+    {
+     "a": "Tim McGraw",
+     "pts": 60
+    },
+    {
+     "a": "Should've Said No",
+     "pts": 60
+    },
+    {
+     "a": "Clean",
+     "pts": 60
+    },
+    {
+     "a": "Wonderland",
+     "pts": 60
+    },
+    {
+     "a": "How You Get the Girl",
+     "pts": 60
+    },
+    {
+     "a": "I Know Places",
+     "pts": 60
+    },
+    {
+     "a": "I Wish You Would",
+     "pts": 60
+    },
+    {
+     "a": "All You Had to Do Was Stay",
+     "pts": 60
+    },
+    {
+     "a": "This Love",
+     "pts": 60
+    },
+    {
+     "a": "Call It What You Want",
+     "pts": 60
+    },
+    {
+     "a": "Don't Blame Me",
+     "pts": 60
+    },
+    {
+     "a": "Dress",
+     "pts": 60
+    },
+    {
+     "a": "King of My Heart",
+     "pts": 60
+    },
+    {
+     "a": "New Year's Day",
+     "pts": 60
+    },
+    {
+     "a": "Dancing with Our Hands Tied",
+     "pts": 60
+    },
+    {
+     "a": "I Did Something Bad",
+     "pts": 60
+    },
+    {
+     "a": "So It Goes...",
+     "pts": 60
+    },
+    {
+     "a": "This Is Why We Can't Have Nice Things",
+     "pts": 60
+    },
+    {
+     "a": "The Archer",
+     "pts": 60
+    },
+    {
+     "a": "London Boy",
+     "pts": 60
+    },
+    {
+     "a": "Death by a Thousand Cuts",
+     "pts": 60
+    },
+    {
+     "a": "Miss Americana & the Heartbreak Prince",
+     "pts": 60
+    },
+    {
+     "a": "False God",
+     "pts": 60
+    },
+    {
+     "a": "I Forgot That You Existed",
+     "pts": 60
+    },
+    {
+     "a": "I Think He Knows",
+     "pts": 60
+    },
+    {
+     "a": "The 1",
+     "pts": 60
+    },
+    {
+     "a": "My Tears Ricochet",
+     "pts": 60
+    },
+    {
+     "a": "Mirrorball",
+     "pts": 60
+    },
+    {
+     "a": "Seven",
+     "pts": 60
+    },
+    {
+     "a": "Invisible String",
+     "pts": 60
+    },
+    {
+     "a": "Illicit Affairs",
+     "pts": 60
+    },
+    {
+     "a": "Mad Woman",
+     "pts": 60
+    },
+    {
+     "a": "Epiphany",
+     "pts": 60
+    },
+    {
+     "a": "Peace",
+     "pts": 60
+    },
+    {
+     "a": "Hoax",
+     "pts": 60
+    },
+    {
+     "a": "The Last Great American Dynasty",
+     "pts": 60
+    },
+    {
+     "a": "Gold Rush",
+     "pts": 60
+    },
+    {
+     "a": "'Tis the Damn Season",
+     "pts": 60,
+     "aka": [
+      "tis the damn season"
+     ]
+    },
+    {
+     "a": "Tolerate It",
+     "pts": 60
+    },
+    {
+     "a": "No Body, No Crime",
+     "pts": 60
+    },
+    {
+     "a": "Happiness",
+     "pts": 60
+    },
+    {
+     "a": "Dorothea",
+     "pts": 60
+    },
+    {
+     "a": "Coney Island",
+     "pts": 60
+    },
+    {
+     "a": "Ivy",
+     "pts": 60
+    },
+    {
+     "a": "Cowboy like Me",
+     "pts": 60
+    },
+    {
+     "a": "Long Story Short",
+     "pts": 60
+    },
+    {
+     "a": "Marjorie",
+     "pts": 60
+    },
+    {
+     "a": "Evermore",
+     "pts": 60
+    },
+    {
+     "a": "Mr. Perfectly Fine",
+     "pts": 60
+    },
+    {
+     "a": "You All Over Me",
+     "pts": 60
+    },
+    {
+     "a": "Nothing New",
+     "pts": 60
+    },
+    {
+     "a": "I Bet You Think About Me",
+     "pts": 60
+    },
+    {
+     "a": "Message in a Bottle",
+     "pts": 60
+    },
+    {
+     "a": "Maroon",
+     "pts": 60
+    },
+    {
+     "a": "Midnight Rain",
+     "pts": 60
+    },
+    {
+     "a": "Question...?",
+     "pts": 60
+    },
+    {
+     "a": "Vigilante Shit",
+     "pts": 60
+    },
+    {
+     "a": "Mastermind",
+     "pts": 60
+    },
+    {
+     "a": "You're on Your Own, Kid",
+     "pts": 60,
+     "aka": [
+      "youre on your own kid"
+     ]
+    },
+    {
+     "a": "Sweet Nothing",
+     "pts": 60
+    },
+    {
+     "a": "Would've, Could've, Should've",
+     "pts": 60,
+     "aka": [
+      "wouldve couldve shouldve"
+     ]
+    },
+    {
+     "a": "Hits Different",
+     "pts": 60
+    },
+    {
+     "a": "You're Losing Me",
+     "pts": 60
+    },
+    {
+     "a": "Now That We Don't Talk",
+     "pts": 60
+    },
+    {
+     "a": "Say Don't Go",
+     "pts": 60
+    },
+    {
+     "a": "'Slut!'",
+     "pts": 60,
+     "aka": [
+      "slut"
+     ]
+    },
+    {
+     "a": "Suburban Legends",
+     "pts": 60
+    },
+    {
+     "a": "Down Bad",
+     "pts": 60
+    },
+    {
+     "a": "So Long, London",
+     "pts": 60,
+     "aka": [
+      "so long london"
+     ]
+    },
+    {
+     "a": "But Daddy I Love Him",
+     "pts": 60
+    },
+    {
+     "a": "Florida!!!",
+     "pts": 60,
+     "aka": [
+      "florida"
+     ]
+    },
+    {
+     "a": "Guilty as Sin?",
+     "pts": 60
+    },
+    {
+     "a": "Who's Afraid of Little Old Me?",
+     "pts": 60
+    },
+    {
+     "a": "I Can Do It with a Broken Heart",
+     "pts": 60
+    },
+    {
+     "a": "The Smallest Man Who Ever Lived",
+     "pts": 60
+    },
+    {
+     "a": "The Alchemy",
+     "pts": 60
+    },
+    {
+     "a": "Clara Bow",
+     "pts": 60
+    },
+    {
+     "a": "The Black Dog",
+     "pts": 60
+    },
+    {
+     "a": "The Tortured Poets Department",
+     "pts": 60,
+     "aka": [
+      "tortured poets department",
+      "ttpd"
+     ]
+    },
+    {
+     "a": "Father Figure",
+     "pts": 60
+    },
+    {
+     "a": "Wood",
+     "pts": 60
+    },
+    {
+     "a": "Eldest Daughter",
+     "pts": 60
+    },
+    {
+     "a": "Ruin the Friendship",
+     "pts": 60
+    },
+    {
+     "a": "Actually Romantic",
+     "pts": 60
+    },
+    {
+     "a": "Wi$h Li$t",
+     "pts": 60,
+     "aka": [
+      "wish list"
+     ]
+    },
+    {
+     "a": "Cancelled!",
+     "pts": 60,
+     "aka": [
+      "cancelled"
+     ]
+    },
+    {
+     "a": "Honey",
+     "pts": 60
+    },
+    {
+     "a": "The Life of a Showgirl",
+     "pts": 60,
+     "aka": [
+      "life of a showgirl"
+     ]
+    },
+    {
+     "a": "Christmas Tree Farm",
+     "pts": 60
+    },
+    {
+     "a": "The Best Day",
+     "pts": 80
+    },
+    {
+     "a": "Change",
+     "pts": 80
+    },
+    {
+     "a": "Breathe",
+     "pts": 80
+    },
+    {
+     "a": "Hey Stephen",
+     "pts": 80
+    },
+    {
+     "a": "Forever & Always",
+     "pts": 80,
+     "aka": [
+      "forever and always"
+     ]
+    },
+    {
+     "a": "You're Not Sorry",
+     "pts": 80
+    },
+    {
+     "a": "The Way I Loved You",
+     "pts": 80
+    },
+    {
+     "a": "Tell Me Why",
+     "pts": 80
+    },
+    {
+     "a": "Jump Then Fall",
+     "pts": 80
+    },
+    {
+     "a": "Untouchable",
+     "pts": 80
+    },
+    {
+     "a": "Superstar",
+     "pts": 80
+    },
+    {
+     "a": "The Other Side of the Door",
+     "pts": 80
+    },
+    {
+     "a": "Dear John",
+     "pts": 80
+    },
+    {
+     "a": "Haunted",
+     "pts": 80
+    },
+    {
+     "a": "Innocent",
+     "pts": 80
+    },
+    {
+     "a": "Last Kiss",
+     "pts": 80
+    },
+    {
+     "a": "Ours",
+     "pts": 80
+    },
+    {
+     "a": "The Story of Us",
+     "pts": 80,
+     "aka": [
+      "story of us"
+     ]
+    },
+    {
+     "a": "Superman",
+     "pts": 80
+    },
+    {
+     "a": "Never Grow Up",
+     "pts": 80
+    },
+    {
+     "a": "Better than Revenge",
+     "pts": 80
+    },
+    {
+     "a": "If This Was a Movie",
+     "pts": 80
+    },
+    {
+     "a": "Today Was a Fairytale",
+     "pts": 80
+    },
+    {
+     "a": "Safe & Sound",
+     "pts": 80,
+     "aka": [
+      "safe and sound"
+     ]
+    },
+    {
+     "a": "Eyes Open",
+     "pts": 80
+    },
+    {
+     "a": "Holy Ground",
+     "pts": 80
+    },
+    {
+     "a": "I Almost Do",
+     "pts": 80
+    },
+    {
+     "a": "The Lucky One",
+     "pts": 80
+    },
+    {
+     "a": "The Moment I Knew",
+     "pts": 80
+    },
+    {
+     "a": "Sad Beautiful Tragic",
+     "pts": 80
+    },
+    {
+     "a": "Starlight",
+     "pts": 80
+    },
+    {
+     "a": "Stay Stay Stay",
+     "pts": 80
+    },
+    {
+     "a": "Treacherous",
+     "pts": 80
+    },
+    {
+     "a": "Girl at Home",
+     "pts": 80
+    },
+    {
+     "a": "Come Back... Be Here",
+     "pts": 80,
+     "aka": [
+      "come back be here"
+     ]
+    },
+    {
+     "a": "Ronan",
+     "pts": 80
+    },
+    {
+     "a": "Sweeter than Fiction",
+     "pts": 80
+    },
+    {
+     "a": "Highway Don't Care",
+     "pts": 80
+    },
+    {
+     "a": "You Are in Love",
+     "pts": 80
+    },
+    {
+     "a": "Beautiful Ghosts",
+     "pts": 80
+    },
+    {
+     "a": "It's Nice to Have a Friend",
+     "pts": 80
+    },
+    {
+     "a": "Afterglow",
+     "pts": 80
+    },
+    {
+     "a": "Soon You'll Get Better",
+     "pts": 80
+    },
+    {
+     "a": "Only the Young",
+     "pts": 80
+    },
+    {
+     "a": "Closure",
+     "pts": 80
+    },
+    {
+     "a": "It's Time to Go",
+     "pts": 80
+    },
+    {
+     "a": "Right Where You Left Me",
+     "pts": 80
+    },
+    {
+     "a": "Renegade",
+     "pts": 80
+    },
+    {
+     "a": "Gasoline",
+     "pts": 80
+    },
+    {
+     "a": "Run",
+     "pts": 80
+    },
+    {
+     "a": "That's When",
+     "pts": 80
+    },
+    {
+     "a": "The Very First Night",
+     "pts": 80
+    },
+    {
+     "a": "We Were Happy",
+     "pts": 80
+    },
+    {
+     "a": "Don't You",
+     "pts": 80
+    },
+    {
+     "a": "Forever Winter",
+     "pts": 80
+    },
+    {
+     "a": "Bye Bye Baby",
+     "pts": 80
+    },
+    {
+     "a": "Labyrinth",
+     "pts": 80
+    },
+    {
+     "a": "Paris",
+     "pts": 80
+    },
+    {
+     "a": "Glitch",
+     "pts": 80
+    },
+    {
+     "a": "High Infidelity",
+     "pts": 80
+    },
+    {
+     "a": "Bigger Than the Whole Sky",
+     "pts": 80
+    },
+    {
+     "a": "The Great War",
+     "pts": 80
+    },
+    {
+     "a": "Dear Reader",
+     "pts": 80
+    },
+    {
+     "a": "Electric Touch",
+     "pts": 80
+    },
+    {
+     "a": "Timeless",
+     "pts": 80
+    },
+    {
+     "a": "When Emma Falls in Love",
+     "pts": 80
+    },
+    {
+     "a": "I Can See You",
+     "pts": 80
+    },
+    {
+     "a": "Foolish One",
+     "pts": 80
+    },
+    {
+     "a": "Castles Crumbling",
+     "pts": 80
+    },
+    {
+     "a": "All of the Girls You Loved Before",
+     "pts": 80
+    },
+    {
+     "a": "The Alcott",
+     "pts": 80
+    },
+    {
+     "a": "My Boy Only Breaks His Favorite Toys",
+     "pts": 80
+    },
+    {
+     "a": "Fresh Out the Slammer",
+     "pts": 80
+    },
+    {
+     "a": "Loml",
+     "pts": 80
+    },
+    {
+     "a": "I Can Fix Him (No Really I Can)",
+     "pts": 80
+    },
+    {
+     "a": "I Hate It Here",
+     "pts": 80
+    },
+    {
+     "a": "I Look in People's Windows",
+     "pts": 80
+    },
+    {
+     "a": "The Prophecy",
+     "pts": 80
+    },
+    {
+     "a": "Cassandra",
+     "pts": 80
+    },
+    {
+     "a": "Peter",
+     "pts": 80
+    },
+    {
+     "a": "The Bolter",
+     "pts": 80
+    },
+    {
+     "a": "Robin",
+     "pts": 80
+    },
+    {
+     "a": "The Manuscript",
+     "pts": 80
+    },
+    {
+     "a": "The Albatross",
+     "pts": 80
+    },
+    {
+     "a": "Chloe or Sam or Sophia or Marcus",
+     "pts": 80
+    },
+    {
+     "a": "How Did It End?",
+     "pts": 80
+    },
+    {
+     "a": "So High School",
+     "pts": 80
+    },
+    {
+     "a": "Thank You Aimee",
+     "pts": 80
+    },
+    {
+     "a": "Imgonnagetyouback",
+     "pts": 80
+    },
+    {
+     "a": "Us",
+     "pts": 80
+    },
+    {
+     "a": "Carolina",
+     "pts": 80
+    },
+    {
+     "a": "Babe",
+     "pts": 80
+    },
+    {
+     "a": "Both of Us",
+     "pts": 80
+    },
+    {
+     "a": "Two Is Better Than One",
+     "pts": 80
+    },
+    {
+     "a": "Half of My Heart",
+     "pts": 80
+    },
+    {
+     "a": "Birch",
+     "pts": 80
+    },
+    {
+     "a": "Big Star",
+     "pts": 80
+    },
+    {
+     "a": "September",
+     "pts": 80
+    },
+    {
+     "a": "Macavity",
+     "pts": 80
+    },
+    {
+     "a": "Patient Zero",
+     "pts": 80
+    },
+    {
+     "a": "Cleveland!",
+     "pts": 80
+    },
+    {
+     "a": "Pink Clouding",
+     "pts": 80
+    },
+    {
+     "a": "Babylon",
+     "pts": 80
+    },
+    {
+     "a": "I Knew It I Knew You",
+     "pts": 80
+    },
+    {
+     "a": "Cold as You",
+     "pts": 100
+    },
+    {
+     "a": "Stay Beautiful",
+     "pts": 100
+    },
+    {
+     "a": "Mary's Song (Oh My My My)",
+     "pts": 100,
+     "aka": [
+      "marys song"
+     ]
+    },
+    {
+     "a": "Tied Together with a Smile",
+     "pts": 100
+    },
+    {
+     "a": "The Outside",
+     "pts": 100
+    },
+    {
+     "a": "A Place in This World",
+     "pts": 100
+    },
+    {
+     "a": "Invisible",
+     "pts": 100
+    },
+    {
+     "a": "A Perfectly Good Heart",
+     "pts": 100
+    },
+    {
+     "a": "I'm Only Me When I'm with You",
+     "pts": 100
+    },
+    {
+     "a": "Christmases When You Were Mine",
+     "pts": 100
+    },
+    {
+     "a": "Christmas Must Be Something More",
+     "pts": 100
+    },
+    {
+     "a": "Beautiful Eyes",
+     "pts": 100
+    },
+    {
+     "a": "I Heart ?",
+     "pts": 100
+    },
+    {
+     "a": "American Girl",
+     "pts": 100
+    },
+    {
+     "a": "Crazier",
+     "pts": 100
+    },
+    {
+     "a": "Come in with the Rain",
+     "pts": 100
+    },
+    {
+     "a": "Breathless",
+     "pts": 100
+    },
+    {
+     "a": "Bette Davis Eyes",
+     "pts": 100
+    },
+    {
+     "a": "The Last Time",
+     "pts": 100
+    },
+    {
+     "a": "Hold On",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Night Changes",
+    "Story of My Life",
+    "What Makes You Beautiful",
+    "Little Things",
+    "Perfect",
+    "Two Ghosts",
+    "Since U Been Gone"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a parent, sibling or kid of one of the boys",
+   "pool": "own",
+   "why": "not one of the boys' family!! (that we know of)",
+   "nope": {
+    "Theo Horan": "that's Niall's nephew!! (parents, siblings, kids only)",
+    "Eleanor Calder": "girlfriend, not family!!",
+    "Simon Cowell": "the dad of 1D, but not technically!!"
+   },
+   "answers": [
+    {
+     "a": "Gemma Styles",
+     "pts": 10,
+     "aka": [
+      "gemma"
+     ],
+     "credit": "Harry's big sister"
+    },
+    {
+     "a": "Anne Twist",
+     "pts": 25,
+     "aka": [
+      "anne",
+      "anne cox",
+      "anne styles"
+     ],
+     "credit": "Harry's mum"
+    },
+    {
+     "a": "Lottie Tomlinson",
+     "pts": 25,
+     "aka": [
+      "lottie",
+      "charlotte tomlinson"
+     ],
+     "credit": "Louis's sister"
+    },
+    {
+     "a": "Bear Payne",
+     "pts": 25,
+     "aka": [
+      "bear",
+      "bear grey payne"
+     ],
+     "credit": "Liam's son (b. 2017)"
+    },
+    {
+     "a": "Freddie Tomlinson",
+     "pts": 40,
+     "aka": [
+      "freddie",
+      "freddie reign tomlinson"
+     ],
+     "credit": "Louis's son (b. 2016)"
+    },
+    {
+     "a": "Khai Malik",
+     "pts": 40,
+     "aka": [
+      "khai"
+     ],
+     "credit": "Zayn's daughter (b. 2020)"
+    },
+    {
+     "a": "Greg Horan",
+     "pts": 40,
+     "aka": [
+      "greg"
+     ],
+     "credit": "Niall's big brother"
+    },
+    {
+     "a": "Johannah Deakin",
+     "pts": 40,
+     "aka": [
+      "jay",
+      "johannah",
+      "jay deakin",
+      "johannah poulston",
+      "jay tomlinson"
+     ],
+     "credit": "Louis's mum"
+    },
+    {
+     "a": "Karen Payne",
+     "pts": 40,
+     "aka": [
+      "karen"
+     ],
+     "credit": "Liam's mum"
+    },
+    {
+     "a": "Trisha Malik",
+     "pts": 40,
+     "aka": [
+      "trisha",
+      "tricia malik"
+     ],
+     "credit": "Zayn's mum"
+    },
+    {
+     "a": "Maura Gallagher",
+     "pts": 40,
+     "aka": [
+      "maura"
+     ],
+     "credit": "Niall's mum"
+    },
+    {
+     "a": "Des Styles",
+     "pts": 40,
+     "aka": [
+      "des"
+     ],
+     "credit": "Harry's dad"
+    },
+    {
+     "a": "Bobby Horan",
+     "pts": 60,
+     "aka": [
+      "bobby"
+     ],
+     "credit": "Niall's dad"
+    },
+    {
+     "a": "Geoff Payne",
+     "pts": 60,
+     "aka": [
+      "geoff"
+     ],
+     "credit": "Liam's dad"
+    },
+    {
+     "a": "Félicité Tomlinson",
+     "pts": 60,
+     "aka": [
+      "fizzy",
+      "felicite",
+      "fizzy tomlinson"
+     ],
+     "credit": "Louis's sister"
+    },
+    {
+     "a": "Doniya Malik",
+     "pts": 60,
+     "aka": [
+      "doniya"
+     ],
+     "credit": "Zayn's big sister"
+    },
+    {
+     "a": "Ruth Payne",
+     "pts": 60,
+     "aka": [
+      "ruth",
+      "ruth gibbins"
+     ],
+     "credit": "Liam's sister"
+    },
+    {
+     "a": "Nicola Payne",
+     "pts": 60,
+     "aka": [
+      "nicola"
+     ],
+     "credit": "Liam's sister"
+    },
+    {
+     "a": "Daisy Tomlinson",
+     "pts": 60,
+     "aka": [
+      "daisy"
+     ],
+     "credit": "Louis's sister (a twin!)"
+    },
+    {
+     "a": "Phoebe Tomlinson",
+     "pts": 60,
+     "aka": [
+      "phoebe"
+     ],
+     "credit": "Louis's sister (a twin!)"
+    },
+    {
+     "a": "Robin Twist",
+     "pts": 60,
+     "aka": [
+      "robin"
+     ],
+     "credit": "Harry's stepdad"
+    },
+    {
+     "a": "Yaser Malik",
+     "pts": 60,
+     "aka": [
+      "yaser"
+     ],
+     "credit": "Zayn's dad"
+    },
+    {
+     "a": "Waliyha Malik",
+     "pts": 80,
+     "aka": [
+      "waliyha"
+     ],
+     "credit": "Zayn's little sister"
+    },
+    {
+     "a": "Safaa Malik",
+     "pts": 80,
+     "aka": [
+      "safaa"
+     ],
+     "credit": "Zayn's little sister"
+    },
+    {
+     "a": "Mark Tomlinson",
+     "pts": 80,
+     "aka": [
+      "mark"
+     ],
+     "credit": "Louis's stepdad"
+    },
+    {
+     "a": "Ernest Deakin",
+     "pts": 80,
+     "aka": [
+      "ernest"
+     ],
+     "credit": "Louis's little brother (a twin!)"
+    },
+    {
+     "a": "Doris Deakin",
+     "pts": 80,
+     "aka": [
+      "doris"
+     ],
+     "credit": "Louis's little sister (a twin!)"
+    },
+    {
+     "a": "Dan Deakin",
+     "pts": 100,
+     "aka": [
+      "dan"
+     ],
+     "credit": "Louis's stepdad"
+    },
+    {
+     "a": "Troy Austin",
+     "pts": 100,
+     "aka": [
+      "troy"
+     ],
+     "credit": "Louis's biological dad"
+    }
+   ],
+   "decoys": [
+    "Theo Horan",
+    "Eleanor Calder",
+    "Simon Cowell"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name an Irish county",
+   "pool": "own",
+   "dict": "cities",
+   "why": "not an Irish county!!",
+   "nope": {
+    "Mullingar": "that's Niall's town!! which county is it in?",
+    "Belfast": "that's a city!! it's in County Antrim",
+    "Dublin City": "just \"Dublin\" works!!",
+    "Ulster": "that's a province!! counties are smaller",
+    "Munster": "that's a province!! counties are smaller",
+    "Leinster": "that's a province!! counties are smaller",
+    "Connacht": "that's a province!! counties are smaller",
+    "Yorkshire": "that's in England!! wrong island",
+    "Lancashire": "that's in England!! wrong island"
+   },
+   "answers": [
+    {
+     "a": "Dublin",
+     "pts": 10,
+     "aka": [
+      "county dublin",
+      "co dublin",
+      "co. dublin"
+     ]
+    },
+    {
+     "a": "Cork",
+     "pts": 25,
+     "aka": [
+      "county cork",
+      "co cork",
+      "co. cork"
+     ]
+    },
+    {
+     "a": "Galway",
+     "pts": 25,
+     "aka": [
+      "county galway",
+      "co galway",
+      "co. galway"
+     ]
+    },
+    {
+     "a": "Kerry",
+     "pts": 25,
+     "aka": [
+      "county kerry",
+      "co kerry",
+      "co. kerry"
+     ]
+    },
+    {
+     "a": "Westmeath",
+     "pts": 40,
+     "aka": [
+      "county westmeath",
+      "co westmeath",
+      "co. westmeath"
+     ],
+     "credit": "NIALL'S COUNTY!! ♥ (Mullingar)"
+    },
+    {
+     "a": "Kildare",
+     "pts": 40,
+     "aka": [
+      "county kildare",
+      "co kildare",
+      "co. kildare"
+     ]
+    },
+    {
+     "a": "Limerick",
+     "pts": 40,
+     "aka": [
+      "county limerick",
+      "co limerick",
+      "co. limerick"
+     ]
+    },
+    {
+     "a": "Wicklow",
+     "pts": 40,
+     "aka": [
+      "county wicklow",
+      "co wicklow",
+      "co. wicklow"
+     ]
+    },
+    {
+     "a": "Donegal",
+     "pts": 40,
+     "aka": [
+      "county donegal",
+      "co donegal",
+      "co. donegal"
+     ]
+    },
+    {
+     "a": "Mayo",
+     "pts": 40,
+     "aka": [
+      "county mayo",
+      "co mayo",
+      "co. mayo"
+     ]
+    },
+    {
+     "a": "Clare",
+     "pts": 40,
+     "aka": [
+      "county clare",
+      "co clare",
+      "co. clare"
+     ]
+    },
+    {
+     "a": "Antrim",
+     "pts": 40,
+     "aka": [
+      "county antrim",
+      "co antrim",
+      "co. antrim"
+     ],
+     "credit": "Northern Ireland"
+    },
+    {
+     "a": "Kilkenny",
+     "pts": 40,
+     "aka": [
+      "county kilkenny",
+      "co kilkenny",
+      "co. kilkenny"
+     ]
+    },
+    {
+     "a": "Waterford",
+     "pts": 40,
+     "aka": [
+      "county waterford",
+      "co waterford",
+      "co. waterford"
+     ]
+    },
+    {
+     "a": "Tipperary",
+     "pts": 40,
+     "aka": [
+      "county tipperary",
+      "co tipperary",
+      "co. tipperary",
+      "tipp"
+     ]
+    },
+    {
+     "a": "Meath",
+     "pts": 60,
+     "aka": [
+      "county meath",
+      "co meath",
+      "co. meath"
+     ]
+    },
+    {
+     "a": "Wexford",
+     "pts": 60,
+     "aka": [
+      "county wexford",
+      "co wexford",
+      "co. wexford"
+     ]
+    },
+    {
+     "a": "Sligo",
+     "pts": 60,
+     "aka": [
+      "county sligo",
+      "co sligo",
+      "co. sligo"
+     ]
+    },
+    {
+     "a": "Louth",
+     "pts": 60,
+     "aka": [
+      "county louth",
+      "co louth",
+      "co. louth"
+     ]
+    },
+    {
+     "a": "Roscommon",
+     "pts": 60,
+     "aka": [
+      "county roscommon",
+      "co roscommon",
+      "co. roscommon"
+     ]
+    },
+    {
+     "a": "Down",
+     "pts": 60,
+     "aka": [
+      "county down",
+      "co down",
+      "co. down"
+     ],
+     "credit": "Northern Ireland"
+    },
+    {
+     "a": "Armagh",
+     "pts": 60,
+     "aka": [
+      "county armagh",
+      "co armagh",
+      "co. armagh"
+     ],
+     "credit": "Northern Ireland"
+    },
+    {
+     "a": "Tyrone",
+     "pts": 60,
+     "aka": [
+      "county tyrone",
+      "co tyrone",
+      "co. tyrone"
+     ],
+     "credit": "Northern Ireland"
+    },
+    {
+     "a": "Derry",
+     "pts": 60,
+     "aka": [
+      "county derry",
+      "co derry",
+      "co. derry",
+      "londonderry",
+      "county londonderry"
+     ],
+     "credit": "Northern Ireland"
+    },
+    {
+     "a": "Laois",
+     "pts": 80,
+     "aka": [
+      "county laois",
+      "co laois",
+      "co. laois"
+     ]
+    },
+    {
+     "a": "Offaly",
+     "pts": 80,
+     "aka": [
+      "county offaly",
+      "co offaly",
+      "co. offaly"
+     ]
+    },
+    {
+     "a": "Longford",
+     "pts": 80,
+     "aka": [
+      "county longford",
+      "co longford",
+      "co. longford"
+     ]
+    },
+    {
+     "a": "Leitrim",
+     "pts": 80,
+     "aka": [
+      "county leitrim",
+      "co leitrim",
+      "co. leitrim"
+     ]
+    },
+    {
+     "a": "Cavan",
+     "pts": 80,
+     "aka": [
+      "county cavan",
+      "co cavan",
+      "co. cavan"
+     ]
+    },
+    {
+     "a": "Monaghan",
+     "pts": 80,
+     "aka": [
+      "county monaghan",
+      "co monaghan",
+      "co. monaghan"
+     ]
+    },
+    {
+     "a": "Carlow",
+     "pts": 80,
+     "aka": [
+      "county carlow",
+      "co carlow",
+      "co. carlow"
+     ]
+    },
+    {
+     "a": "Fermanagh",
+     "pts": 80,
+     "aka": [
+      "county fermanagh",
+      "co fermanagh",
+      "co. fermanagh"
+     ],
+     "credit": "Northern Ireland"
+    }
+   ],
+   "decoys": [
+    "Mullingar",
+    "Belfast",
+    "Dublin City",
+    "Ulster",
+    "Munster",
+    "Leinster",
+    "Connacht",
+    "Yorkshire",
+    "Lancashire"
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a fruit",
+   "pool": "own",
+   "why": "is that a fruit??",
+   "nope": {
+    "Carrot": "that's a vegetable!!",
+    "Potato": "that's a vegetable!!",
+    "Broccoli": "that's a vegetable!!",
+    "Lettuce": "that's a vegetable!!",
+    "Onion": "that's a vegetable!!",
+    "Spinach": "that's a vegetable!!",
+    "Sunflower": "that's a flower (and a Harry song)!! not a fruit"
+   },
+   "answers": [
+    {
+     "a": "Apple",
+     "pts": 10
+    },
+    {
+     "a": "Banana",
+     "pts": 25
+    },
+    {
+     "a": "Orange",
+     "pts": 25
+    },
+    {
+     "a": "Strawberry",
+     "pts": 25
+    },
+    {
+     "a": "Watermelon",
+     "pts": 25,
+     "aka": [
+      "watermelon sugar"
+     ],
+     "credit": "♪ Watermelon Sugar!!"
+    },
+    {
+     "a": "Grape",
+     "pts": 25,
+     "aka": [
+      "grapes",
+      "grapejuice",
+      "grape juice"
+     ],
+     "credit": "♪ Grapejuice (Harry's House)"
+    },
+    {
+     "a": "Mango",
+     "pts": 40
+    },
+    {
+     "a": "Pineapple",
+     "pts": 40
+    },
+    {
+     "a": "Cherry",
+     "pts": 40,
+     "aka": [
+      "cherries"
+     ],
+     "credit": "♪ Cherry (Fine Line)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "aka": [
+      "kiwi fruit",
+      "kiwifruit"
+     ],
+     "credit": "♪ Kiwi (Harry, 2017)"
+    },
+    {
+     "a": "Peach",
+     "pts": 40,
+     "aka": [
+      "peaches"
+     ]
+    },
+    {
+     "a": "Pear",
+     "pts": 40
+    },
+    {
+     "a": "Lemon",
+     "pts": 40,
+     "aka": [
+      "lemons",
+      "lemonade"
+     ],
+     "credit": "♪ Lemonade (Louis, 2025)"
+    },
+    {
+     "a": "Blueberry",
+     "pts": 40,
+     "aka": [
+      "blueberries"
+     ]
+    },
+    {
+     "a": "Melon",
+     "pts": 40
+    },
+    {
+     "a": "Lime",
+     "pts": 60
+    },
+    {
+     "a": "Raspberry",
+     "pts": 60,
+     "aka": [
+      "raspberries"
+     ]
+    },
+    {
+     "a": "Blackberry",
+     "pts": 60,
+     "aka": [
+      "blackberries"
+     ]
+    },
+    {
+     "a": "Plum",
+     "pts": 60
+    },
+    {
+     "a": "Apricot",
+     "pts": 60
+    },
+    {
+     "a": "Coconut",
+     "pts": 60
+    },
+    {
+     "a": "Papaya",
+     "pts": 60
+    },
+    {
+     "a": "Grapefruit",
+     "pts": 60
+    },
+    {
+     "a": "Pomegranate",
+     "pts": 60
+    },
+    {
+     "a": "Avocado",
+     "pts": 60,
+     "credit": "technically!!"
+    },
+    {
+     "a": "Cranberry",
+     "pts": 60,
+     "aka": [
+      "cranberries"
+     ]
+    },
+    {
+     "a": "Tomato",
+     "pts": 80,
+     "credit": "technically a fruit!!"
+    },
+    {
+     "a": "Fig",
+     "pts": 80
+    },
+    {
+     "a": "Nectarine",
+     "pts": 80
+    },
+    {
+     "a": "Passion fruit",
+     "pts": 80,
+     "aka": [
+      "passionfruit"
+     ]
+    },
+    {
+     "a": "Dragon fruit",
+     "pts": 80,
+     "aka": [
+      "dragonfruit",
+      "pitaya"
+     ]
+    },
+    {
+     "a": "Lychee",
+     "pts": 80,
+     "aka": [
+      "litchi"
+     ]
+    },
+    {
+     "a": "Guava",
+     "pts": 80
+    },
+    {
+     "a": "Cantaloupe",
+     "pts": 80
+    },
+    {
+     "a": "Honeydew",
+     "pts": 80,
+     "aka": [
+      "honeydew melon"
+     ]
+    },
+    {
+     "a": "Clementine",
+     "pts": 80
+    },
+    {
+     "a": "Tangerine",
+     "pts": 80
+    },
+    {
+     "a": "Mandarin",
+     "pts": 80
+    },
+    {
+     "a": "Satsuma",
+     "pts": 80
+    },
+    {
+     "a": "Blood orange",
+     "pts": 80
+    },
+    {
+     "a": "Date",
+     "pts": 80,
+     "aka": [
+      "dates"
+     ]
+    },
+    {
+     "a": "Plantain",
+     "pts": 80
+    },
+    {
+     "a": "Persimmon",
+     "pts": 100
+    },
+    {
+     "a": "Durian",
+     "pts": 100
+    },
+    {
+     "a": "Jackfruit",
+     "pts": 100
+    },
+    {
+     "a": "Starfruit",
+     "pts": 100,
+     "aka": [
+      "star fruit",
+      "carambola"
+     ]
+    },
+    {
+     "a": "Kumquat",
+     "pts": 100
+    },
+    {
+     "a": "Quince",
+     "pts": 100
+    },
+    {
+     "a": "Gooseberry",
+     "pts": 100,
+     "aka": [
+      "gooseberries"
+     ]
+    },
+    {
+     "a": "Elderberry",
+     "pts": 100
+    },
+    {
+     "a": "Mulberry",
+     "pts": 100
+    },
+    {
+     "a": "Rambutan",
+     "pts": 100
+    },
+    {
+     "a": "Ackee",
+     "pts": 100
+    },
+    {
+     "a": "Soursop",
+     "pts": 100
+    },
+    {
+     "a": "Feijoa",
+     "pts": 100
+    },
+    {
+     "a": "Loquat",
+     "pts": 100
+    },
+    {
+     "a": "Boysenberry",
+     "pts": 100
+    },
+    {
+     "a": "Cherimoya",
+     "pts": 100
+    },
+    {
+     "a": "Olive",
+     "pts": 100,
+     "credit": "technically!!"
+    },
+    {
+     "a": "Cucumber",
+     "pts": 100,
+     "credit": "botanically, yes!!"
+    }
+   ],
+   "decoys": [
+    "Carrot",
+    "Potato",
+    "Broccoli",
+    "Lettuce",
+    "Onion",
+    "Spinach",
+    "Sunflower"
+   ]
+  }
+ ]
+}

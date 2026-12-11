@@ -1,0 +1,2009 @@
+{
+ "quiz": 14,
+ "date": "2026-12-22",
+ "questions": [
+  {
+   "host": "liam",
+   "prompt": "name a 1D song that starts with a letter in L·I·A·M",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "{first} isn't in LIAM!!",
+   "answers": [
+    {
+     "a": "Little Things",
+     "pts": 10
+    },
+    {
+     "a": "Live While We're Young",
+     "pts": 25
+    },
+    {
+     "a": "Midnight Memories",
+     "pts": 25
+    },
+    {
+     "a": "More Than This",
+     "pts": 40
+    },
+    {
+     "a": "I Wish",
+     "pts": 40
+    },
+    {
+     "a": "Moments",
+     "pts": 40
+    },
+    {
+     "a": "Last First Kiss",
+     "pts": 40
+    },
+    {
+     "a": "Little Black Dress",
+     "pts": 40
+    },
+    {
+     "a": "Little White Lies",
+     "pts": 40
+    },
+    {
+     "a": "Infinity",
+     "pts": 40
+    },
+    {
+     "a": "If I Could Fly",
+     "pts": 40
+    },
+    {
+     "a": "Long Way Down",
+     "pts": 40
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 40
+    },
+    {
+     "a": "I Want",
+     "pts": 60
+    },
+    {
+     "a": "I Would",
+     "pts": 60
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 60
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "Alive",
+     "pts": 80
+    },
+    {
+     "a": "Illusion",
+     "pts": 80
+    },
+    {
+     "a": "Act My Age",
+     "pts": 80
+    },
+    {
+     "a": "A.M.",
+     "pts": 80
+    },
+    {
+     "a": "Another World",
+     "pts": 100
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    },
+    {
+     "a": "Magic",
+     "pts": 100
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "zayn",
+   "prompt": "name a Little Mix song",
+   "pool": "own",
+   "dict": "songs",
+   "why": "hmm... is that a Little Mix song??",
+   "dictLine": "that's {by}, not Little Mix!!",
+   "nope": {
+    "Pillowtalk": "that's ZAYN!! (we know, we know)",
+    "Night Changes": "that's 1D!! not Little Mix"
+   },
+   "answers": [
+    {
+     "a": "Black Magic",
+     "pts": 10
+    },
+    {
+     "a": "Shout Out to My Ex",
+     "pts": 25
+    },
+    {
+     "a": "Wings",
+     "pts": 25
+    },
+    {
+     "a": "Touch",
+     "pts": 25
+    },
+    {
+     "a": "Woman Like Me",
+     "pts": 25,
+     "credit": "with Nicki Minaj"
+    },
+    {
+     "a": "Sweet Melody",
+     "pts": 25
+    },
+    {
+     "a": "DNA",
+     "pts": 40
+    },
+    {
+     "a": "Move",
+     "pts": 40
+    },
+    {
+     "a": "Salute",
+     "pts": 40
+    },
+    {
+     "a": "Secret Love Song",
+     "pts": 40,
+     "credit": "with Jason Derulo"
+    },
+    {
+     "a": "Hair",
+     "pts": 40
+    },
+    {
+     "a": "Power",
+     "pts": 40,
+     "credit": "with Stormzy"
+    },
+    {
+     "a": "No More Sad Songs",
+     "pts": 40
+    },
+    {
+     "a": "Break Up Song",
+     "pts": 40
+    },
+    {
+     "a": "Holiday",
+     "pts": 40
+    },
+    {
+     "a": "Confetti",
+     "pts": 40
+    },
+    {
+     "a": "Love Me Like You",
+     "pts": 40
+    },
+    {
+     "a": "Change Your Life",
+     "pts": 40
+    },
+    {
+     "a": "Little Me",
+     "pts": 40
+    },
+    {
+     "a": "How Ya Doin'?",
+     "pts": 40,
+     "aka": [
+      "how ya doin"
+     ]
+    },
+    {
+     "a": "Cannonball",
+     "pts": 40,
+     "credit": "their X Factor winner's single!!"
+    },
+    {
+     "a": "Word Up!",
+     "pts": 40
+    },
+    {
+     "a": "Heartbreak Anthem",
+     "pts": 40,
+     "credit": "with Galantis & David Guetta"
+    },
+    {
+     "a": "Kiss My (Uh-Oh)",
+     "pts": 40,
+     "aka": [
+      "kiss my uh oh",
+      "kiss my"
+     ],
+     "credit": "with Anne-Marie"
+    },
+    {
+     "a": "Wasabi",
+     "pts": 40
+    },
+    {
+     "a": "Reggaetón Lento",
+     "pts": 40,
+     "aka": [
+      "reggaeton lento"
+     ],
+     "credit": "with CNCO"
+    },
+    {
+     "a": "Bounce Back",
+     "pts": 40
+    },
+    {
+     "a": "Wishing on a Star",
+     "pts": 40,
+     "credit": "with 1D AND JLS!! (2011)"
+    },
+    {
+     "a": "Always Be Together",
+     "pts": 60
+    },
+    {
+     "a": "Stereo Soldier",
+     "pts": 60
+    },
+    {
+     "a": "Pretend It's OK",
+     "pts": 60
+    },
+    {
+     "a": "Turn Your Face",
+     "pts": 60
+    },
+    {
+     "a": "We Are Who We Are",
+     "pts": 60
+    },
+    {
+     "a": "Red Planet",
+     "pts": 60
+    },
+    {
+     "a": "Going Nowhere",
+     "pts": 60
+    },
+    {
+     "a": "Madhouse",
+     "pts": 60
+    },
+    {
+     "a": "Nothing Feels Like You",
+     "pts": 60
+    },
+    {
+     "a": "Towers",
+     "pts": 60
+    },
+    {
+     "a": "Competition",
+     "pts": 60
+    },
+    {
+     "a": "These Four Walls",
+     "pts": 60
+    },
+    {
+     "a": "About the Boy",
+     "pts": 60
+    },
+    {
+     "a": "Boy",
+     "pts": 60
+    },
+    {
+     "a": "Good Enough",
+     "pts": 60
+    },
+    {
+     "a": "Mr Loverboy",
+     "pts": 60,
+     "aka": [
+      "mr. loverboy"
+     ]
+    },
+    {
+     "a": "A Different Beat",
+     "pts": 60
+    },
+    {
+     "a": "Weird People",
+     "pts": 60
+    },
+    {
+     "a": "Grown",
+     "pts": 60
+    },
+    {
+     "a": "I Love You",
+     "pts": 60
+    },
+    {
+     "a": "OMG",
+     "pts": 60
+    },
+    {
+     "a": "Lightning",
+     "pts": 60
+    },
+    {
+     "a": "A.D.I.D.A.S.",
+     "pts": 60,
+     "aka": [
+      "adidas"
+     ]
+    },
+    {
+     "a": "Love Me or Leave Me",
+     "pts": 60
+    },
+    {
+     "a": "The End",
+     "pts": 60
+    },
+    {
+     "a": "F.U.",
+     "pts": 60,
+     "aka": [
+      "fu"
+     ]
+    },
+    {
+     "a": "Oops",
+     "pts": 60,
+     "credit": "with Charlie Puth"
+    },
+    {
+     "a": "You Gotta Not",
+     "pts": 60
+    },
+    {
+     "a": "Down & Dirty",
+     "pts": 60,
+     "aka": [
+      "down and dirty"
+     ]
+    },
+    {
+     "a": "Your Love",
+     "pts": 60
+    },
+    {
+     "a": "Nobody Like You",
+     "pts": 60
+    },
+    {
+     "a": "Private Show",
+     "pts": 60
+    },
+    {
+     "a": "Nothing Else Matters",
+     "pts": 60
+    },
+    {
+     "a": "The National Manthem",
+     "pts": 60
+    },
+    {
+     "a": "Think About Us",
+     "pts": 60
+    },
+    {
+     "a": "Strip",
+     "pts": 60
+    },
+    {
+     "a": "Monster in Me",
+     "pts": 60
+    },
+    {
+     "a": "Joan of Arc",
+     "pts": 60
+    },
+    {
+     "a": "Love a Girl Right",
+     "pts": 60
+    },
+    {
+     "a": "American Boy",
+     "pts": 60
+    },
+    {
+     "a": "Told You So",
+     "pts": 60
+    },
+    {
+     "a": "More Than Words",
+     "pts": 60
+    },
+    {
+     "a": "Motivate",
+     "pts": 60
+    },
+    {
+     "a": "Notice",
+     "pts": 60
+    },
+    {
+     "a": "The Cure",
+     "pts": 60
+    },
+    {
+     "a": "Only You",
+     "pts": 60,
+     "credit": "with Cheat Codes"
+    },
+    {
+     "a": "Happiness",
+     "pts": 60
+    },
+    {
+     "a": "Not a Pop Song",
+     "pts": 60
+    },
+    {
+     "a": "Nothing But My Feelings",
+     "pts": 60
+    },
+    {
+     "a": "Gloves Up",
+     "pts": 60
+    },
+    {
+     "a": "A Mess (Happy 4 U)",
+     "pts": 60,
+     "aka": [
+      "a mess"
+     ]
+    },
+    {
+     "a": "My Love Won't Let You Down",
+     "pts": 60
+    },
+    {
+     "a": "Rendezvous",
+     "pts": 60
+    },
+    {
+     "a": "If You Want My Love",
+     "pts": 60
+    },
+    {
+     "a": "Breathe",
+     "pts": 60
+    },
+    {
+     "a": "One I've Been Missing",
+     "pts": 60
+    },
+    {
+     "a": "No Time for Tears",
+     "pts": 60,
+     "credit": "with Nathan Dawe"
+    },
+    {
+     "a": "Love (Sweet Love)",
+     "pts": 60,
+     "aka": [
+      "love sweet love"
+     ]
+    },
+    {
+     "a": "No",
+     "pts": 60
+    },
+    {
+     "a": "Between Us",
+     "pts": 60
+    },
+    {
+     "a": "Cut You Off",
+     "pts": 60
+    },
+    {
+     "a": "Love Drunk",
+     "pts": 80
+    },
+    {
+     "a": "Make You Believe",
+     "pts": 80
+    },
+    {
+     "a": "Case Closed",
+     "pts": 80
+    },
+    {
+     "a": "See Me Now",
+     "pts": 80
+    },
+    {
+     "a": "They Just Don't Know You",
+     "pts": 80
+    },
+    {
+     "a": "Stand Down",
+     "pts": 80
+    },
+    {
+     "a": "I Won't",
+     "pts": 80
+    },
+    {
+     "a": "Secret Love Song, Pt. II",
+     "pts": 80,
+     "aka": [
+      "secret love song pt 2",
+      "secret love song part 2"
+     ]
+    },
+    {
+     "a": "Clued Up",
+     "pts": 80
+    },
+    {
+     "a": "The Beginning",
+     "pts": 80
+    },
+    {
+     "a": "Beep Beep",
+     "pts": 80
+    },
+    {
+     "a": "Freak",
+     "pts": 80
+    },
+    {
+     "a": "Forget You Not",
+     "pts": 80
+    },
+    {
+     "a": "Woman's World",
+     "pts": 80
+    },
+    {
+     "a": "If I Get My Way",
+     "pts": 80
+    },
+    {
+     "a": "Is Your Love Enough?",
+     "pts": 80
+    },
+    {
+     "a": "Dear Lover",
+     "pts": 80
+    },
+    {
+     "a": "Trash",
+     "pts": 80
+    },
+    {
+     "a": "Une Autre Personne",
+     "pts": 100
+    },
+    {
+     "a": "Dreamin' Together",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Pillowtalk",
+    "Night Changes"
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a word that appears in a 1D song title",
+   "pool": "own",
+   "why": "not in any 1D song title!!",
+   "nope": {
+    "Baby": "that's Bieber!! not in a 1D title",
+    "Direction": "not a title word!! (just the band name)",
+    "Forever": "not in a 1D title!! (Harry's \"Forever\"? nope)",
+    "Watermelon": "that's Harry solo!!",
+    "Sugar": "that's Harry solo!!",
+    "Pillowtalk": "that's Zayn solo!!"
+   },
+   "answers": [
+    {
+     "a": "You",
+     "pts": 10,
+     "credit": "“What Makes You Beautiful”, “Gotta Be You”, “Everything About You” +9 more"
+    },
+    {
+     "a": "I",
+     "pts": 25,
+     "credit": "“I Wish”, “I Want”, “I Should Have Kissed You” +4 more"
+    },
+    {
+     "a": "A",
+     "pts": 25,
+     "credit": "“Tell Me a Lie”, “Half a Heart”, “Once in a Lifetime” +2 more"
+    },
+    {
+     "a": "My",
+     "pts": 25,
+     "credit": "“Stole My Heart”, “Change My Mind”, “Story of My Life” +2 more"
+    },
+    {
+     "a": "The",
+     "pts": 25,
+     "credit": "“Still the One”, “Through the Dark”, “End of the Day” +1 more"
+    },
+    {
+     "a": "What",
+     "pts": 40,
+     "credit": "“What Makes You Beautiful”, “What a Feeling”"
+    },
+    {
+     "a": "Makes",
+     "pts": 40,
+     "credit": "“What Makes You Beautiful”"
+    },
+    {
+     "a": "Beautiful",
+     "pts": 40,
+     "credit": "“What Makes You Beautiful”"
+    },
+    {
+     "a": "Gotta",
+     "pts": 40,
+     "credit": "“Gotta Be You”"
+    },
+    {
+     "a": "Be",
+     "pts": 40,
+     "credit": "“Gotta Be You”"
+    },
+    {
+     "a": "One",
+     "pts": 40,
+     "credit": "“One Thing”, “Still the One”, “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Thing",
+     "pts": 40,
+     "credit": "“One Thing”"
+    },
+    {
+     "a": "Than",
+     "pts": 40,
+     "credit": "“More Than This”, “Better Than Words”"
+    },
+    {
+     "a": "Up",
+     "pts": 40,
+     "credit": "“Up All Night”, “Stand Up”"
+    },
+    {
+     "a": "Night",
+     "pts": 40,
+     "credit": "“Up All Night”, “Night Changes”"
+    },
+    {
+     "a": "Me",
+     "pts": 40,
+     "credit": "“Tell Me a Lie”, “Rock Me”, “Drag Me Down”"
+    },
+    {
+     "a": "Want",
+     "pts": 40,
+     "credit": "“I Want”, “I Want to Write You a Song”"
+    },
+    {
+     "a": "About",
+     "pts": 40,
+     "credit": "“Everything About You”, “They Don't Know About Us”"
+    },
+    {
+     "a": "Heart",
+     "pts": 40,
+     "credit": "“Stole My Heart”, “Heart Attack”, “Half a Heart”"
+    },
+    {
+     "a": "Another",
+     "pts": 40,
+     "credit": "“Another World”, “One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Live",
+     "pts": 40,
+     "credit": "“Live While We're Young”"
+    },
+    {
+     "a": "While",
+     "pts": 40,
+     "credit": "“Live While We're Young”"
+    },
+    {
+     "a": "We're",
+     "pts": 40,
+     "credit": "“Live While We're Young”"
+    },
+    {
+     "a": "Young",
+     "pts": 40,
+     "credit": "“Live While We're Young”"
+    },
+    {
+     "a": "Kiss",
+     "pts": 40,
+     "credit": "“Kiss You”, “Last First Kiss”"
+    },
+    {
+     "a": "Little",
+     "pts": 40,
+     "credit": "“Little Things”, “Little Black Dress”, “Little White Lies”"
+    },
+    {
+     "a": "Things",
+     "pts": 40,
+     "credit": "“Little Things”"
+    },
+    {
+     "a": "First",
+     "pts": 40,
+     "credit": "“Last First Kiss”, “Loved You First”"
+    },
+    {
+     "a": "Change",
+     "pts": 40,
+     "credit": "“Change My Mind”, “Change Your Ticket”"
+    },
+    {
+     "a": "Don't",
+     "pts": 40,
+     "credit": "“They Don't Know About Us”, “Don't Forget Where You Belong”, “Why Don't We Go There?”"
+    },
+    {
+     "a": "Know",
+     "pts": 40,
+     "credit": "“They Don't Know About Us”, “Does He Know?”"
+    },
+    {
+     "a": "Love",
+     "pts": 40,
+     "credit": "“Summer Love”, “Love You Goodbye”"
+    },
+    {
+     "a": "Best",
+     "pts": 40,
+     "credit": "“Best Song Ever”"
+    },
+    {
+     "a": "Song",
+     "pts": 40,
+     "credit": "“Best Song Ever”, “I Want to Write You a Song”"
+    },
+    {
+     "a": "Ever",
+     "pts": 40,
+     "credit": "“Best Song Ever”"
+    },
+    {
+     "a": "Story",
+     "pts": 40,
+     "credit": "“Story of My Life”"
+    },
+    {
+     "a": "Of",
+     "pts": 40,
+     "credit": "“Story of My Life”, “End of the Day”"
+    },
+    {
+     "a": "Life",
+     "pts": 40,
+     "credit": "“Story of My Life”"
+    },
+    {
+     "a": "Midnight",
+     "pts": 40,
+     "credit": "“Midnight Memories”"
+    },
+    {
+     "a": "Memories",
+     "pts": 40,
+     "credit": "“Midnight Memories”"
+    },
+    {
+     "a": "Where",
+     "pts": 40,
+     "credit": "“Don't Forget Where You Belong”, “Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Go",
+     "pts": 40,
+     "credit": "“Why Don't We Go There?”, “Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Way",
+     "pts": 40,
+     "credit": "“One Way or Another (Teenage Kicks)”, “Long Way Down”"
+    },
+    {
+     "a": "Or",
+     "pts": 40,
+     "credit": "“One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Teenage",
+     "pts": 40,
+     "credit": "“One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Kicks",
+     "pts": 40,
+     "credit": "“One Way or Another (Teenage Kicks)”"
+    },
+    {
+     "a": "Steal",
+     "pts": 40,
+     "credit": "“Steal My Girl”"
+    },
+    {
+     "a": "Girl",
+     "pts": 40,
+     "credit": "“Steal My Girl”, “Girl Almighty”"
+    },
+    {
+     "a": "To",
+     "pts": 40,
+     "credit": "“Ready to Run”, “I Want to Write You a Song”"
+    },
+    {
+     "a": "Changes",
+     "pts": 40,
+     "credit": "“Night Changes”"
+    },
+    {
+     "a": "In",
+     "pts": 40,
+     "credit": "“Once in a Lifetime”, “Walking in the Wind”"
+    },
+    {
+     "a": "Drag",
+     "pts": 40,
+     "credit": "“Drag Me Down”"
+    },
+    {
+     "a": "Down",
+     "pts": 40,
+     "credit": "“Drag Me Down”, “Long Way Down”"
+    },
+    {
+     "a": "Perfect",
+     "pts": 40,
+     "credit": "“Perfect”"
+    },
+    {
+     "a": "History",
+     "pts": 40,
+     "credit": "“History”"
+    },
+    {
+     "a": "More",
+     "pts": 60,
+     "credit": "“More Than This”"
+    },
+    {
+     "a": "This",
+     "pts": 60,
+     "credit": "“More Than This”"
+    },
+    {
+     "a": "All",
+     "pts": 60,
+     "credit": "“Up All Night”"
+    },
+    {
+     "a": "Wish",
+     "pts": 60,
+     "credit": "“I Wish”"
+    },
+    {
+     "a": "Tell",
+     "pts": 60,
+     "credit": "“Tell Me a Lie”"
+    },
+    {
+     "a": "Lie",
+     "pts": 60,
+     "credit": "“Tell Me a Lie”"
+    },
+    {
+     "a": "Taken",
+     "pts": 60,
+     "credit": "“Taken”"
+    },
+    {
+     "a": "Everything",
+     "pts": 60,
+     "credit": "“Everything About You”"
+    },
+    {
+     "a": "Same",
+     "pts": 60,
+     "credit": "“Same Mistakes”"
+    },
+    {
+     "a": "Mistakes",
+     "pts": 60,
+     "credit": "“Same Mistakes”"
+    },
+    {
+     "a": "Save",
+     "pts": 60,
+     "credit": "“Save You Tonight”"
+    },
+    {
+     "a": "Tonight",
+     "pts": 60,
+     "credit": "“Save You Tonight”"
+    },
+    {
+     "a": "Stole",
+     "pts": 60,
+     "credit": "“Stole My Heart”"
+    },
+    {
+     "a": "C'mon",
+     "pts": 60,
+     "credit": "“C'mon, C'mon”"
+    },
+    {
+     "a": "Last",
+     "pts": 60,
+     "credit": "“Last First Kiss”"
+    },
+    {
+     "a": "Attack",
+     "pts": 60,
+     "credit": "“Heart Attack”"
+    },
+    {
+     "a": "Rock",
+     "pts": 60,
+     "credit": "“Rock Me”"
+    },
+    {
+     "a": "Mind",
+     "pts": 60,
+     "credit": "“Change My Mind”"
+    },
+    {
+     "a": "Would",
+     "pts": 60,
+     "credit": "“I Would”"
+    },
+    {
+     "a": "Over",
+     "pts": 60,
+     "credit": "“Over Again”"
+    },
+    {
+     "a": "Again",
+     "pts": 60,
+     "credit": "“Over Again”"
+    },
+    {
+     "a": "Back",
+     "pts": 60,
+     "credit": "“Back for You”"
+    },
+    {
+     "a": "For",
+     "pts": 60,
+     "credit": "“Back for You”"
+    },
+    {
+     "a": "They",
+     "pts": 60,
+     "credit": "“They Don't Know About Us”"
+    },
+    {
+     "a": "Us",
+     "pts": 60,
+     "credit": "“They Don't Know About Us”"
+    },
+    {
+     "a": "Summer",
+     "pts": 60,
+     "credit": "“Summer Love”"
+    },
+    {
+     "a": "Diana",
+     "pts": 60,
+     "credit": "“Diana”"
+    },
+    {
+     "a": "Forget",
+     "pts": 60,
+     "credit": "“Don't Forget Where You Belong”"
+    },
+    {
+     "a": "Belong",
+     "pts": 60,
+     "credit": "“Don't Forget Where You Belong”"
+    },
+    {
+     "a": "Strong",
+     "pts": 60,
+     "credit": "“Strong”"
+    },
+    {
+     "a": "Happily",
+     "pts": 60,
+     "credit": "“Happily”"
+    },
+    {
+     "a": "Right",
+     "pts": 60,
+     "credit": "“Right Now”"
+    },
+    {
+     "a": "Now",
+     "pts": 60,
+     "credit": "“Right Now”"
+    },
+    {
+     "a": "Black",
+     "pts": 60,
+     "credit": "“Little Black Dress”"
+    },
+    {
+     "a": "Dress",
+     "pts": 60,
+     "credit": "“Little Black Dress”"
+    },
+    {
+     "a": "Through",
+     "pts": 60,
+     "credit": "“Through the Dark”"
+    },
+    {
+     "a": "Dark",
+     "pts": 60,
+     "credit": "“Through the Dark”"
+    },
+    {
+     "a": "Something",
+     "pts": 60,
+     "credit": "“Something Great”"
+    },
+    {
+     "a": "Great",
+     "pts": 60,
+     "credit": "“Something Great”"
+    },
+    {
+     "a": "White",
+     "pts": 60,
+     "credit": "“Little White Lies”"
+    },
+    {
+     "a": "Lies",
+     "pts": 60,
+     "credit": "“Little White Lies”"
+    },
+    {
+     "a": "Better",
+     "pts": 60,
+     "credit": "“Better Than Words”"
+    },
+    {
+     "a": "Words",
+     "pts": 60,
+     "credit": "“Better Than Words”"
+    },
+    {
+     "a": "Ready",
+     "pts": 60,
+     "credit": "“Ready to Run”"
+    },
+    {
+     "a": "Run",
+     "pts": 60,
+     "credit": "“Ready to Run”"
+    },
+    {
+     "a": "Do",
+     "pts": 60,
+     "credit": "“Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Broken",
+     "pts": 60,
+     "credit": "“Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "Hearts",
+     "pts": 60,
+     "credit": "“Where Do Broken Hearts Go”"
+    },
+    {
+     "a": "18",
+     "pts": 60,
+     "credit": "“18”"
+    },
+    {
+     "a": "Almighty",
+     "pts": 60,
+     "credit": "“Girl Almighty”"
+    },
+    {
+     "a": "Fool's",
+     "pts": 60,
+     "credit": "“Fool's Gold”"
+    },
+    {
+     "a": "Gold",
+     "pts": 60,
+     "credit": "“Fool's Gold”"
+    },
+    {
+     "a": "No",
+     "pts": 60,
+     "credit": "“No Control”"
+    },
+    {
+     "a": "Control",
+     "pts": 60,
+     "credit": "“No Control”"
+    },
+    {
+     "a": "Fireproof",
+     "pts": 60,
+     "credit": "“Fireproof”"
+    },
+    {
+     "a": "Spaces",
+     "pts": 60,
+     "credit": "“Spaces”"
+    },
+    {
+     "a": "Stockholm",
+     "pts": 60,
+     "credit": "“Stockholm Syndrome”"
+    },
+    {
+     "a": "Syndrome",
+     "pts": 60,
+     "credit": "“Stockholm Syndrome”"
+    },
+    {
+     "a": "Clouds",
+     "pts": 60,
+     "credit": "“Clouds”"
+    },
+    {
+     "a": "Hey",
+     "pts": 60,
+     "credit": "“Hey Angel”"
+    },
+    {
+     "a": "Angel",
+     "pts": 60,
+     "credit": "“Hey Angel”"
+    },
+    {
+     "a": "Infinity",
+     "pts": 60,
+     "credit": "“Infinity”"
+    },
+    {
+     "a": "End",
+     "pts": 60,
+     "credit": "“End of the Day”"
+    },
+    {
+     "a": "Day",
+     "pts": 60,
+     "credit": "“End of the Day”"
+    },
+    {
+     "a": "If",
+     "pts": 60,
+     "credit": "“If I Could Fly”"
+    },
+    {
+     "a": "Could",
+     "pts": 60,
+     "credit": "“If I Could Fly”"
+    },
+    {
+     "a": "Fly",
+     "pts": 60,
+     "credit": "“If I Could Fly”"
+    },
+    {
+     "a": "Long",
+     "pts": 60,
+     "credit": "“Long Way Down”"
+    },
+    {
+     "a": "Never",
+     "pts": 60,
+     "credit": "“Never Enough”"
+    },
+    {
+     "a": "Enough",
+     "pts": 60,
+     "credit": "“Never Enough”"
+    },
+    {
+     "a": "Olivia",
+     "pts": 60,
+     "credit": "“Olivia”"
+    },
+    {
+     "a": "Feeling",
+     "pts": 60,
+     "credit": "“What a Feeling”"
+    },
+    {
+     "a": "Goodbye",
+     "pts": 60,
+     "credit": "“Love You Goodbye”"
+    },
+    {
+     "a": "Write",
+     "pts": 60,
+     "credit": "“I Want to Write You a Song”"
+    },
+    {
+     "a": "Stand",
+     "pts": 80,
+     "credit": "“Stand Up”"
+    },
+    {
+     "a": "Moments",
+     "pts": 80,
+     "credit": "“Moments”"
+    },
+    {
+     "a": "She's",
+     "pts": 80,
+     "credit": "“She's Not Afraid”"
+    },
+    {
+     "a": "Not",
+     "pts": 80,
+     "credit": "“She's Not Afraid”"
+    },
+    {
+     "a": "Afraid",
+     "pts": 80,
+     "credit": "“She's Not Afraid”"
+    },
+    {
+     "a": "Loved",
+     "pts": 80,
+     "credit": "“Loved You First”"
+    },
+    {
+     "a": "Nobody",
+     "pts": 80,
+     "credit": "“Nobody Compares”"
+    },
+    {
+     "a": "Compares",
+     "pts": 80,
+     "credit": "“Nobody Compares”"
+    },
+    {
+     "a": "Still",
+     "pts": 80,
+     "credit": "“Still the One”"
+    },
+    {
+     "a": "Why",
+     "pts": 80,
+     "credit": "“Why Don't We Go There?”"
+    },
+    {
+     "a": "We",
+     "pts": 80,
+     "credit": "“Why Don't We Go There?”"
+    },
+    {
+     "a": "There",
+     "pts": 80,
+     "credit": "“Why Don't We Go There?”"
+    },
+    {
+     "a": "Does",
+     "pts": 80,
+     "credit": "“Does He Know?”"
+    },
+    {
+     "a": "He",
+     "pts": 80,
+     "credit": "“Does He Know?”"
+    },
+    {
+     "a": "Alive",
+     "pts": 80,
+     "credit": "“Alive”"
+    },
+    {
+     "a": "Half",
+     "pts": 80,
+     "credit": "“Half a Heart”"
+    },
+    {
+     "a": "Your",
+     "pts": 80,
+     "credit": "“Change Your Ticket”"
+    },
+    {
+     "a": "Ticket",
+     "pts": 80,
+     "credit": "“Change Your Ticket”"
+    },
+    {
+     "a": "Illusion",
+     "pts": 80,
+     "credit": "“Illusion”"
+    },
+    {
+     "a": "Once",
+     "pts": 80,
+     "credit": "“Once in a Lifetime”"
+    },
+    {
+     "a": "Lifetime",
+     "pts": 80,
+     "credit": "“Once in a Lifetime”"
+    },
+    {
+     "a": "Act",
+     "pts": 80,
+     "credit": "“Act My Age”"
+    },
+    {
+     "a": "Age",
+     "pts": 80,
+     "credit": "“Act My Age”"
+    },
+    {
+     "a": "Temporary",
+     "pts": 80,
+     "credit": "“Temporary Fix”"
+    },
+    {
+     "a": "Fix",
+     "pts": 80,
+     "credit": "“Temporary Fix”"
+    },
+    {
+     "a": "Walking",
+     "pts": 80,
+     "credit": "“Walking in the Wind”"
+    },
+    {
+     "a": "Wind",
+     "pts": 80,
+     "credit": "“Walking in the Wind”"
+    },
+    {
+     "a": "Wolves",
+     "pts": 80,
+     "credit": "“Wolves”"
+    },
+    {
+     "a": "A.M.",
+     "pts": 80,
+     "credit": "“A.M.”"
+    },
+    {
+     "a": "Na",
+     "pts": 100,
+     "credit": "“Na Na Na”"
+    },
+    {
+     "a": "World",
+     "pts": 100,
+     "credit": "“Another World”"
+    },
+    {
+     "a": "Should",
+     "pts": 100,
+     "credit": "“I Should Have Kissed You”"
+    },
+    {
+     "a": "Have",
+     "pts": 100,
+     "credit": "“I Should Have Kissed You”"
+    },
+    {
+     "a": "Kissed",
+     "pts": 100,
+     "credit": "“I Should Have Kissed You”"
+    },
+    {
+     "a": "Truly",
+     "pts": 100,
+     "credit": "“Truly Madly Deeply”"
+    },
+    {
+     "a": "Madly",
+     "pts": 100,
+     "credit": "“Truly Madly Deeply”"
+    },
+    {
+     "a": "Deeply",
+     "pts": 100,
+     "credit": "“Truly Madly Deeply”"
+    },
+    {
+     "a": "Magic",
+     "pts": 100,
+     "credit": "“Magic”"
+    },
+    {
+     "a": "Irresistible",
+     "pts": 100,
+     "credit": "“Irresistible”"
+    },
+    {
+     "a": "Home",
+     "pts": 100,
+     "credit": "“Home”"
+    }
+   ],
+   "decoys": [
+    "Baby",
+    "Direction",
+    "Forever",
+    "Watermelon",
+    "Sugar",
+    "Pillowtalk"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name an X Factor UK winner",
+   "pool": "own",
+   "dict": "people",
+   "why": "didn't win The X Factor UK!!",
+   "nope": {
+    "One Direction": "3rd!! (still the biggest act ever tho)",
+    "Olly Murs": "runner-up (2009)!!",
+    "Rebecca Ferguson": "runner-up in 1D's year!!",
+    "JLS": "runner-up (2008)!!",
+    "Fleur East": "runner-up (2014)!!",
+    "Cher Lloyd": "4th in 1D's year!!",
+    "Ella Henderson": "6th (2012)!!",
+    "Rylan Clark": "5th (2012)!! (but iconic)",
+    "Stacey Solomon": "3rd (2009)!!",
+    "Jedward": "6th (2009)!!",
+    "Fifth Harmony": "X Factor USA, and 3rd!!",
+    "Union J": "4th (2012)!!"
+   },
+   "answers": [
+    {
+     "a": "Little Mix",
+     "pts": 10,
+     "credit": "2011 — the first group to win!!"
+    },
+    {
+     "a": "Leona Lewis",
+     "pts": 25,
+     "credit": "2006"
+    },
+    {
+     "a": "James Arthur",
+     "pts": 25,
+     "credit": "2012"
+    },
+    {
+     "a": "Matt Cardle",
+     "pts": 25,
+     "credit": "2010 — 1D's year!!"
+    },
+    {
+     "a": "Alexandra Burke",
+     "pts": 25,
+     "credit": "2008"
+    },
+    {
+     "a": "Shayne Ward",
+     "pts": 40,
+     "credit": "2005"
+    },
+    {
+     "a": "Joe McElderry",
+     "pts": 40,
+     "credit": "2009"
+    },
+    {
+     "a": "Sam Bailey",
+     "pts": 40,
+     "credit": "2013"
+    },
+    {
+     "a": "Ben Haenow",
+     "pts": 40,
+     "credit": "2014"
+    },
+    {
+     "a": "Louisa Johnson",
+     "pts": 40,
+     "credit": "2015"
+    },
+    {
+     "a": "Steve Brookstein",
+     "pts": 60,
+     "credit": "2004 — the first winner!!"
+    },
+    {
+     "a": "Leon Jackson",
+     "pts": 60,
+     "credit": "2007"
+    },
+    {
+     "a": "Matt Terry",
+     "pts": 60,
+     "credit": "2016"
+    },
+    {
+     "a": "Rak-Su",
+     "pts": 60,
+     "aka": [
+      "raksu",
+      "rak su"
+     ],
+     "credit": "2017"
+    },
+    {
+     "a": "Dalton Harris",
+     "pts": 60,
+     "credit": "2018 — Louis Tomlinson's act!!"
+    },
+    {
+     "a": "Megan McKenna",
+     "pts": 80,
+     "credit": "won The X Factor: Celebrity (2019)"
+    },
+    {
+     "a": "RLY",
+     "pts": 100,
+     "aka": [
+      "real like you"
+     ],
+     "credit": "won The X Factor: The Band (2019)"
+    }
+   ],
+   "decoys": [
+    "One Direction",
+    "Olly Murs",
+    "Rebecca Ferguson",
+    "JLS",
+    "Fleur East",
+    "Cher Lloyd",
+    "Ella Henderson",
+    "Rylan Clark",
+    "Stacey Solomon",
+    "Jedward",
+    "Fifth Harmony",
+    "Union J"
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a flower",
+   "pool": "own",
+   "why": "is that a flower??",
+   "nope": {
+    "Fern": "a plant, not a flower!!",
+    "Grass": "a plant, not a flower!!",
+    "Moss": "a plant, not a flower!!",
+    "Oak": "a tree!!",
+    "Watermelon": "that's a fruit!! (and a sugar)",
+    "Flowers": "one flower pls!! (and that's Niall's song)"
+   },
+   "answers": [
+    {
+     "a": "Rose",
+     "pts": 10,
+     "aka": [
+      "roses"
+     ],
+     "credit": "♪ Coming Up Roses (Harry, 2026)!!"
+    },
+    {
+     "a": "Sunflower",
+     "pts": 25,
+     "aka": [
+      "sunflowers"
+     ],
+     "credit": "♪ Sunflower, Vol. 6 (Harry) AND Sunflowers (Louis)!!"
+    },
+    {
+     "a": "Tulip",
+     "pts": 25,
+     "aka": [
+      "tulips"
+     ]
+    },
+    {
+     "a": "Daisy",
+     "pts": 25,
+     "aka": [
+      "daisies"
+     ]
+    },
+    {
+     "a": "Lily",
+     "pts": 25,
+     "aka": [
+      "lilies"
+     ]
+    },
+    {
+     "a": "Orchid",
+     "pts": 25,
+     "aka": [
+      "orchids"
+     ]
+    },
+    {
+     "a": "Lavender",
+     "pts": 40
+    },
+    {
+     "a": "Daffodil",
+     "pts": 40,
+     "aka": [
+      "daffodils"
+     ]
+    },
+    {
+     "a": "Lotus",
+     "pts": 40
+    },
+    {
+     "a": "Peony",
+     "pts": 40,
+     "aka": [
+      "peonies"
+     ]
+    },
+    {
+     "a": "Carnation",
+     "pts": 40
+    },
+    {
+     "a": "Poppy",
+     "pts": 40,
+     "aka": [
+      "poppies"
+     ]
+    },
+    {
+     "a": "Violet",
+     "pts": 40
+    },
+    {
+     "a": "Marigold",
+     "pts": 40
+    },
+    {
+     "a": "Jasmine",
+     "pts": 40
+    },
+    {
+     "a": "Hibiscus",
+     "pts": 40
+    },
+    {
+     "a": "Iris",
+     "pts": 40
+    },
+    {
+     "a": "Lilac",
+     "pts": 40
+    },
+    {
+     "a": "Dandelion",
+     "pts": 40
+    },
+    {
+     "a": "Magnolia",
+     "pts": 40
+    },
+    {
+     "a": "Cherry blossom",
+     "pts": 40,
+     "aka": [
+      "sakura"
+     ]
+    },
+    {
+     "a": "Chrysanthemum",
+     "pts": 40,
+     "aka": [
+      "mum"
+     ]
+    },
+    {
+     "a": "Hydrangea",
+     "pts": 60
+    },
+    {
+     "a": "Gardenia",
+     "pts": 60
+    },
+    {
+     "a": "Begonia",
+     "pts": 60
+    },
+    {
+     "a": "Bluebell",
+     "pts": 60
+    },
+    {
+     "a": "Buttercup",
+     "pts": 60
+    },
+    {
+     "a": "Camellia",
+     "pts": 60
+    },
+    {
+     "a": "Forget-me-not",
+     "pts": 60,
+     "aka": [
+      "forget me not"
+     ]
+    },
+    {
+     "a": "Freesia",
+     "pts": 60
+    },
+    {
+     "a": "Geranium",
+     "pts": 60
+    },
+    {
+     "a": "Gerbera",
+     "pts": 60
+    },
+    {
+     "a": "Gladiolus",
+     "pts": 60
+    },
+    {
+     "a": "Honeysuckle",
+     "pts": 60
+    },
+    {
+     "a": "Hyacinth",
+     "pts": 60
+    },
+    {
+     "a": "Lily of the valley",
+     "pts": 60
+    },
+    {
+     "a": "Pansy",
+     "pts": 60
+    },
+    {
+     "a": "Petunia",
+     "pts": 60
+    },
+    {
+     "a": "Primrose",
+     "pts": 60
+    },
+    {
+     "a": "Snapdragon",
+     "pts": 60
+    },
+    {
+     "a": "Snowdrop",
+     "pts": 60
+    },
+    {
+     "a": "Sweet pea",
+     "pts": 60
+    },
+    {
+     "a": "Zinnia",
+     "pts": 60
+    },
+    {
+     "a": "Azalea",
+     "pts": 60
+    },
+    {
+     "a": "Calla lily",
+     "pts": 60
+    },
+    {
+     "a": "Crocus",
+     "pts": 60
+    },
+    {
+     "a": "Dahlia",
+     "pts": 60
+    },
+    {
+     "a": "Foxglove",
+     "pts": 60
+    },
+    {
+     "a": "Heather",
+     "pts": 60
+    },
+    {
+     "a": "Wisteria",
+     "pts": 60
+    },
+    {
+     "a": "Poinsettia",
+     "pts": 60,
+     "credit": "very Christmassy!!"
+    },
+    {
+     "a": "Bougainvillea",
+     "pts": 80
+    },
+    {
+     "a": "Anemone",
+     "pts": 80
+    },
+    {
+     "a": "Aster",
+     "pts": 80
+    },
+    {
+     "a": "Clematis",
+     "pts": 80
+    },
+    {
+     "a": "Cosmos",
+     "pts": 80
+    },
+    {
+     "a": "Delphinium",
+     "pts": 80
+    },
+    {
+     "a": "Hollyhock",
+     "pts": 80
+    },
+    {
+     "a": "Jacaranda",
+     "pts": 80
+    },
+    {
+     "a": "Larkspur",
+     "pts": 80
+    },
+    {
+     "a": "Lupin",
+     "pts": 80
+    },
+    {
+     "a": "Morning glory",
+     "pts": 80
+    },
+    {
+     "a": "Nasturtium",
+     "pts": 80
+    },
+    {
+     "a": "Oleander",
+     "pts": 80
+    },
+    {
+     "a": "Periwinkle",
+     "pts": 80
+    },
+    {
+     "a": "Protea",
+     "pts": 80
+    },
+    {
+     "a": "Ranunculus",
+     "pts": 80
+    },
+    {
+     "a": "Rhododendron",
+     "pts": 80
+    },
+    {
+     "a": "Edelweiss",
+     "pts": 80
+    },
+    {
+     "a": "Amaryllis",
+     "pts": 80
+    },
+    {
+     "a": "Bird of paradise",
+     "pts": 80
+    },
+    {
+     "a": "Plumeria",
+     "pts": 80,
+     "aka": [
+      "frangipani"
+     ]
+    },
+    {
+     "a": "Gypsophila",
+     "pts": 80,
+     "aka": [
+      "baby's breath",
+      "babys breath"
+     ]
+    },
+    {
+     "a": "Cornflower",
+     "pts": 80
+    },
+    {
+     "a": "Thistle",
+     "pts": 80
+    },
+    {
+     "a": "Shamrock",
+     "pts": 80,
+     "credit": "very Niall"
+    },
+    {
+     "a": "Lisianthus",
+     "pts": 100
+    },
+    {
+     "a": "Alstroemeria",
+     "pts": 100
+    },
+    {
+     "a": "Bluebonnet",
+     "pts": 100
+    },
+    {
+     "a": "Statice",
+     "pts": 100
+    },
+    {
+     "a": "Hellebore",
+     "pts": 100
+    },
+    {
+     "a": "Gazania",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Fern",
+    "Grass",
+    "Moss",
+    "Oak",
+    "Watermelon",
+    "Flowers"
+   ]
+  }
+ ]
+}

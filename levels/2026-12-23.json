@@ -1,0 +1,1153 @@
+{
+ "quiz": 15,
+ "date": "2026-12-23",
+ "questions": [
+  {
+   "host": "zayn",
+   "prompt": "name a 1D song with \"you\" in the title",
+   "pool": "songs",
+   "dict": "songs",
+   "why": "no \"you\" in that one!!",
+   "answers": [
+    {
+     "a": "What Makes You Beautiful",
+     "pts": 10
+    },
+    {
+     "a": "Kiss You",
+     "pts": 25
+    },
+    {
+     "a": "You & I",
+     "pts": 25
+    },
+    {
+     "a": "Gotta Be You",
+     "pts": 40
+    },
+    {
+     "a": "Everything About You",
+     "pts": 40
+    },
+    {
+     "a": "Save You Tonight",
+     "pts": 40
+    },
+    {
+     "a": "Back for You",
+     "pts": 40
+    },
+    {
+     "a": "Don't Forget Where You Belong",
+     "pts": 40
+    },
+    {
+     "a": "Love You Goodbye",
+     "pts": 40
+    },
+    {
+     "a": "I Want to Write You a Song",
+     "pts": 40
+    },
+    {
+     "a": "Loved You First",
+     "pts": 80
+    },
+    {
+     "a": "I Should Have Kissed You",
+     "pts": 100
+    }
+   ]
+  },
+  {
+   "host": "harry",
+   "prompt": "name a Harry Styles single",
+   "pool": "solo",
+   "dict": "songs",
+   "why": "that's not a Harry single!!",
+   "answers": [
+    {
+     "a": "As It Was",
+     "pts": 10,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Sign of the Times",
+     "pts": 25,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Watermelon Sugar",
+     "pts": 25,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Kiwi",
+     "pts": 40,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Golden",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Adore You",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Lights Up",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Falling",
+     "pts": 40,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Music for a Sushi Restaurant",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Late Night Talking",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Satellite",
+     "pts": 40,
+     "credit": "Harry Styles · Harry's House (2022)"
+    },
+    {
+     "a": "Aperture",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "American Girls",
+     "pts": 40,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Two Ghosts",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Sweet Creature",
+     "pts": 60,
+     "credit": "Harry Styles · Harry Styles (2017)"
+    },
+    {
+     "a": "Treat People with Kindness",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Fine Line",
+     "pts": 60,
+     "credit": "Harry Styles · Fine Line (2019)"
+    },
+    {
+     "a": "Coming Up Roses",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    },
+    {
+     "a": "Dance No More",
+     "pts": 60,
+     "credit": "Harry Styles · Kiss All the Time. Disco, Occasionally. (2026)"
+    }
+   ]
+  },
+  {
+   "host": "louis",
+   "prompt": "name a member of Westlife, Take That or Boyzone",
+   "pool": "own",
+   "dict": "people",
+   "why": "not in Westlife, Take That or Boyzone!!",
+   "nope": {
+    "Louis Walsh": "he MANAGED Westlife & Boyzone!! not a member",
+    "Simon Cowell": "nope!! he signed Westlife tho",
+    "Mark": "which Mark?? (Owen or Feehily!)",
+    "Shane": "which Shane?? (Filan or Lynch!)"
+   },
+   "answers": [
+    {
+     "a": "Gary Barlow",
+     "pts": 10,
+     "aka": [
+      "gary"
+     ],
+     "credit": "Take That · an X Factor judge!!"
+    },
+    {
+     "a": "Robbie Williams",
+     "pts": 25,
+     "aka": [
+      "robbie"
+     ],
+     "credit": "Take That"
+    },
+    {
+     "a": "Ronan Keating",
+     "pts": 25,
+     "aka": [
+      "ronan"
+     ],
+     "credit": "Boyzone"
+    },
+    {
+     "a": "Mark Owen",
+     "pts": 40,
+     "credit": "Take That"
+    },
+    {
+     "a": "Howard Donald",
+     "pts": 40,
+     "aka": [
+      "howard"
+     ],
+     "credit": "Take That"
+    },
+    {
+     "a": "Jason Orange",
+     "pts": 40,
+     "credit": "Take That"
+    },
+    {
+     "a": "Shane Filan",
+     "pts": 40,
+     "credit": "Westlife"
+    },
+    {
+     "a": "Nicky Byrne",
+     "pts": 40,
+     "aka": [
+      "nicky"
+     ],
+     "credit": "Westlife"
+    },
+    {
+     "a": "Kian Egan",
+     "pts": 40,
+     "aka": [
+      "kian"
+     ],
+     "credit": "Westlife"
+    },
+    {
+     "a": "Mark Feehily",
+     "pts": 40,
+     "credit": "Westlife"
+    },
+    {
+     "a": "Brian McFadden",
+     "pts": 40,
+     "aka": [
+      "brian"
+     ],
+     "credit": "Westlife"
+    },
+    {
+     "a": "Stephen Gately",
+     "pts": 40,
+     "credit": "Boyzone"
+    },
+    {
+     "a": "Keith Duffy",
+     "pts": 60,
+     "aka": [
+      "keith"
+     ],
+     "credit": "Boyzone"
+    },
+    {
+     "a": "Mikey Graham",
+     "pts": 60,
+     "aka": [
+      "mikey"
+     ],
+     "credit": "Boyzone"
+    },
+    {
+     "a": "Shane Lynch",
+     "pts": 60,
+     "credit": "Boyzone"
+    }
+   ],
+   "decoys": [
+    "Louis Walsh",
+    "Simon Cowell",
+    "Mark",
+    "Shane"
+   ]
+  },
+  {
+   "host": "liam",
+   "prompt": "name a city Harry played on Love On Tour",
+   "pool": "own",
+   "dict": "cities",
+   "why": "no Love On Tour show there!!",
+   "nope": {
+    "Birmingham": "that show got cancelled :(",
+    "Sheffield": "that show got cancelled :(",
+    "Moscow": "that show got cancelled :(",
+    "Vancouver": "that show got cancelled :(",
+    "Montreal": "that show got cancelled :(",
+    "Copenhagen": "that show got cancelled :(",
+    "Holmes Chapel": "home sweet home, but no show there!!",
+    "Mullingar": "that's Niall's town!! no Harry show"
+   },
+   "answers": [
+    {
+     "a": "London",
+     "pts": 10,
+     "credit": "6 shows"
+    },
+    {
+     "a": "New York City",
+     "pts": 25,
+     "aka": [
+      "new york",
+      "nyc"
+     ],
+     "credit": "20 shows (15 nights at Madison Square Garden!!)"
+    },
+    {
+     "a": "Los Angeles",
+     "pts": 25,
+     "aka": [
+      "la",
+      "inglewood"
+     ],
+     "credit": "18 shows at the Forum!!"
+    },
+    {
+     "a": "Chicago",
+     "pts": 40,
+     "credit": "13 shows"
+    },
+    {
+     "a": "Manchester",
+     "pts": 40
+    },
+    {
+     "a": "Dublin",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Paris",
+     "pts": 40
+    },
+    {
+     "a": "Mexico City",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Toronto",
+     "pts": 40
+    },
+    {
+     "a": "Sydney",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Amsterdam",
+     "pts": 40,
+     "credit": "5 shows"
+    },
+    {
+     "a": "Madrid",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Glasgow",
+     "pts": 40
+    },
+    {
+     "a": "Las Vegas",
+     "pts": 40,
+     "aka": [
+      "paradise",
+      "vegas"
+     ],
+     "credit": "where it all started (Sept 2021)"
+    },
+    {
+     "a": "Boston",
+     "pts": 40
+    },
+    {
+     "a": "Atlanta",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Nashville",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Austin",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Tokyo",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Melbourne",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "São Paulo",
+     "pts": 40,
+     "aka": [
+      "sao paulo"
+     ],
+     "credit": "3 shows"
+    },
+    {
+     "a": "Buenos Aires",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Berlin",
+     "pts": 40
+    },
+    {
+     "a": "Munich",
+     "pts": 40,
+     "credit": "3 shows"
+    },
+    {
+     "a": "Seoul",
+     "pts": 40
+    },
+    {
+     "a": "Singapore",
+     "pts": 40
+    },
+    {
+     "a": "Bangkok",
+     "pts": 40
+    },
+    {
+     "a": "Auckland",
+     "pts": 40
+    },
+    {
+     "a": "Barcelona",
+     "pts": 40
+    },
+    {
+     "a": "Lisbon",
+     "pts": 40,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Stockholm",
+     "pts": 40
+    },
+    {
+     "a": "Denver",
+     "pts": 60
+    },
+    {
+     "a": "San Antonio",
+     "pts": 60
+    },
+    {
+     "a": "Dallas",
+     "pts": 60
+    },
+    {
+     "a": "St. Louis",
+     "pts": 60,
+     "aka": [
+      "saint louis",
+      "st louis"
+     ]
+    },
+    {
+     "a": "Philadelphia",
+     "pts": 60
+    },
+    {
+     "a": "Washington, D.C.",
+     "pts": 60,
+     "aka": [
+      "washington dc",
+      "dc",
+      "washington"
+     ]
+    },
+    {
+     "a": "Detroit",
+     "pts": 60
+    },
+    {
+     "a": "Saint Paul",
+     "pts": 60,
+     "aka": [
+      "st paul",
+      "st. paul"
+     ]
+    },
+    {
+     "a": "Orlando",
+     "pts": 60
+    },
+    {
+     "a": "Tampa",
+     "pts": 60
+    },
+    {
+     "a": "Raleigh",
+     "pts": 60
+    },
+    {
+     "a": "Pittsburgh",
+     "pts": 60
+    },
+    {
+     "a": "Cleveland",
+     "pts": 60
+    },
+    {
+     "a": "Milwaukee",
+     "pts": 60,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Portland",
+     "pts": 60
+    },
+    {
+     "a": "Sacramento",
+     "pts": 60
+    },
+    {
+     "a": "San Jose",
+     "pts": 60
+    },
+    {
+     "a": "San Diego",
+     "pts": 60
+    },
+    {
+     "a": "Houston",
+     "pts": 60
+    },
+    {
+     "a": "Guadalajara",
+     "pts": 60
+    },
+    {
+     "a": "Monterrey",
+     "pts": 60
+    },
+    {
+     "a": "Bogotá",
+     "pts": 60,
+     "aka": [
+      "bogota"
+     ],
+     "credit": "(the show was in Cota, just outside)"
+    },
+    {
+     "a": "Lima",
+     "pts": 60
+    },
+    {
+     "a": "Santiago",
+     "pts": 60
+    },
+    {
+     "a": "Rio de Janeiro",
+     "pts": 60,
+     "aka": [
+      "rio"
+     ]
+    },
+    {
+     "a": "Edinburgh",
+     "pts": 60,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Cardiff",
+     "pts": 60,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Hamburg",
+     "pts": 60
+    },
+    {
+     "a": "Cologne",
+     "pts": 60
+    },
+    {
+     "a": "Düsseldorf",
+     "pts": 60,
+     "aka": [
+      "dusseldorf"
+     ],
+     "credit": "2 shows"
+    },
+    {
+     "a": "Frankfurt",
+     "pts": 60,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Oslo",
+     "pts": 60
+    },
+    {
+     "a": "Antwerp",
+     "pts": 60
+    },
+    {
+     "a": "Budapest",
+     "pts": 60
+    },
+    {
+     "a": "Prague",
+     "pts": 60
+    },
+    {
+     "a": "Vienna",
+     "pts": 60,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Warsaw",
+     "pts": 60
+    },
+    {
+     "a": "Bologna",
+     "pts": 60
+    },
+    {
+     "a": "Turin",
+     "pts": 60
+    },
+    {
+     "a": "Perth",
+     "pts": 60
+    },
+    {
+     "a": "Gold Coast",
+     "pts": 60
+    },
+    {
+     "a": "Coventry",
+     "pts": 80,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Kraków",
+     "pts": 80,
+     "aka": [
+      "krakow"
+     ]
+    },
+    {
+     "a": "Curitiba",
+     "pts": 80
+    },
+    {
+     "a": "Tacoma",
+     "pts": 80
+    },
+    {
+     "a": "Glendale",
+     "pts": 80
+    },
+    {
+     "a": "Sunrise",
+     "pts": 80
+    },
+    {
+     "a": "Saint-Denis",
+     "pts": 80,
+     "aka": [
+      "saint denis"
+     ],
+     "credit": "2 shows, at the Stade de France"
+    },
+    {
+     "a": "Uncasville",
+     "pts": 100
+    },
+    {
+     "a": "North Little Rock",
+     "pts": 100
+    },
+    {
+     "a": "Elmont",
+     "pts": 100
+    },
+    {
+     "a": "Thousand Palms",
+     "pts": 100,
+     "credit": "2 shows"
+    },
+    {
+     "a": "Slane",
+     "pts": 100,
+     "credit": "Slane Castle!!"
+    },
+    {
+     "a": "Werchter",
+     "pts": 100
+    },
+    {
+     "a": "Reggio Emilia",
+     "pts": 100
+    },
+    {
+     "a": "Horsens",
+     "pts": 100
+    },
+    {
+     "a": "Bocaue",
+     "pts": 100
+    },
+    {
+     "a": "Cota",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Birmingham",
+    "Sheffield",
+    "Moscow",
+    "Vancouver",
+    "Montreal",
+    "Copenhagen",
+    "Holmes Chapel",
+    "Mullingar"
+   ]
+  },
+  {
+   "host": "niall",
+   "prompt": "name a golf term",
+   "pool": "own",
+   "why": "hmm... not a golf term!!",
+   "nope": {
+    "Touchdown": "wrong sport!!",
+    "Home run": "wrong sport!!",
+    "Goal": "wrong sport!!",
+    "Strike": "wrong sport!!",
+    "Slam dunk": "wrong sport!!",
+    "Try": "wrong sport!!",
+    "Wicket": "wrong sport!!",
+    "Offside": "wrong sport!!"
+   },
+   "answers": [
+    {
+     "a": "Hole in one",
+     "pts": 10,
+     "aka": [
+      "hole-in-one",
+      "ace"
+     ],
+     "credit": "Niall co-founded a golf company (Modest! Golf)!!"
+    },
+    {
+     "a": "Birdie",
+     "pts": 25
+    },
+    {
+     "a": "Eagle",
+     "pts": 25
+    },
+    {
+     "a": "Par",
+     "pts": 25
+    },
+    {
+     "a": "Bogey",
+     "pts": 25
+    },
+    {
+     "a": "Tee",
+     "pts": 25
+    },
+    {
+     "a": "Fore",
+     "pts": 25,
+     "aka": [
+      "fore!"
+     ]
+    },
+    {
+     "a": "Putt",
+     "pts": 25,
+     "aka": [
+      "putting"
+     ]
+    },
+    {
+     "a": "Swing",
+     "pts": 25
+    },
+    {
+     "a": "Caddie",
+     "pts": 40,
+     "aka": [
+      "caddy"
+     ]
+    },
+    {
+     "a": "Fairway",
+     "pts": 40
+    },
+    {
+     "a": "Green",
+     "pts": 40,
+     "aka": [
+      "putting green"
+     ]
+    },
+    {
+     "a": "Bunker",
+     "pts": 40,
+     "aka": [
+      "sand trap"
+     ]
+    },
+    {
+     "a": "Rough",
+     "pts": 40
+    },
+    {
+     "a": "Driver",
+     "pts": 40
+    },
+    {
+     "a": "Iron",
+     "pts": 40
+    },
+    {
+     "a": "Wedge",
+     "pts": 40
+    },
+    {
+     "a": "Putter",
+     "pts": 40
+    },
+    {
+     "a": "Handicap",
+     "pts": 40
+    },
+    {
+     "a": "Chip",
+     "pts": 40,
+     "aka": [
+      "chip shot"
+     ]
+    },
+    {
+     "a": "Drive",
+     "pts": 40
+    },
+    {
+     "a": "Hole",
+     "pts": 40
+    },
+    {
+     "a": "Club",
+     "pts": 40,
+     "aka": [
+      "golf club"
+     ]
+    },
+    {
+     "a": "Course",
+     "pts": 40,
+     "aka": [
+      "golf course"
+     ]
+    },
+    {
+     "a": "Tee off",
+     "pts": 40
+    },
+    {
+     "a": "Albatross",
+     "pts": 60,
+     "aka": [
+      "double eagle"
+     ]
+    },
+    {
+     "a": "Double bogey",
+     "pts": 60
+    },
+    {
+     "a": "Slice",
+     "pts": 60
+    },
+    {
+     "a": "Hook",
+     "pts": 60
+    },
+    {
+     "a": "Mulligan",
+     "pts": 60
+    },
+    {
+     "a": "Tee time",
+     "pts": 60
+    },
+    {
+     "a": "Tee box",
+     "pts": 60
+    },
+    {
+     "a": "Clubhouse",
+     "pts": 60
+    },
+    {
+     "a": "Divot",
+     "pts": 60
+    },
+    {
+     "a": "Pin",
+     "pts": 60,
+     "aka": [
+      "flagstick",
+      "flag"
+     ]
+    },
+    {
+     "a": "Hazard",
+     "pts": 60,
+     "aka": [
+      "water hazard"
+     ]
+    },
+    {
+     "a": "Back nine",
+     "pts": 60
+    },
+    {
+     "a": "Front nine",
+     "pts": 60
+    },
+    {
+     "a": "Sand wedge",
+     "pts": 60
+    },
+    {
+     "a": "Pitching wedge",
+     "pts": 60
+    },
+    {
+     "a": "Wood",
+     "pts": 60,
+     "aka": [
+      "fairway wood"
+     ]
+    },
+    {
+     "a": "Stroke",
+     "pts": 60
+    },
+    {
+     "a": "Ryder Cup",
+     "pts": 60,
+     "credit": "Niall never misses it!!"
+    },
+    {
+     "a": "The Masters",
+     "pts": 60,
+     "aka": [
+      "masters"
+     ]
+    },
+    {
+     "a": "Green jacket",
+     "pts": 60
+    },
+    {
+     "a": "Golf cart",
+     "pts": 60,
+     "aka": [
+      "buggy",
+      "golf buggy"
+     ]
+    },
+    {
+     "a": "Out of bounds",
+     "pts": 60,
+     "aka": [
+      "ob"
+     ]
+    },
+    {
+     "a": "Fringe",
+     "pts": 80
+    },
+    {
+     "a": "Dogleg",
+     "pts": 80
+    },
+    {
+     "a": "Links",
+     "pts": 80
+    },
+    {
+     "a": "Nineteenth hole",
+     "pts": 80,
+     "aka": [
+      "19th hole"
+     ]
+    },
+    {
+     "a": "Gimme",
+     "pts": 80
+    },
+    {
+     "a": "Hybrid",
+     "pts": 80
+    },
+    {
+     "a": "Lie",
+     "pts": 80
+    },
+    {
+     "a": "Lay up",
+     "pts": 80,
+     "aka": [
+      "layup"
+     ]
+    },
+    {
+     "a": "Shank",
+     "pts": 80
+    },
+    {
+     "a": "Yips",
+     "pts": 80
+    },
+    {
+     "a": "Backswing",
+     "pts": 80
+    },
+    {
+     "a": "Follow-through",
+     "pts": 80,
+     "aka": [
+      "follow through"
+     ]
+    },
+    {
+     "a": "Scratch golfer",
+     "pts": 80,
+     "aka": [
+      "scratch"
+     ]
+    },
+    {
+     "a": "Stroke play",
+     "pts": 80
+    },
+    {
+     "a": "Match play",
+     "pts": 80
+    },
+    {
+     "a": "Draw",
+     "pts": 80
+    },
+    {
+     "a": "Fade",
+     "pts": 80
+    },
+    {
+     "a": "Whiff",
+     "pts": 80
+    },
+    {
+     "a": "Approach",
+     "pts": 80
+    },
+    {
+     "a": "Grip",
+     "pts": 80
+    },
+    {
+     "a": "Stance",
+     "pts": 80
+    },
+    {
+     "a": "Sweet spot",
+     "pts": 80
+    },
+    {
+     "a": "Condor",
+     "pts": 100
+    },
+    {
+     "a": "Duff",
+     "pts": 100
+    },
+    {
+     "a": "Up and down",
+     "pts": 100
+    },
+    {
+     "a": "Topped",
+     "pts": 100
+    },
+    {
+     "a": "Address",
+     "pts": 100
+    },
+    {
+     "a": "Carry",
+     "pts": 100
+    },
+    {
+     "a": "Flop shot",
+     "pts": 100
+    },
+    {
+     "a": "Provisional",
+     "pts": 100
+    },
+    {
+     "a": "Sandbagger",
+     "pts": 100
+    }
+   ],
+   "decoys": [
+    "Touchdown",
+    "Home run",
+    "Goal",
+    "Strike",
+    "Slam dunk",
+    "Try",
+    "Wicket",
+    "Offside"
+   ]
+  }
+ ]
+}
