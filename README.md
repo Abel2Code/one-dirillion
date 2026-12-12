@@ -20,14 +20,14 @@ For testing, two URL options:
 - One quiz a day, five questions, one hosted by each boy. Quiz #1 is Wed Dec 9 2026 and the last, #23, is Thu Dec 31 2026. Before a quiz's day the shrine says when it drops. After the last day in `levels/index.json`, the newest quiz stays up.
 - **Guessing**: 30 seconds a question and unlimited guesses. A wrong guess is rejected: the box shakes, the host falls over, the question's joke line shows with a red "nope! keep guessing!!" badge, and it costs nothing but time. The first right answer locks in and scores 10 / 25 / 40 / 60 / 80 / 100. When the clock hits zero, whatever is in the box is submitted, and only an empty or wrong box scores 0.
 - **Matching** (`game/match.js`), all in the browser:
-  - **No list while typing.** A guess that is a title or alias (case, accents, punctuation and word order aside) counts as typed. Anything else gets **one** reasonable match, Krillion-style: the box changes to it, a note shows `“tay” → “Taylor Swift”`, and submitting again confirms it, or she keeps typing. What counts as a reasonable match:
+  - **No list while typing.** A guess that is a title or alias (case, accents, punctuation and word order aside) counts as typed. Anything else may get **one** reasonable match, and only ever a right answer, Krillion-style: the box changes to it, a note shows `“tay” → “Taylor Swift”`, and submitting again confirms it, or she keeps typing. What counts as a reasonable match:
     - the start of a title that fits only one thing, at least 3 letters and a third of the title ("lond", "los ang")
-    - a whole later word of 5+ letters ("swift", "hadid", "beautiful")
+    - a whole later word of 5+ letters that's in only one title ("swift", "edwards", "beautiful")
     - every word started ("makes beauti")
     - extra words around the title ("thats what makes you beautiful", "thats what makes you beau")
     - a close typo
-    - Vague starts like "one" or "little" get nothing; she needs to type more.
-  - Proposals come from everything the question recognises, right and wrong. Each question also names a list in `levels/dictionary.json` (world cities, every country, famous people, other award shows, famous non-1D songs). So being offered a name doesn't give away that it's right: "shake it of" → "Shake It Off" → "that's Taylor Swift, not 1D!!".
+    - Vague guesses get nothing and she needs to type more: starts like "one" or "little", a word in lots of titles ("music" on the award-show question), a last name two people share ("hadid").
+  - **Only right answers are ever proposed.** Wrong entries still compete, though: other songs, the question's decoys, and its list in `levels/dictionary.json` (world cities, every country, famous people, other award shows, famous non-1D songs). If a guess is closer to a wrong one, nothing is proposed and it's just rejected, so "shake it of" doesn't get steered onto a 1D song. A wrong title typed in full still gets its own line: "shake it off" → "that's Taylor Swift, not 1D!!".
   - Matching normalises case, accents, punctuation, `&` → and and a leading "the", and knows the hand-written aliases (`nyc`, `wmyb`, `5sos`, `tpwk`…).
   - A close typo means the number of typos allowed grows with length:
     - up to 3 letters: exact only
@@ -35,7 +35,7 @@ For testing, two URL options:
     - up to 12 letters: 2 typos
     - longer: 3 typos
   - When the clock runs out there's no time to confirm, so whatever is in the box counts if it's a title, a close typo, the whole title inside a longer guess, or a half-typed answer that can only be one thing (at least 4 letters, at least half the title).
-  - It's kept strict on purpose. It only ever snaps to something in the question's pool, right answers and known wrong ones alike, so a random word can't turn into 100 points.
+  - It's kept strict on purpose. It only ever snaps to something in the question's pool, so a random word can't turn into 100 points.
 - **Streak mode**: after 2+ answers, an average of 60+ switches to the sunburst and flashes VIVIAN. Dropping below 60 switches back.
 - **Saving**: progress lives in `localStorage`, saved at the start of every question and after every answer. A refresh mid-question doesn't reset the clock. A finished day shows its recap instead of replaying. « prev | next » on the shrine moves through every quiz day. Days that haven't come yet are locked until their day, with a countdown on the shrine. To let them be played early instead ("sneak peek!! click 2 play the dec 10 quiz early"), set `PLAY_AHEAD = true` at the top of `game/game.js`.
 - **The end**: after the last answer the results open by themselves (with one more VIVIAN first on a 60+ day). They list her five answers and a rarest answer for each question. Tapping a question opens every accepted answer to it, rarest first and colour-coded by rank, with her answer highlighted, a filter chip per rank (with counts) and a search box. There's also a "copy my score" button ("send my score" on phones, through the share sheet), in Wordle style:

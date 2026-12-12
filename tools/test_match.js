@@ -38,13 +38,14 @@ ok(typoMissed.length <= typoTried * 0.02, `typos missed ${typoMissed.length}/${t
 
 /* 3. junk never scores */
 const junk = ['asdf', 'pizza', 'banana', 'hello', 'love', 'one', 'the', 'song', 'a', 'x', 'idk', 'one direction', 'harry', 'qwerty', 'zzzzzz', 'lol', 'yes', 'music', 'baby', 'girl'];
-/* a junk word never scores straight away, unless it really is an answer (banana is a fruit!). In the first three days
-   it doesn't score at time-out or after confirming a proposal either; later days have long answer lists of everyday
-   words, where "love" at time-out fairly counts as a typo of "Lover". */
+/* a junk word never scores straight away, unless it really is an answer (banana is a fruit!). Real words like "one" or
+   "music" may be proposed (probing is allowed), but gibberish never scores in the first three days, at time-out or
+   after confirming either; later days have long answer lists of everyday words. */
+const gibberish = new Set(['asdf', 'pizza', 'banana', 'x', 'a', 'idk', 'qwerty', 'zzzzzz', 'lol', 'yes']);
 const isKey = (q, j) => Match.prepare(q, catalog).entries.some(e => e.right && e.keys.includes(Match.norm(j)));
 days.forEach((d, di) => d.questions.forEach(q => junk.forEach(j => {
   if (isKey(q, j)) return;
-  for (const [how, r] of [['typed', J1(q, j)], ...(di < 3 ? [['time-out', J1(q, j, { timeout: true })], ['confirmed', J(q, j)]] : [])])
+  for (const [how, r] of [['typed', J1(q, j)], ...(di < 3 && gibberish.has(j) ? [['time-out', J1(q, j, { timeout: true })], ['confirmed', J(q, j)]] : [])])
     ok(r.kind !== 'right', `${d.date} "${q.prompt}": junk "${j}" scored as ${r.title} (${how})`);
 })));
 
@@ -129,7 +130,13 @@ const props = [
   [Q(0, 0), 'story of my', 'Story of My Life'],
   [Q(0, 2), 'taylor', 'Taylor Swift'],
   [Q(0, 2), 'swift', 'Taylor Swift'],
+  [Q(1, 2), 'edwards', 'Perrie Edwards'],
   [Q(1, 2), 'hadid', 'Gigi Hadid'],
+  [Q(0, 0), 'irr', 'Irresistible'],
+  [Q(0, 0), 'one', 'One Thing'],
+  [Q(0, 0), 'little', 'Little Things'],
+  [Q(0, 1), 'lon', 'London'],
+  [Q(1, 2), 'wilde', 'Olivia Wilde'],
   [Q(0, 1), 'lond', 'London'],
   [Q(0, 1), 'los ang', 'Los Angeles'],
   [Q(1, 1), 'cowell', 'Simon Cowell'],
@@ -138,11 +145,32 @@ const props = [
 ];
 for (const [q, text, want] of props) ok(P(q, text) === want, `"${text}" (${q.prompt}) should propose ${want}, got ${JSON.stringify(J1(q, text))}`);
 /* not a reasonable match: nothing proposed */
-for (const [q, text] of [[Q(0, 0), 'i love'], [Q(0, 0), 'wh'], [Q(0, 0), 'one'], [Q(0, 0), 'little'], [Q(0, 1), 'atlantis'], [Q(0, 1), 'music'], [Q(0, 0), 'banana'], [Q(0, 4), 'i'], [Q(0, 1), 'xyz'], [Q(1, 0), 'asdf']])
+for (const [q, text] of [[Q(0, 0), 'i love'], [Q(0, 0), 'wh'], [Q(0, 1), 'atlantis'], [Q(0, 1), 'music'], [Q(0, 0), 'banana'], [Q(0, 4), 'i'], [Q(0, 1), 'xyz'], [Q(1, 0), 'asdf']])
   ok(P(q, text) === null, `"${text}" (${q.prompt}) should propose nothing, got ${P(q, text)}`);
-/* proposals come from everything the question knows, so a proposal isn't a hint that it's right */
-ok(P(Q(0, 0), 'shake it of') === 'Shake It Off' && J(Q(0, 0), 'shake it of').kind === 'wrong', 'a non-1D song can be proposed, then rejected');
-ok(P(Q(0, 1), 'reykjav') === 'Reykjavík' && J(Q(0, 1), 'reykjav').kind === 'wrong', 'a city 1D never played can be proposed, then rejected');
+/* only right answers are ever proposed: close to something wrong means nothing is proposed, just rejected */
+ok(P(Q(0, 0), 'shake it of') === null && J(Q(0, 0), 'shake it of').kind === 'unknown', 'a typo of a non-1D song proposes nothing');
+ok(P(Q(1, 2), 'bela hadid') === null, 'a typo of a wrong name (Bella Hadid) proposes nothing, not Gigi');
+{ const aw = days[2].questions.find(q => /award show/.test(q.prompt)), p = P(aw, 'music');
+  ok(p && J(aw, 'music').kind === 'right', `"music" on the award-show question proposes a right answer, got ${p}`); }
+ok(J1(Q(0, 0), 'irr', { timeout: true }).kind === 'right', 'at time-out, what would have been proposed counts');
+ok(P(Q(0, 1), 'reykjav') === null && J(Q(0, 1), 'reykjav').kind === 'unknown', 'the start of a city 1D never played proposes nothing');
+/* every question, every entry it knows (right or wrong): starts and typos of it never propose a wrong answer */
+{
+  let tried = 0, bad = [];
+  const typo = s => s.length > 5 ? s.slice(0, 2) + s[3] + s[2] + s.slice(4) : s;
+  for (const day of days) for (const q of day.questions) {
+    for (const e of Match.prepare(q, catalog).entries) {
+      const t = e.title, n = t.length;
+      for (const g of new Set([t.slice(0, 4), t.slice(0, Math.ceil(n / 2)), t.slice(0, n - 1), typo(t), 'the ' + t + ' song'])) {
+        if (!g.trim()) continue;
+        const r = J1(q, g); tried++;
+        if (r.kind === 'propose' && J1(q, r.title).kind !== 'right') bad.push(`${day.date} "${q.prompt}": "${g}" → ${r.title}`);
+      }
+    }
+  }
+  ok(!bad.length, `${bad.length} wrong proposals, e.g. ${bad.slice(0, 5).join(' | ')}`);
+  console.log(`proposal sweep: ${tried} guesses, ${bad.length} wrong proposals`);
+}
 ok(J(Q(0, 0), 'shake it off').kind === 'wrong' && /Taylor Swift/.test(J(Q(0, 0), 'shake it off').line), '"Shake It Off" is Taylor Swift, not 1D');
 /* the time-out stays generous: no time to confirm */
 ok(J1(Q(0, 0), 'irresistable', { timeout: true }).kind === 'right', 'a typo still counts when the clock runs out');

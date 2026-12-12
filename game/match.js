@@ -159,11 +159,15 @@
   /* judge a guess:
      { kind:'right', title, pts, credit } · { kind:'wrong', title, line } · { kind:'propose', title } · { kind:'unknown', line } · { kind:'empty' }
      A guess only counts as typed when it IS a title or alias (case, accents, punctuation and word order aside).
-     Otherwise it gets one reasonable match to confirm ("tay" → Taylor Swift), right or wrong, so the proposal gives
-     nothing away. When the clock runs out there's no time to confirm, so typos and half-typed answers count as before. */
+     Otherwise it may get one right answer to confirm ("tay" → Taylor Swift); a proposal is never wrong.
+     When the clock runs out there's no time to confirm, so typos, half-typed answers and anything that would have
+     been proposed count. */
   function judge(q, catalog, text, opts = {}) {
     if (!norm(text)) return { kind: 'empty' };
-    const pool = prepare(q, catalog), hit = opts.timeout ? lookup(pool, text, true) : exact(pool, text);
+    const pool = prepare(q, catalog);
+    let hit = opts.timeout ? lookup(pool, text, true) : exact(pool, text);
+    /* at time-out, anything that would have been proposed counts: no time to confirm it */
+    if (!hit && opts.timeout) { const p = propose(pool, text); if (p) hit = { e: p.e, how: 'proposed' }; }
     if (!hit) {
       if (q.nope) for (const k in q.nope) if (norm(k) === norm(text)) return { kind: 'wrong', title: k, line: q.nope[k] };
       if (!opts.timeout) { const p = propose(pool, text); if (p) return { kind: 'propose', title: p.title, how: p.how }; }
@@ -187,41 +191,46 @@
     return { pts: top, titles: q.answers.filter(a => a.pts === top).map(a => a.a) };
   }
 
-  /* the one reasonable match for a guess that isn't a title, or null. In order:
-     - the start of a title, at least 3 letters and a third of it ("lond" → London, "taylor" → Taylor Swift)
+  /* the one right answer a guess that isn't a title might mean, or null. It's generous on purpose, so probing works
+     ("irr" → Irresistible, "music" → an award show, "hadid" → Gigi Hadid), but it only ever proposes a right answer.
+     Matches, best first:
+     - the start of a title, at least 3 letters ("irr", "lond", "taylor")
      - the whole title inside a longer guess ("thats what makes you beautiful")
      - extra words in front of the start of a title ("thats what makes you beau")
-     - a whole later word of 5+ letters that doesn't start other titles ("swift" → Taylor Swift, "beautiful")
+     - a whole later word of 5+ letters ("swift" → Taylor Swift, "hadid", "music")
      - every word started, 6+ letters in all ("makes beauti")
-     - a close typo (the same rules as a time-out), or a typo in the start of a long title
-     Ties go to the title closest in length, then alphabetical, never to the right answer, so it gives nothing away. */
+     - a close typo, or a typo in the start of a long title ("irresistab")
+     Wrong entries (other songs, decoys, the dictionary) only get in the way when the guess is nearly their whole
+     title ("shake it of", "reykjav", "bela hadid"): then nothing is proposed rather than steering her somewhere else.
+     When several right answers fit equally, the most common one (fewest points) is proposed, so probing finds the
+     obvious answer, not the rarest. */
   function propose(pool, text) {
     const t = norm(text);
     if (!t) return null;
     const tc = compact(t), tw = t.split(' ');
-    let best = null;
-    const offer = (e, sc, how) => {
+    let best = null, block = Infinity;
+    const offer = (e, sc, how, strong) => {
+      if (!e.right) { if (strong) block = Math.min(block, sc); return; }
       const d = Math.abs(e.title.length - text.trim().length);
-      if (!best || sc < best.sc || (sc === best.sc && (d < best.d || (d === best.d && e.title.localeCompare(best.e.title) < 0)))) best = { e, sc, d, how };
+      if (!best || sc < best.sc || (sc === best.sc && (e.pts < best.e.pts || (e.pts === best.e.pts &&
+        (d < best.d || (d === best.d && e.title.localeCompare(best.e.title) < 0)))))) best = { e, sc, d, how };
     };
-    /* a start that fits several titles ("one", "little") is too vague to guess for her */
-    const starts = new Set();
-    for (const e of pool.entries) if (e.keys.some(k => k.startsWith(t))) starts.add(e.title);
     for (const e of pool.entries) for (const k of e.keys) {
       const kc = compact(k), kw = k.split(' ');
-      if (k.startsWith(t) && starts.size === 1 && tc.length >= 3 && tc.length * 3 >= kc.length) { offer(e, 1, 'start'); continue; }
-      if (kw.length >= 2 && kc.length >= 8 && tw.length > kw.length && tw.length - kw.length <= 2 && (' ' + t + ' ').includes(' ' + k + ' ')) { offer(e, 1.5, 'within'); continue; }
-      if (tw.length > 2 && [1, 2].some(j => { const r = tw.slice(j); return r.length >= 2 && compact(r.join(' ')).length * 3 >= kc.length && k.startsWith(r.join(' ')) && k !== r.join(' '); })) { offer(e, 1.6, 'within'); continue; }
-      if (tc.length >= 5 && tw.length === 1 && starts.size <= 1 && kw.length > 1 && kw.slice(1).includes(t) && tc.length * 3 >= kc.length) { offer(e, 2, 'word'); continue; }
-      if (tw.length > 1 && tc.length >= 6 && tw.every(w => kw.some(x => x.startsWith(w))) && compact(tw.join('')).length * 2 >= kc.length) { offer(e, 3, 'words'); continue; }
+      if (k.startsWith(t) && tc.length >= 3) { offer(e, 1, 'start', tc.length * 3 >= kc.length * 2); continue; }
+      if (kw.length >= 2 && kc.length >= 8 && tw.length > kw.length && tw.length - kw.length <= 2 && (' ' + t + ' ').includes(' ' + k + ' ')) { offer(e, 1.5, 'within', true); continue; }
+      if (tw.length > 2 && [1, 2].some(j => { const r = tw.slice(j); return r.length >= 2 && compact(r.join(' ')).length * 3 >= kc.length && k.startsWith(r.join(' ')) && k !== r.join(' '); })) { offer(e, 1.6, 'within', false); continue; }
+      if (tc.length >= 5 && tw.length === 1 && kw.length > 1 && kw.slice(1).includes(t)) { offer(e, 2, 'word', false); continue; }
+      if (tw.length > 1 && tc.length >= 6 && tw.every(w => kw.some(x => x.startsWith(w))) && compact(tw.join('')).length * 2 >= kc.length) { offer(e, 3, 'words', false); continue; }
       const max = allowed(kc.length);
-      if (max && (kc.length >= 8 || kc[0] === tc[0])) { const d = distance(tc, kc, max); if (d <= max) { offer(e, 4 + d / 10, 'typo'); continue; } }
+      if (max && (kc.length >= 8 || kc[0] === tc[0])) { const d = distance(tc, kc, max); if (d <= max) { offer(e, 4 + d / 10, 'typo', true); continue; } }
       if (tc.length >= 7 && kc.length >= tc.length + 3 && kc[0] === tc[0]) {   // half-typed with a typo: "irresistab"
         const m = allowed(tc.length);
-        for (const L of [tc.length - 1, tc.length, tc.length + 1]) if (distance(tc, kc.slice(0, L), m) <= m) { offer(e, 4.5, 'typo'); break; }
+        for (const L of [tc.length - 1, tc.length, tc.length + 1]) if (distance(tc, kc.slice(0, L), m) <= m) { offer(e, 4.5, 'typo', false); break; }
       }
     }
-    return best && { title: best.e.title, how: best.how };
+    if (!best || block < best.sc) return null;   // she was nearly typing something wrong: don't steer her onto a right answer
+    return { e: best.e, title: best.e.title, how: best.how };
   }
 
   /* every accepted answer to a question with a short note (credit, or album and year), for the answers list */
@@ -232,6 +241,6 @@
     }));
   }
 
-  const api = { norm, distance, allowed, prepare, lookup, judge, rarest, answerList, propose: (q, catalog, text) => propose(prepare(q, catalog), text) };
+  const api = { norm, distance, allowed, prepare, lookup, judge, rarest, answerList, propose: (q, catalog, text) => { const p = propose(prepare(q, catalog), text); return p && { title: p.title, how: p.how }; } };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.Match = api;
 })(typeof window !== 'undefined' ? window : globalThis);
